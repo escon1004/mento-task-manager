@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 모바일 설정 > LLM: ☰ 드로어의 설정에서 진입. 한 열로 쌓고, 저장 버튼은 하단 고정 -->
+  <rect width="375" height="812" fill="#F4F5F7"/>
+  <g id="status-bar">
+    <rect width="375" height="100" fill="#FFFFFF"/>
+    <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+    <g fill="#111827"><rect x="296" y="22" width="3" height="6" rx="1"/><rect x="301" y="20" width="3" height="8" rx="1"/><rect x="306" y="18" width="3" height="10" rx="1"/><rect x="311" y="16" width="3" height="12" rx="1"/></g>
+    <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/><rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+  </g>
+  <g id="detail-bar">
+    <path d="M24 64 L16 72 L24 80" stroke="#374151" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="34" y="77" font-size="15" fill="#374151">설정</text>
+    <text x="187.5" y="77" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">LLM</text>
+    <line x1="0" y1="99.5" x2="375" y2="99.5" stroke="#E5E7EB"/>
+  </g>
+
+  <!-- 채팅 모델 -->
+  <g id="chat-model">
+    <rect x="12.5" y="112.5" width="350" height="363" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="28" y="140" font-size="15" font-weight="600" fill="#111827">채팅 모델 · Agent</text>
+    <circle cx="272" cy="135" r="4" fill="#10B981"/>
+    <text x="282" y="139" font-size="12" font-weight="600" fill="#047857">연결됨</text>
+
+    <g font-size="12" font-weight="600" fill="#374151">
+      <text x="28" y="168">공급자</text>
+      <text x="28" y="230">Base URL</text>
+      <text x="28" y="292">API 키</text>
+      <text x="28" y="354">모델 ID</text>
+    </g>
+    <g font-size="14" fill="#111827">
+      <rect x="28.5" y="176.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="201">OpenAI 호환 · 직접 입력</text>
+      <path d="M324 193 L329 198 L334 193" stroke="#6B7280" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <rect x="28.5" y="238.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="263">https://api.openai.com/v1</text>
+      <rect x="28.5" y="300.5" width="318" height="39" rx="8" fill="#F9FAFB" stroke="#D1D5DB"/>
+      <text x="42" y="325" letter-spacing="0.5">sk-proj-••••••3f9a</text>
+      <text x="332" y="325" font-size="13" font-weight="600" fill="#4338CA" text-anchor="end">변경</text>
+      <rect x="28.5" y="362.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="387">gpt-4o-mini</text>
+      <rect x="270" y="368" width="70" height="28" rx="6" fill="#EEF2FF"/>
+      <text x="305" y="387" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">목록</text>
+    </g>
+    <rect x="28.5" y="418.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="187.5" y="443" font-size="14" font-weight="600" fill="#374151" text-anchor="middle">연결 테스트 · 820ms</text>
+  </g>
+
+  <!-- 임베딩 모델 -->
+  <g id="embedding-model">
+    <rect x="12.5" y="487.5" width="350" height="237" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="28" y="515" font-size="15" font-weight="600" fill="#111827">임베딩 모델</text>
+    <circle cx="272" cy="510" r="4" fill="#10B981"/>
+    <text x="282" y="514" font-size="12" font-weight="600" fill="#047857">연결됨</text>
+
+    <rect x="28" y="530" width="32" height="18" rx="9" fill="#E5E7EB"/><circle cx="37" cy="539" r="7" fill="#FFFFFF"/>
+    <text x="70" y="544" font-size="13" fill="#374151">채팅 모델과 같은 주소·키 사용</text>
+
+    <g font-size="12" font-weight="600" fill="#374151">
+      <text x="28" y="578">Base URL</text>
+      <text x="28" y="640">모델 ID</text><text x="236" y="640">벡터 차원</text>
+    </g>
+    <g font-size="14" fill="#111827">
+      <rect x="28.5" y="586.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="611">http://localhost:11434/v1</text>
+      <rect x="28.5" y="648.5" width="195" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="673">bge-m3</text>
+      <rect x="236.5" y="648.5" width="110" height="39" rx="8" fill="#F9FAFB" stroke="#D1D5DB"/>
+      <text x="250" y="673">1024</text>
+      <text x="332" y="672" font-size="11" font-weight="600" fill="#047857" text-anchor="end">자동</text>
+    </g>
+    <text x="28" y="708" font-size="11.5" fill="#B45309">⚠ 모델·차원을 바꾸면 벡터를 다시 만들어요 (재색인)</text>
+  </g>
+
+  <g id="save-bar">
+    <rect x="0" y="740" width="375" height="72" fill="#FFFFFF"/>
+    <line x1="0" y1="740.5" x2="375" y2="740.5" stroke="#E5E7EB"/>
+    <rect x="16" y="752" width="343" height="44" rx="10" fill="#6366F1"/>
+    <text x="187.5" y="779" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">변경사항 저장</text>
+  </g>
+</svg>

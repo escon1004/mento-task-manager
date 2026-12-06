@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="56" viewBox="0 0 380 56" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- ChatHeader: 380x56. Agent Avatar(sm) + 이름 15px/600 + 상태 + 더보기 메뉴 -->
+  <rect x="0.5" y="0.5" width="379" height="55" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <circle cx="28" cy="28" r="12" fill="#6366F1"/>
+  <text x="50" y="33" font-size="15" font-weight="600" fill="#111827">Agent</text>
+  <circle cx="106" cy="28" r="4" fill="#10B981"/>
+  <text x="116" y="32" font-size="12" fill="#059669">온라인</text>
+  <g id="chat-more" fill="#9CA3AF">
+    <circle cx="344" cy="28" r="2"/>
+    <circle cx="352" cy="28" r="2"/>
+    <circle cx="360" cy="28" r="2"/>
+  </g>
+</svg>

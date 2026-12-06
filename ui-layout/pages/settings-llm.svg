@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="836" viewBox="0 0 820 836" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 설정 > LLM: OpenAI 호환 채팅 모델(Agent) + 임베딩 모델 연결 정보. 워크스페이스 공통, 관리자만 변경 -->
+  <defs>
+    <g id="tg-off"><rect x="0" y="0" width="32" height="18" rx="9" fill="#E5E7EB"/><circle cx="9" cy="9" r="7" fill="#FFFFFF"/></g>
+  </defs>
+  <rect x="0" y="0" width="820" height="836" fill="#F4F5F7"/>
+
+  <g id="page-title">
+    <text x="32" y="46" font-size="22" font-weight="700" fill="#111827">설정</text>
+    <text x="32" y="70" font-size="13" fill="#6B7280">워크스페이스 공통 · 관리자만 변경할 수 있어요 · 마지막 저장 12.05 김하늘</text>
+    <rect x="664" y="30" width="124" height="36" rx="8" fill="#6366F1"/>
+    <text x="726" y="53" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">변경사항 저장</text>
+  </g>
+
+  <g id="settings-tabs" font-size="14">
+    <text x="32" y="108" fill="#6B7280">일반</text>
+    <text x="92" y="108" fill="#6B7280">팀·초대</text>
+    <text x="170" y="108" font-weight="600" fill="#4338CA">LLM</text>
+    <rect x="166" y="121" width="38" height="3" rx="1.5" fill="#6366F1"/>
+    <text x="230" y="108" fill="#6B7280">검색</text>
+    <text x="290" y="108" fill="#6B7280">메모리</text>
+    <text x="362" y="108" fill="#6B7280">알림</text>
+    <line x1="32" y1="124.5" x2="788" y2="124.5" stroke="#E5E7EB"/>
+  </g>
+
+  <!-- 채팅 모델 -->
+  <g id="chat-model">
+    <rect x="32.5" y="140.5" width="755" height="339" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="56" y="170" font-size="15" font-weight="600" fill="#111827">채팅 모델 · Agent</text>
+    <text x="56" y="190" font-size="12" fill="#6B7280">Agent 채팅, 지연 알림, 일정 조정 제안에 쓰는 모델 (OpenAI 호환 /chat/completions)</text>
+    <circle cx="560" cy="171" r="4" fill="#10B981"/>
+    <text x="570" y="175" font-size="12" font-weight="600" fill="#047857">연결됨 · 820ms</text>
+    <rect x="660.5" y="155.5" width="111" height="31" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="716" y="176" font-size="13" font-weight="600" fill="#374151" text-anchor="middle">연결 테스트</text>
+
+    <g font-size="13" font-weight="600" fill="#374151">
+      <text x="56" y="226">공급자</text><text x="412" y="226">모델 ID</text>
+      <text x="56" y="300">Base URL</text>
+      <text x="56" y="392">API 키</text><text x="412" y="392">Temperature</text><text x="596" y="392">최대 토큰</text>
+    </g>
+    <g font-size="14" fill="#111827">
+      <rect x="56.5" y="234.5" width="339" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="72" y="259">OpenAI 호환 · 직접 입력</text>
+      <path d="M372 251 L377 256 L382 251" stroke="#6B7280" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+      <rect x="412.5" y="234.5" width="351" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="428" y="259">gpt-4o-mini</text>
+      <rect x="664" y="240" width="94" height="28" rx="6" fill="#EEF2FF"/>
+      <text x="711" y="259" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">목록 불러오기</text>
+
+      <rect x="56" y="308" width="708" height="40" rx="8" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+      <text x="72" y="333">https://api.openai.com/v1</text>
+      <line x1="245" y1="318" x2="245" y2="338" stroke="#111827"/>
+      <text x="56" y="368" font-size="12" fill="#6B7280">끝에 /chat/completions, /models 를 붙여 호출해요. Ollama · vLLM · LM Studio · OpenRouter 주소도 됩니다</text>
+
+      <rect x="56.5" y="400.5" width="339" height="39" rx="8" fill="#F9FAFB" stroke="#D1D5DB"/>
+      <text x="72" y="425" letter-spacing="0.5">sk-proj-••••••••••••3f9a</text>
+      <text x="380" y="425" font-size="13" font-weight="600" fill="#4338CA" text-anchor="end">변경</text>
+
+      <rect x="412.5" y="400.5" width="167" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="428" y="425">0.2</text>
+      <rect x="596.5" y="400.5" width="167" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="612" y="425">4096</text>
+    </g>
+    <text x="56" y="460" font-size="12" fill="#6B7280">API 키는 서버에 암호화해 저장하고, 저장한 뒤에는 끝 4자리만 보여 줘요</text>
+  </g>
+
+  <!-- 임베딩 모델 -->
+  <g id="embedding-model">
+    <rect x="32.5" y="496.5" width="755" height="315" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="56" y="526" font-size="15" font-weight="600" fill="#111827">임베딩 모델</text>
+    <text x="56" y="546" font-size="12" fill="#6B7280">Task·댓글 검색(2단계, Qdrant)에 쓰는 모델 (OpenAI 호환 /embeddings)</text>
+    <circle cx="540" cy="527" r="4" fill="#10B981"/>
+    <text x="550" y="531" font-size="12" font-weight="600" fill="#047857">연결됨 · 1024차원</text>
+    <rect x="660.5" y="511.5" width="111" height="31" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="716" y="532" font-size="13" font-weight="600" fill="#374151" text-anchor="middle">연결 테스트</text>
+
+    <use href="#tg-off" x="56" y="563"/>
+    <text x="100" y="577" font-size="13" fill="#374151">채팅 모델과 같은 주소·키 사용</text>
+
+    <g font-size="13" font-weight="600" fill="#374151">
+      <text x="56" y="616">Base URL</text><text x="412" y="616">API 키</text>
+      <text x="56" y="690">모델 ID</text><text x="412" y="690">벡터 차원</text>
+    </g>
+    <g font-size="14" fill="#111827">
+      <rect x="56.5" y="624.5" width="339" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="72" y="649">http://localhost:11434/v1</text>
+      <rect x="412.5" y="624.5" width="351" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="428" y="649" fill="#9CA3AF">키 없음 (선택 입력)</text>
+
+      <rect x="56.5" y="698.5" width="339" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="72" y="723">bge-m3</text>
+      <rect x="412.5" y="698.5" width="351" height="39" rx="8" fill="#F9FAFB" stroke="#D1D5DB"/>
+      <text x="428" y="723">1024</text>
+      <rect x="682" y="707" width="70" height="22" rx="11" fill="#D1FAE5"/>
+      <text x="717" y="722" font-size="12" font-weight="600" fill="#047857" text-anchor="middle">자동 감지</text>
+    </g>
+
+    <rect x="56" y="754" width="708" height="40" rx="8" fill="#FEF3C7"/>
+    <text x="72" y="779" font-size="13" fill="#B45309">⚠ 임베딩 모델이나 차원을 바꾸면 저장된 벡터를 모두 다시 만들어야 해요 (저장 시 재색인 확인)</text>
+  </g>
+</svg>

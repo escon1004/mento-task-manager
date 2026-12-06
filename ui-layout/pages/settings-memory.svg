@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="836" viewBox="0 0 820 836" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 설정 > 메모리: 장기 메모리 켜기/끄기(워크스페이스 관리자) + 기억 목록(내 기억 + 내가 속한 프로젝트 기억) 보기·검색·삭제 -->
+  <defs>
+    <g id="trash"><path d="M-6 -5 H6 M-2 -5 V-7 H2 V-5 M-5 -5 L-4 7 H4 L5 -5" stroke="#9CA3AF" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </defs>
+  <rect x="0" y="0" width="820" height="836" fill="#F4F5F7"/>
+
+  <g id="page-title">
+    <text x="32" y="46" font-size="22" font-weight="700" fill="#111827">설정</text>
+    <text x="32" y="70" font-size="13" fill="#6B7280">Agent가 기억하는 내용을 확인하고 지울 수 있어요</text>
+    <rect x="664" y="30" width="124" height="36" rx="8" fill="#6366F1"/>
+    <text x="726" y="53" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">변경사항 저장</text>
+  </g>
+
+  <g id="settings-tabs" font-size="14">
+    <text x="32" y="108" fill="#6B7280">일반</text>
+    <text x="92" y="108" fill="#6B7280">팀·초대</text>
+    <text x="170" y="108" fill="#6B7280">LLM</text>
+    <text x="230" y="108" fill="#6B7280">검색</text>
+    <text x="290" y="108" font-weight="600" fill="#4338CA">메모리</text>
+    <rect x="286" y="121" width="50" height="3" rx="1.5" fill="#6366F1"/>
+    <text x="362" y="108" fill="#6B7280">알림</text>
+    <line x1="32" y1="124.5" x2="788" y2="124.5" stroke="#E5E7EB"/>
+  </g>
+
+  <!-- 장기 메모리 -->
+  <g id="memory-toggle">
+    <rect x="32.5" y="140.5" width="755" height="111" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="56" y="170" font-size="15" font-weight="600" fill="#111827">장기 메모리</text>
+    <text x="56" y="190" font-size="12" fill="#6B7280">Agent가 대화에서 선호 · 결정 · 반복되는 사실을 기억해 다음 답변에 참고해요</text>
+    <rect x="604" y="158" width="100" height="22" rx="11" fill="#F3F4F6"/>
+    <text x="654" y="173" font-size="11" font-weight="600" fill="#6B7280" text-anchor="middle">관리자만 변경</text>
+    <rect x="720" y="158" width="44" height="24" rx="12" fill="#6366F1"/><circle cx="752" cy="170" r="9" fill="#FFFFFF"/>
+    <line x1="56" y1="206.5" x2="764" y2="206.5" stroke="#F3F4F6"/>
+    <g font-size="12" fill="#374151">
+      <circle cx="60" cy="226" r="3" fill="#9CA3AF"/><text x="70" y="230">쓰지 않은 기억은 180일 뒤 정리</text>
+      <circle cx="262" cy="226" r="3" fill="#9CA3AF"/><text x="272" y="230">대화 기록은 90일 보관</text>
+      <circle cx="420" cy="226" r="3" fill="#9CA3AF"/><text x="430" y="230">비밀번호 · API 키 · 개인정보는 기억하지 않아요</text>
+    </g>
+  </g>
+
+  <!-- 기억 목록 -->
+  <g id="memory-list">
+    <rect x="32.5" y="266.5" width="755" height="545" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="56" y="296" font-size="15" font-weight="600" fill="#111827">기억 목록</text>
+    <text x="764" y="296" font-size="12" fill="#6B7280" text-anchor="end">모바일 앱 리뉴얼 · 내 기억 포함</text>
+
+    <rect x="56" y="312" width="300" height="36" rx="8" fill="#F3F4F6"/>
+    <rect x="60" y="316" width="88" height="28" rx="6" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <g font-size="13" text-anchor="middle">
+      <text x="104" y="335" font-weight="600" fill="#4338CA">전체 7</text>
+      <text x="200" y="335" fill="#6B7280">나만 보기 3</text>
+      <text x="300" y="335" fill="#6B7280">프로젝트 4</text>
+    </g>
+    <rect x="520.5" y="312.5" width="243" height="35" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <circle cx="540" cy="329" r="6" fill="none" stroke="#9CA3AF" stroke-width="1.5"/><line x1="544.5" y1="333.5" x2="549" y2="338" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="558" y="335" font-size="13" fill="#9CA3AF">기억 검색</text>
+
+    <g font-size="12" font-weight="600" fill="#6B7280">
+      <text x="56" y="378">내용</text><text x="560" y="378">범위</text><text x="668" y="378">마지막 사용</text>
+    </g>
+    <line x1="56" y1="388.5" x2="764" y2="388.5" stroke="#E5E7EB"/>
+
+    <!-- 행: 종류 배지 / 내용 + 출처 / 범위 / 마지막 사용 / 삭제 -->
+    <g font-size="13">
+      <rect x="56" y="400" width="36" height="20" rx="10" fill="#EDE9FE"/><text x="74" y="414" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">선호</text>
+      <text x="104" y="415" fill="#111827">답변은 표로 정리하고 담당자를 꼭 함께 보여 주세요</text>
+      <text x="104" y="433" font-size="11.5" fill="#9CA3AF">출처 · '지연된 task 알려줘' 대화 · 12.05</text>
+      <rect x="560" y="402" width="40" height="20" rx="10" fill="#F3F4F6"/><text x="580" y="416" font-size="11" font-weight="600" fill="#374151" text-anchor="middle">나만</text>
+      <text x="668" y="416" fill="#374151">오늘</text>
+      <use href="#trash" x="752" y="411"/>
+      <line x1="56" y1="444.5" x2="764" y2="444.5" stroke="#F3F4F6"/>
+
+      <rect x="56" y="456" width="36" height="20" rx="10" fill="#FEF3C7"/><text x="74" y="470" font-size="11" font-weight="600" fill="#B45309" text-anchor="middle">결정</text>
+      <text x="104" y="471" fill="#111827">릴리즈 마일스톤은 12.14로 고정</text>
+      <text x="104" y="489" font-size="11.5" fill="#9CA3AF">출처 · '릴리즈 일정 맞출 수 있어?' 대화 · 12.05</text>
+      <rect x="560" y="458" width="56" height="20" rx="10" fill="#E0E7FF"/><text x="588" y="472" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">프로젝트</text>
+      <text x="668" y="472" fill="#374151">오늘</text>
+      <use href="#trash" x="752" y="467"/>
+      <line x1="56" y1="500.5" x2="764" y2="500.5" stroke="#F3F4F6"/>
+
+      <rect x="56" y="512" width="36" height="20" rx="10" fill="#E0F2FE"/><text x="74" y="526" font-size="11" font-weight="600" fill="#0369A1" text-anchor="middle">사실</text>
+      <text x="104" y="527" fill="#111827">박민수는 1월까지 결제 API를 담당</text>
+      <text x="104" y="545" font-size="11.5" fill="#9CA3AF">출처 · '박민수 일정 조정해줘' 대화 · 12.05</text>
+      <rect x="560" y="514" width="56" height="20" rx="10" fill="#E0E7FF"/><text x="588" y="528" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">프로젝트</text>
+      <text x="668" y="528" fill="#374151">12.05</text>
+      <use href="#trash" x="752" y="523"/>
+      <line x1="56" y1="556.5" x2="764" y2="556.5" stroke="#F3F4F6"/>
+
+      <rect x="56" y="568" width="36" height="20" rx="10" fill="#EDE9FE"/><text x="74" y="582" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">선호</text>
+      <text x="104" y="583" fill="#111827">지연 알림은 오전 9시에 한 번만 받고 싶어 함</text>
+      <text x="104" y="601" font-size="11.5" fill="#9CA3AF">출처 · '알림 너무 많아' 대화 · 12.04</text>
+      <rect x="560" y="570" width="40" height="20" rx="10" fill="#F3F4F6"/><text x="580" y="584" font-size="11" font-weight="600" fill="#374151" text-anchor="middle">나만</text>
+      <text x="668" y="584" fill="#374151">12.04</text>
+      <use href="#trash" x="752" y="579"/>
+      <line x1="56" y1="612.5" x2="764" y2="612.5" stroke="#F3F4F6"/>
+
+      <rect x="56" y="624" width="36" height="20" rx="10" fill="#E0F2FE"/><text x="74" y="638" font-size="11" font-weight="600" fill="#0369A1" text-anchor="middle">사실</text>
+      <text x="104" y="639" fill="#111827">이지은은 12.08까지 휴가</text>
+      <text x="104" y="657" font-size="11.5" fill="#9CA3AF">출처 · '이번 주 팀 일정 어때?' 대화 · 12.03</text>
+      <rect x="560" y="626" width="56" height="20" rx="10" fill="#E0E7FF"/><text x="588" y="640" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">프로젝트</text>
+      <text x="668" y="640" fill="#374151">12.03</text>
+      <use href="#trash" x="752" y="635"/>
+      <line x1="56" y1="668.5" x2="764" y2="668.5" stroke="#F3F4F6"/>
+
+      <rect x="56" y="680" width="36" height="20" rx="10" fill="#EDE9FE"/><text x="74" y="694" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">선호</text>
+      <text x="104" y="695" fill="#111827">간트는 주 단위로 보는 걸 선호</text>
+      <text x="104" y="713" font-size="11.5" fill="#9CA3AF">출처 · '간트 보기 바꿔줘' 대화 · 11.28</text>
+      <rect x="560" y="682" width="40" height="20" rx="10" fill="#F3F4F6"/><text x="580" y="696" font-size="11" font-weight="600" fill="#374151" text-anchor="middle">나만</text>
+      <text x="668" y="696" fill="#374151">11.28</text>
+      <use href="#trash" x="752" y="691"/>
+      <line x1="56" y1="724.5" x2="764" y2="724.5" stroke="#F3F4F6"/>
+
+      <rect x="56" y="736" width="36" height="20" rx="10" fill="#FEF3C7"/><text x="74" y="750" font-size="11" font-weight="600" fill="#B45309" text-anchor="middle">결정</text>
+      <text x="104" y="751" fill="#111827">디자인 리뷰는 매주 목요일 오후에 진행</text>
+      <text x="104" y="769" font-size="11.5" fill="#9CA3AF">출처 · '디자인 리뷰 언제야?' 대화 · 11.25</text>
+      <rect x="560" y="738" width="56" height="20" rx="10" fill="#E0E7FF"/><text x="588" y="752" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">프로젝트</text>
+      <text x="668" y="752" fill="#374151">11.25</text>
+      <use href="#trash" x="752" y="747"/>
+    </g>
+    <line x1="56" y1="780.5" x2="764" y2="780.5" stroke="#E5E7EB"/>
+    <text x="56" y="800" font-size="11.5" fill="#6B7280">프로젝트 기억은 이 프로젝트 멤버 모두의 Agent 답변에 쓰여요. 매니저 이상만 지울 수 있어요.</text>
+  </g>
+</svg>

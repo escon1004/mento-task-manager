@@ -1,0 +1,28 @@
+# dependencies / build output
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+coverage/
+
+# local data (SQLite DB, Qdrant storage, logs)
+.data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.log
+qdrant_storage/
+
+# secrets: only the *.example templates (and the backend's demo defaults) are committed
+.env
+.env.*
+!.env.example
+!mento-backend/.env.demo
+
+# editor / OS / tooling
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

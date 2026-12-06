@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="152" viewBox="0 0 380 152" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- ChatInput: 348x52, rx12 + SendButton(32 원형). 비어 있으면 전송 비활성 -->
+  <g id="chat-input-empty">
+    <rect x="16" y="8" width="348" height="52" rx="12" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <text x="34" y="39" font-size="13" fill="#9CA3AF">메시지를 입력하세요…</text>
+    <circle cx="338" cy="34" r="16" fill="#C7D2FE"/>
+    <path d="M332 34 L344 34 M339 29 L344 34 L339 39" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <text x="16" y="76" font-size="11" fill="#9CA3AF">empty · 전송 비활성</text>
+  </g>
+  <g id="chat-input-focused">
+    <rect x="16" y="84" width="348" height="52" rx="12" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+    <text x="34" y="115" font-size="13" fill="#111827">지난달이랑 비교해줘</text>
+    <circle cx="338" cy="110" r="16" fill="#6366F1"/>
+    <path d="M332 110 L344 110 M339 105 L344 110 L339 115" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <text x="16" y="150" font-size="11" fill="#9CA3AF">focused · 입력됨</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="756" height="56" viewBox="0 0 756 56" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- PageTitle: 제목 22px/700 + 설명 13px + 우측 주요 동작 Button(primary) -->
+  <text x="0" y="26" font-size="22" font-weight="700" fill="#111827">페이지 제목</text>
+  <text x="0" y="50" font-size="13" fill="#6B7280">페이지에 대한 짧은 설명</text>
+  <g id="page-title-action">
+    <rect x="636" y="8" width="120" height="36" rx="8" fill="#6366F1"/>
+    <text x="696" y="31" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">+ 새로 만들기</text>
+  </g>
+</svg>

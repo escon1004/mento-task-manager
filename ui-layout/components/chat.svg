@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="836" viewBox="0 0 380 836" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- Agent Chat: 380 x 836, 배치 위치 (1060, 64) -->
+  <rect x="0" y="0" width="380" height="836" fill="#FFFFFF" stroke="#E5E7EB"/>
+
+  <g id="chat-header">
+    <rect x="0" y="0" width="380" height="56" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="28" cy="28" r="12" fill="#6366F1"/>
+    <text x="50" y="33" font-size="15" font-weight="600" fill="#111827">Agent</text>
+    <circle cx="106" cy="28" r="4" fill="#10B981"/>
+  </g>
+
+  <g id="chat-messages" font-size="13">
+    <g id="msg-agent-1">
+      <rect x="20" y="80" width="280" height="44" rx="12" fill="#F3F4F6"/>
+      <text x="36" y="107" fill="#374151">안녕하세요! 일정 관리를 도와드릴게요.</text>
+    </g>
+    <g id="msg-user-1">
+      <rect x="140" y="144" width="220" height="44" rx="12" fill="#6366F1"/>
+      <text x="156" y="171" fill="#FFFFFF">이번 주 지연된 task 알려줘</text>
+    </g>
+    <g id="msg-agent-2">
+      <rect x="20" y="208" width="300" height="132" rx="12" fill="#F3F4F6"/>
+      <text x="36" y="234" fill="#374151">지연된 task가 2건 있어요.</text>
+      <rect x="36" y="248" width="268" height="36" rx="8" fill="#FFFFFF"/>
+      <circle cx="54" cy="266" r="8" fill="#F59E0B"/>
+      <text x="70" y="270" font-size="12" fill="#111827">API 연동 · 박민수</text>
+      <text x="292" y="270" font-size="11" font-weight="600" fill="#DC2626" text-anchor="end">D+2</text>
+      <rect x="36" y="290" width="268" height="36" rx="8" fill="#FFFFFF"/>
+      <circle cx="54" cy="308" r="8" fill="#10B981"/>
+      <text x="70" y="312" font-size="12" fill="#111827">QA 시나리오 · 이지은</text>
+      <text x="292" y="312" font-size="11" font-weight="600" fill="#DC2626" text-anchor="end">D+1</text>
+    </g>
+    <g id="msg-suggestions" font-size="12">
+      <rect x="20" y="356" width="116" height="30" rx="15" fill="#FFFFFF" stroke="#C7D2FE"/>
+      <text x="78" y="375" fill="#4338CA" text-anchor="middle">담당자에게 알림</text>
+      <rect x="144" y="356" width="104" height="30" rx="15" fill="#FFFFFF" stroke="#C7D2FE"/>
+      <text x="196" y="375" fill="#4338CA" text-anchor="middle">일정 조정 제안</text>
+    </g>
+  </g>
+
+  <g id="chat-input">
+    <line x1="0" y1="748" x2="380" y2="748" stroke="#E5E7EB"/>
+    <rect x="16" y="764" width="348" height="52" rx="12" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <text x="34" y="795" font-size="13" fill="#9CA3AF">메시지를 입력하세요…</text>
+    <circle cx="338" cy="790" r="16" fill="#6366F1"/>
+    <path d="M332 790 L344 790 M339 785 L344 790 L339 795" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g class="area-label" font-size="12" font-weight="700" fill="#EF4444">
+    <text x="290" y="33">AGENT CHAT</text>
+  </g>
+</svg>

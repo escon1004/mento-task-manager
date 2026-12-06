@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="142" viewBox="0 0 290 142" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- MenuItem: 216x40, rx8, 아이콘 16 + 라벨 14px. 상태: default / hover / active -->
+  <g id="menu-item-default">
+    <rect x="1" y="1" width="216" height="40" rx="8" fill="#FFFFFF"/>
+    <rect x="17" y="13" width="16" height="16" rx="4" fill="#D1D5DB"/>
+    <text x="45" y="26" font-size="14" fill="#374151">프로젝트</text>
+  </g>
+  <g id="menu-item-hover">
+    <rect x="1" y="51" width="216" height="40" rx="8" fill="#F3F4F6"/>
+    <rect x="17" y="63" width="16" height="16" rx="4" fill="#9CA3AF"/>
+    <text x="45" y="76" font-size="14" fill="#111827">프로젝트</text>
+  </g>
+  <g id="menu-item-active">
+    <rect x="1" y="101" width="216" height="40" rx="8" fill="#EEF2FF"/>
+    <rect x="17" y="113" width="16" height="16" rx="4" fill="#6366F1"/>
+    <text x="45" y="126" font-size="14" font-weight="600" fill="#4338CA">대시보드</text>
+  </g>
+  <g font-size="11" fill="#9CA3AF">
+    <text x="232" y="25">default</text>
+    <text x="232" y="75">hover</text>
+    <text x="232" y="125">active</text>
+  </g>
+</svg>

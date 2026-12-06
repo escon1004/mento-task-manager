@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="64" viewBox="0 0 1440 64" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- Header: 1440 x 64, 배치 위치 (0, 0) -->
+  <rect x="0" y="0" width="1440" height="64" fill="#1F2937"/>
+
+  <g id="header-logo">
+    <rect x="20" y="18" width="28" height="28" rx="6" fill="#6366F1"/>
+    <text x="60" y="40" font-size="18" font-weight="700" fill="#FFFFFF">Mento</text>
+  </g>
+
+  <g id="header-search">
+    <rect x="440" y="16" width="560" height="32" rx="16" fill="#374151"/>
+    <text x="464" y="37" font-size="13" fill="#9CA3AF">Task, 팀원 검색…</text>
+  </g>
+
+  <g id="header-actions">
+    <circle cx="1340" cy="32" r="12" fill="#4B5563"/>
+    <circle cx="1390" cy="32" r="16" fill="#9CA3AF"/>
+  </g>
+
+  <g class="area-label" font-size="12" font-weight="700" fill="#FCA5A5">
+    <text x="1210" y="40">HEADER</text>
+  </g>
+</svg>

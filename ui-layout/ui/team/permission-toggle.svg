@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="56" viewBox="0 0 300 56" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- PermissionToggle: 32x18 스위치. on / off / locked(관리자 고정) / changed(저장 전 노란 배경) -->
+  <rect x="0" y="4" width="32" height="18" rx="9" fill="#6366F1"/><circle cx="23" cy="13" r="7" fill="#FFFFFF"/>
+  <rect x="70" y="4" width="32" height="18" rx="9" fill="#E5E7EB"/><circle cx="79" cy="13" r="7" fill="#FFFFFF"/>
+  <rect x="140" y="4" width="32" height="18" rx="9" fill="#C7D2FE"/><circle cx="163" cy="13" r="7" fill="#FFFFFF"/>
+  <rect x="204" y="0" width="64" height="26" rx="6" fill="#FEF3C7"/>
+  <rect x="220" y="4" width="32" height="18" rx="9" fill="#E5E7EB"/><circle cx="229" cy="13" r="7" fill="#FFFFFF"/>
+  <g font-size="11" fill="#9CA3AF" text-anchor="middle">
+    <text x="16" y="48">on</text><text x="86" y="48">off</text><text x="156" y="48">locked</text><text x="236" y="48">changed</text>
+  </g>
+</svg>

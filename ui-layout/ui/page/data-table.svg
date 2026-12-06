@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482" height="214" viewBox="0 0 482 214" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- DataTable: Card 기반, 가로 가변. 제목 + 헤더 행(h32) + 데이터 행(h40, 상태는 Badge) -->
+  <rect x="1" y="1" width="480" height="212" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="21" y="32" font-size="15" font-weight="600" fill="#111827">최근 작업</text>
+
+  <g id="table-header">
+    <rect x="1" y="48" width="480" height="32" fill="#F9FAFB"/>
+    <g font-size="12" font-weight="600" fill="#6B7280">
+      <text x="21" y="68">이름</text>
+      <text x="241" y="68">상태</text>
+      <text x="381" y="68">날짜</text>
+    </g>
+  </g>
+
+  <g id="table-rows">
+    <g stroke="#F3F4F6">
+      <line x1="1" y1="120" x2="481" y2="120"/>
+      <line x1="1" y1="160" x2="481" y2="160"/>
+    </g>
+    <g font-size="13" fill="#374151">
+      <text x="21" y="105">리포트 생성</text>
+      <text x="21" y="145">데이터 동기화</text>
+      <text x="21" y="185">알림 발송</text>
+      <text x="381" y="105">12.04</text>
+      <text x="381" y="145">12.05</text>
+      <text x="381" y="185">12.06</text>
+    </g>
+    <g font-size="12" font-weight="600" text-anchor="middle">
+      <rect x="241" y="89" width="56" height="22" rx="11" fill="#D1FAE5"/>
+      <text x="269" y="104" fill="#047857">완료</text>
+      <rect x="241" y="129" width="64" height="22" rx="11" fill="#FEF3C7"/>
+      <text x="273" y="144" fill="#B45309">진행중</text>
+      <rect x="241" y="169" width="52" height="22" rx="11" fill="#FEE2E2"/>
+      <text x="267" y="184" fill="#B91C1C">오류</text>
+    </g>
+  </g>
+</svg>

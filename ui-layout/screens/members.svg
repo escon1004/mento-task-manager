@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 자동 생성 파일: components/, pages/ 를 수정한 뒤 build.ps1 을 실행하세요 -->
+  <rect width="1440" height="900" fill="#F4F5F7"/>
+  <g id="header">
+  <!-- Header: 1440 x 64, 배치 위치 (0, 0) -->
+  <rect x="0" y="0" width="1440" height="64" fill="#1F2937"/>
+
+  <g id="header-logo">
+    <rect x="20" y="18" width="28" height="28" rx="6" fill="#6366F1"/>
+    <text x="60" y="40" font-size="18" font-weight="700" fill="#FFFFFF">Mento</text>
+  </g>
+
+  <g id="header-search">
+    <rect x="440" y="16" width="560" height="32" rx="16" fill="#374151"/>
+    <text x="464" y="37" font-size="13" fill="#9CA3AF">Task, 팀원 검색…</text>
+  </g>
+
+  <g id="header-actions">
+    <circle cx="1340" cy="32" r="12" fill="#4B5563"/>
+    <circle cx="1390" cy="32" r="16" fill="#9CA3AF"/>
+  </g>
+
+  <g class="area-label" font-size="12" font-weight="700" fill="#FCA5A5">
+    <text x="1210" y="40">HEADER</text>
+  </g>
+  </g>
+  <g id="sidebar" transform="translate(0, 64)">
+  <!-- Left Menu: 240 x 836, 배치 위치 (0, 64)
+       맨 위 ProjectSwitcher(현재 프로젝트, 누르면 검색 드롭다운) → 아래 메뉴는 모두 선택한 프로젝트 기준
+       모든 항목은 기본 상태로 그리고, 화면별 활성 항목은 build.ps1 이 위에 덧그립니다.
+       항목 y: 대시보드 108 / 칸반 보드 156 / 간트 차트 204 / 내 작업 252 / 팀원 관리 340 / 권한 관리 388 / 설정 740 -->
+  <rect x="0" y="0" width="240" height="836" fill="#FFFFFF" stroke="#E5E7EB"/>
+
+  <g id="project-switcher">
+    <rect x="12.5" y="16.5" width="215" height="47" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="24" y="28" width="24" height="24" rx="6" fill="#6366F1"/>
+    <text x="36" y="45" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+    <text x="58" y="37" font-size="13" font-weight="600" fill="#111827">모바일 앱 리뉴얼</text>
+    <text x="58" y="53" font-size="11" fill="#9CA3AF">Task 48 · 팀원 6</text>
+    <path d="M206 37 L210 41 L214 37" stroke="#6B7280" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g id="menu-work">
+    <text x="24" y="92" font-size="11" font-weight="600" fill="#9CA3AF" letter-spacing="1">WORK</text>
+    <g fill="#D1D5DB">
+      <rect x="28" y="120" width="16" height="16" rx="4"/>
+      <rect x="28" y="168" width="16" height="16" rx="4"/>
+      <rect x="28" y="216" width="16" height="16" rx="4"/>
+      <rect x="28" y="264" width="16" height="16" rx="4"/>
+    </g>
+    <g font-size="14" fill="#374151">
+      <text x="56" y="133">대시보드</text>
+      <text x="56" y="181">칸반 보드</text>
+      <text x="56" y="229">간트 차트</text>
+      <text x="56" y="277">내 작업</text>
+    </g>
+    <rect x="192" y="264" width="24" height="18" rx="9" fill="#EEF2FF"/>
+    <text x="204" y="277" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">5</text>
+  </g>
+
+  <g id="menu-team">
+    <text x="24" y="324" font-size="11" font-weight="600" fill="#9CA3AF" letter-spacing="1">TEAM</text>
+    <g fill="#D1D5DB">
+      <rect x="28" y="352" width="16" height="16" rx="4"/>
+      <rect x="28" y="400" width="16" height="16" rx="4"/>
+    </g>
+    <g font-size="14" fill="#374151">
+      <text x="56" y="365">팀원 관리</text>
+      <text x="56" y="413">권한 관리</text>
+    </g>
+  </g>
+
+  <g id="menu-bottom">
+    <line x1="12" y1="728" x2="228" y2="728" stroke="#F3F4F6"/>
+    <rect x="28" y="752" width="16" height="16" rx="4" fill="#D1D5DB"/>
+    <text x="56" y="765" font-size="14" fill="#374151">설정</text>
+  </g>
+
+  <g class="area-label" font-size="12" font-weight="700" fill="#EF4444">
+    <text x="150" y="816">LEFT MENU</text>
+  </g>
+    <g id="menu-active">
+      <rect x="12" y="340" width="216" height="40" rx="8" fill="#EEF2FF"/>
+      <rect x="28" y="352" width="16" height="16" rx="4" fill="#6366F1"/>
+      <text x="56" y="365" font-size="14" font-weight="600" fill="#4338CA">팀원 관리</text>
+    </g>  </g>
+  <g id="page" transform="translate(240, 64)">
+  <!-- 팀원 관리 (선택한 프로젝트 기준): 프로젝트 멤버 목록 + 프로젝트 역할 + 업무량, 이번 주 팀원 일정 -->
+  <rect x="0" y="0" width="820" height="836" fill="#F4F5F7"/>
+
+  <g id="page-title">
+    <text x="32" y="46" font-size="22" font-weight="700" fill="#111827">팀원 관리</text>
+    <text x="32" y="70" font-size="13" fill="#6B7280">모바일 앱 리뉴얼 · 멤버 6명 · 초대 대기 1명</text>
+    <rect x="668" y="30" width="120" height="36" rx="8" fill="#6366F1"/>
+    <text x="728" y="53" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">+ 팀원 추가</text>
+  </g>
+
+  <g id="tabs" font-size="13">
+    <line x1="32" y1="116" x2="788" y2="116" stroke="#E5E7EB"/>
+    <text x="32" y="104" font-weight="600" fill="#4338CA">프로젝트 멤버 <tspan font-size="12" fill="#6366F1">6</tspan></text>
+    <rect x="32" y="114" width="108" height="3" rx="1.5" fill="#6366F1"/>
+    <text x="164" y="104" fill="#6B7280">전체 팀원 <tspan font-size="12">12</tspan></text>
+  </g>
+
+  <g id="toolbar" font-size="13">
+    <rect x="32.5" y="130.5" width="239" height="33" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <circle cx="50" cy="146" r="6" fill="none" stroke="#9CA3AF" stroke-width="1.5"/>
+    <line x1="54.5" y1="150.5" x2="58" y2="154" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="66" y="152" fill="#9CA3AF">이름, 이메일 검색</text>
+    <rect x="284.5" y="130.5" width="105" height="33" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="298" y="152" fill="#374151">모든 역할 ▾</text>
+    <text x="788" y="152" font-size="12" font-weight="600" fill="#4338CA" text-anchor="end">역할별 권한 보기 →</text>
+  </g>
+
+  <g id="member-table">
+    <rect x="32" y="178" width="756" height="392" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="33" y="179" width="754" height="32" rx="9" fill="#F9FAFB"/>
+    <rect x="33" y="195" width="754" height="16" fill="#F9FAFB"/>
+    <g font-size="12" font-weight="600" fill="#6B7280">
+      <text x="52" y="199">이름</text><text x="262" y="199">직무</text><text x="358" y="199">프로젝트 역할</text>
+      <text x="488" y="199">진행중 Task</text><text x="622" y="199">상태</text>
+    </g>
+    <g stroke="#F3F4F6">
+      <line x1="33" y1="261" x2="787" y2="261"/><line x1="33" y1="311" x2="787" y2="311"/>
+      <line x1="33" y1="361" x2="787" y2="361"/><line x1="33" y1="411" x2="787" y2="411"/>
+      <line x1="33" y1="461" x2="787" y2="461"/><line x1="33" y1="511" x2="787" y2="511"/>
+    </g>
+
+    <!-- 이름 -->
+    <g font-size="13">
+      <circle cx="66" cy="236" r="14" fill="#6366F1"/><text x="88" y="233" font-weight="600" fill="#111827">김하늘</text><text x="88" y="249" font-size="11" fill="#9CA3AF">haneul@example.com</text>
+      <circle cx="66" cy="286" r="14" fill="#F59E0B"/><text x="88" y="283" font-weight="600" fill="#111827">박민수</text><text x="88" y="299" font-size="11" fill="#9CA3AF">minsu@example.com</text>
+      <circle cx="66" cy="336" r="14" fill="#0EA5E9"/><text x="88" y="333" font-weight="600" fill="#111827">정다온</text><text x="88" y="349" font-size="11" fill="#9CA3AF">daon@example.com</text>
+      <circle cx="66" cy="386" r="14" fill="#EC4899"/><text x="88" y="383" font-weight="600" fill="#111827">최유진</text><text x="88" y="399" font-size="11" fill="#9CA3AF">yujin@example.com</text>
+      <circle cx="66" cy="436" r="14" fill="#10B981"/><text x="88" y="433" font-weight="600" fill="#111827">이지은</text><text x="88" y="449" font-size="11" fill="#9CA3AF">jieun@example.com</text>
+      <circle cx="66" cy="486" r="14" fill="#64748B"/><text x="88" y="483" font-weight="600" fill="#111827">한서준</text><text x="88" y="499" font-size="11" fill="#9CA3AF">seojun@partner.example.com</text>
+      <circle cx="66" cy="536" r="13.5" fill="#FFFFFF" stroke="#9CA3AF" stroke-dasharray="3 2"/>
+      <text x="88" y="533" font-weight="600" fill="#6B7280">yoon@example.com</text><text x="88" y="549" font-size="11" fill="#9CA3AF">초대 메일 발송 · 12.05</text>
+    </g>
+    <!-- 직무 -->
+    <g font-size="13" fill="#374151">
+      <text x="262" y="240">PM</text><text x="262" y="290">백엔드</text><text x="262" y="340">프론트엔드</text>
+      <text x="262" y="390">디자인</text><text x="262" y="440">QA</text><text x="262" y="490">외부 협력</text>
+      <text x="262" y="540" fill="#9CA3AF">–</text>
+    </g>
+    <!-- 프로젝트 역할 (드롭다운으로 변경) -->
+    <g font-size="12" font-weight="600">
+      <rect x="358" y="224" width="76" height="24" rx="12" fill="#EDE9FE"/><text x="370" y="240" fill="#6D28D9">관리자 ▾</text>
+      <rect x="358" y="274" width="76" height="24" rx="12" fill="#E0E7FF"/><text x="370" y="290" fill="#4338CA">매니저 ▾</text>
+      <rect x="358" y="324" width="64" height="24" rx="12" fill="#F3F4F6"/><text x="370" y="340" fill="#374151">멤버 ▾</text>
+      <rect x="358" y="374" width="64" height="24" rx="12" fill="#F3F4F6"/><text x="370" y="390" fill="#374151">멤버 ▾</text>
+      <rect x="358" y="424" width="64" height="24" rx="12" fill="#F3F4F6"/><text x="370" y="440" fill="#374151">멤버 ▾</text>
+      <rect x="358.5" y="474.5" width="63" height="23" rx="11.5" fill="#FFFFFF" stroke="#D1D5DB"/><text x="370" y="490" fill="#6B7280">뷰어 ▾</text>
+      <rect x="358" y="524" width="64" height="24" rx="12" fill="#F3F4F6"/><text x="370" y="540" fill="#374151">멤버 ▾</text>
+    </g>
+    <!-- 업무량 (최대 6건 기준) -->
+    <g font-size="12" fill="#374151">
+      <rect x="488" y="233" width="80" height="6" rx="3" fill="#F3F4F6"/><rect x="488" y="233" width="53" height="6" rx="3" fill="#6366F1"/><text x="578" y="240">4건</text>
+      <rect x="488" y="283" width="80" height="6" rx="3" fill="#EF4444"/><text x="578" y="290" font-weight="600" fill="#DC2626">6건</text>
+      <rect x="488" y="333" width="80" height="6" rx="3" fill="#F3F4F6"/><rect x="488" y="333" width="67" height="6" rx="3" fill="#6366F1"/><text x="578" y="340">5건</text>
+      <rect x="488" y="383" width="80" height="6" rx="3" fill="#F3F4F6"/><rect x="488" y="383" width="40" height="6" rx="3" fill="#6366F1"/><text x="578" y="390">3건</text>
+      <rect x="488" y="433" width="80" height="6" rx="3" fill="#F3F4F6"/><rect x="488" y="433" width="53" height="6" rx="3" fill="#6366F1"/><text x="578" y="440">4건</text>
+      <rect x="488" y="483" width="80" height="6" rx="3" fill="#F3F4F6"/><text x="578" y="490" fill="#9CA3AF">0건</text>
+      <text x="488" y="540" fill="#9CA3AF">–</text>
+    </g>
+    <!-- 상태 -->
+    <g font-size="12" font-weight="600" text-anchor="middle">
+      <rect x="622" y="225" width="56" height="22" rx="11" fill="#D1FAE5"/><text x="650" y="240" fill="#047857">활동중</text>
+      <rect x="622" y="275" width="56" height="22" rx="11" fill="#D1FAE5"/><text x="650" y="290" fill="#047857">활동중</text>
+      <rect x="622" y="325" width="56" height="22" rx="11" fill="#D1FAE5"/><text x="650" y="340" fill="#047857">활동중</text>
+      <rect x="622" y="375" width="56" height="22" rx="11" fill="#D1FAE5"/><text x="650" y="390" fill="#047857">활동중</text>
+      <rect x="622" y="425" width="88" height="22" rx="11" fill="#F3F4F6"/><text x="666" y="440" fill="#4B5563">휴가 ~12.08</text>
+      <rect x="622" y="475" width="56" height="22" rx="11" fill="#D1FAE5"/><text x="650" y="490" fill="#047857">활동중</text>
+      <rect x="622" y="525" width="68" height="22" rx="11" fill="#FEF3C7"/><text x="656" y="540" fill="#B45309">초대 대기</text>
+    </g>
+    <!-- 동작 -->
+    <g fill="#9CA3AF">
+      <circle cx="758" cy="236" r="2"/><circle cx="766" cy="236" r="2"/><circle cx="774" cy="236" r="2"/>
+      <circle cx="758" cy="286" r="2"/><circle cx="766" cy="286" r="2"/><circle cx="774" cy="286" r="2"/>
+      <circle cx="758" cy="336" r="2"/><circle cx="766" cy="336" r="2"/><circle cx="774" cy="336" r="2"/>
+      <circle cx="758" cy="386" r="2"/><circle cx="766" cy="386" r="2"/><circle cx="774" cy="386" r="2"/>
+      <circle cx="758" cy="436" r="2"/><circle cx="766" cy="436" r="2"/><circle cx="774" cy="436" r="2"/>
+      <circle cx="758" cy="486" r="2"/><circle cx="766" cy="486" r="2"/><circle cx="774" cy="486" r="2"/>
+    </g>
+    <text x="776" y="540" font-size="12" font-weight="600" fill="#4338CA" text-anchor="end">재전송</text>
+  </g>
+
+  <g id="weekly-schedule">
+    <rect x="32" y="586" width="756" height="218" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="52" y="616" font-size="15" font-weight="600" fill="#111827">이번 주 팀원 일정</text>
+    <g font-size="11" fill="#6B7280">
+      <rect x="560" y="606" width="12" height="12" rx="3" fill="#E0E7FF"/><text x="578" y="616">1–3건</text>
+      <rect x="624" y="606" width="12" height="12" rx="3" fill="#FEE2E2"/><text x="642" y="616">4건 이상</text>
+      <rect x="704" y="606" width="12" height="12" rx="3" fill="#F3F4F6"/><text x="722" y="616">휴가</text>
+    </g>
+    <g font-size="12" font-weight="600" fill="#6B7280" text-anchor="middle">
+      <text x="62" y="640" text-anchor="start">팀원</text>
+      <text x="258" y="640">월 7</text><text x="374" y="640">화 8</text><text x="490" y="640">수 9</text>
+      <text x="606" y="640">목 10</text><text x="722" y="640">금 11</text>
+    </g>
+    <g font-size="12" fill="#111827">
+      <circle cx="62" cy="660" r="8" fill="#6366F1"/><text x="76" y="664">김하늘</text>
+      <circle cx="62" cy="685" r="8" fill="#F59E0B"/><text x="76" y="689">박민수</text>
+      <circle cx="62" cy="710" r="8" fill="#0EA5E9"/><text x="76" y="714">정다온</text>
+      <circle cx="62" cy="735" r="8" fill="#EC4899"/><text x="76" y="739">최유진</text>
+      <circle cx="62" cy="760" r="8" fill="#10B981"/><text x="76" y="764">이지은</text>
+      <circle cx="62" cy="785" r="8" fill="#64748B"/><text x="76" y="789">한서준</text>
+    </g>
+    <!-- 셀: x = 204 + 116*요일, 너비 108 / 행 y = 651 + 25*순번 -->
+    <g font-size="11" font-weight="600" text-anchor="middle">
+      <g fill="#E0E7FF">
+        <rect x="204" y="651" width="108" height="19" rx="4"/><rect x="320" y="651" width="108" height="19" rx="4"/><rect x="436" y="651" width="108" height="19" rx="4"/><rect x="552" y="651" width="108" height="19" rx="4"/><rect x="668" y="651" width="108" height="19" rx="4"/>
+        <rect x="436" y="676" width="108" height="19" rx="4"/><rect x="552" y="676" width="108" height="19" rx="4"/><rect x="668" y="676" width="108" height="19" rx="4"/>
+        <rect x="204" y="701" width="108" height="19" rx="4"/><rect x="320" y="701" width="108" height="19" rx="4"/><rect x="436" y="701" width="108" height="19" rx="4"/><rect x="552" y="701" width="108" height="19" rx="4"/><rect x="668" y="701" width="108" height="19" rx="4"/>
+        <rect x="204" y="726" width="108" height="19" rx="4"/><rect x="320" y="726" width="108" height="19" rx="4"/><rect x="436" y="726" width="108" height="19" rx="4"/><rect x="552" y="726" width="108" height="19" rx="4"/>
+        <rect x="436" y="751" width="108" height="19" rx="4"/><rect x="552" y="751" width="108" height="19" rx="4"/><rect x="668" y="751" width="108" height="19" rx="4"/>
+        <rect x="436" y="776" width="108" height="19" rx="4"/>
+      </g>
+      <g fill="#FEE2E2"><rect x="204" y="676" width="108" height="19" rx="4"/><rect x="320" y="676" width="108" height="19" rx="4"/></g>
+      <rect x="204" y="751" width="224" height="19" rx="4" fill="#F3F4F6"/>
+
+      <g fill="#4338CA">
+        <text x="258" y="665">2건</text><text x="374" y="665">3건</text><text x="490" y="665">2건</text><text x="606" y="665">2건</text><text x="722" y="665">1건</text>
+        <text x="490" y="690">3건</text><text x="606" y="690">3건</text><text x="722" y="690">2건</text>
+        <text x="258" y="715">2건</text><text x="374" y="715">2건</text><text x="490" y="715">3건</text><text x="606" y="715">1건</text><text x="722" y="715">1건</text>
+        <text x="258" y="740">1건</text><text x="374" y="740">2건</text><text x="490" y="740">1건</text><text x="606" y="740">2건</text>
+        <text x="490" y="765">3건</text><text x="606" y="765">3건</text><text x="722" y="765">2건</text>
+        <text x="490" y="790">1건</text>
+      </g>
+      <g fill="#B91C1C"><text x="258" y="690">4건</text><text x="374" y="690">4건</text></g>
+      <text x="316" y="765" fill="#6B7280">휴가</text>
+      <g fill="#D1D5DB" font-weight="400"><text x="722" y="740">–</text><text x="258" y="790">–</text><text x="374" y="790">–</text><text x="606" y="790">–</text><text x="722" y="790">–</text></g>
+    </g>
+  </g>
+
+  <g class="area-label" font-size="12" font-weight="700" fill="#EF4444">
+    <text x="600" y="53">PAGE</text>
+  </g>
+  </g>
+  <g id="chat" transform="translate(1060, 64)">
+  <!-- Agent Chat: 380 x 836, 배치 위치 (1060, 64) -->
+  <rect x="0" y="0" width="380" height="836" fill="#FFFFFF" stroke="#E5E7EB"/>
+
+  <g id="chat-header">
+    <rect x="0" y="0" width="380" height="56" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="28" cy="28" r="12" fill="#6366F1"/>
+    <text x="50" y="33" font-size="15" font-weight="600" fill="#111827">Agent</text>
+    <circle cx="106" cy="28" r="4" fill="#10B981"/>
+  </g>
+
+  <g id="chat-messages" font-size="13">
+    <g id="msg-agent-1">
+      <rect x="20" y="80" width="280" height="44" rx="12" fill="#F3F4F6"/>
+      <text x="36" y="107" fill="#374151">안녕하세요! 일정 관리를 도와드릴게요.</text>
+    </g>
+    <g id="msg-user-1">
+      <rect x="140" y="144" width="220" height="44" rx="12" fill="#6366F1"/>
+      <text x="156" y="171" fill="#FFFFFF">이번 주 지연된 task 알려줘</text>
+    </g>
+    <g id="msg-agent-2">
+      <rect x="20" y="208" width="300" height="132" rx="12" fill="#F3F4F6"/>
+      <text x="36" y="234" fill="#374151">지연된 task가 2건 있어요.</text>
+      <rect x="36" y="248" width="268" height="36" rx="8" fill="#FFFFFF"/>
+      <circle cx="54" cy="266" r="8" fill="#F59E0B"/>
+      <text x="70" y="270" font-size="12" fill="#111827">API 연동 · 박민수</text>
+      <text x="292" y="270" font-size="11" font-weight="600" fill="#DC2626" text-anchor="end">D+2</text>
+      <rect x="36" y="290" width="268" height="36" rx="8" fill="#FFFFFF"/>
+      <circle cx="54" cy="308" r="8" fill="#10B981"/>
+      <text x="70" y="312" font-size="12" fill="#111827">QA 시나리오 · 이지은</text>
+      <text x="292" y="312" font-size="11" font-weight="600" fill="#DC2626" text-anchor="end">D+1</text>
+    </g>
+    <g id="msg-suggestions" font-size="12">
+      <rect x="20" y="356" width="116" height="30" rx="15" fill="#FFFFFF" stroke="#C7D2FE"/>
+      <text x="78" y="375" fill="#4338CA" text-anchor="middle">담당자에게 알림</text>
+      <rect x="144" y="356" width="104" height="30" rx="15" fill="#FFFFFF" stroke="#C7D2FE"/>
+      <text x="196" y="375" fill="#4338CA" text-anchor="middle">일정 조정 제안</text>
+    </g>
+  </g>
+
+  <g id="chat-input">
+    <line x1="0" y1="748" x2="380" y2="748" stroke="#E5E7EB"/>
+    <rect x="16" y="764" width="348" height="52" rx="12" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <text x="34" y="795" font-size="13" fill="#9CA3AF">메시지를 입력하세요…</text>
+    <circle cx="338" cy="790" r="16" fill="#6366F1"/>
+    <path d="M332 790 L344 790 M339 785 L344 790 L339 795" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g class="area-label" font-size="12" font-weight="700" fill="#EF4444">
+    <text x="290" y="33">AGENT CHAT</text>
+  </g>
+  </g>
+</svg>

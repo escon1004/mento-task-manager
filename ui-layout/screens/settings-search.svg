@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 자동 생성 파일: components/, pages/ 를 수정한 뒤 build.ps1 을 실행하세요 -->
+  <rect width="1440" height="900" fill="#F4F5F7"/>
+  <g id="header">
+  <!-- Header: 1440 x 64, 배치 위치 (0, 0) -->
+  <rect x="0" y="0" width="1440" height="64" fill="#1F2937"/>
+
+  <g id="header-logo">
+    <rect x="20" y="18" width="28" height="28" rx="6" fill="#6366F1"/>
+    <text x="60" y="40" font-size="18" font-weight="700" fill="#FFFFFF">Mento</text>
+  </g>
+
+  <g id="header-search">
+    <rect x="440" y="16" width="560" height="32" rx="16" fill="#374151"/>
+    <text x="464" y="37" font-size="13" fill="#9CA3AF">Task, 팀원 검색…</text>
+  </g>
+
+  <g id="header-actions">
+    <circle cx="1340" cy="32" r="12" fill="#4B5563"/>
+    <circle cx="1390" cy="32" r="16" fill="#9CA3AF"/>
+  </g>
+
+  <g class="area-label" font-size="12" font-weight="700" fill="#FCA5A5">
+    <text x="1210" y="40">HEADER</text>
+  </g>
+  </g>
+  <g id="sidebar" transform="translate(0, 64)">
+  <!-- Left Menu: 240 x 836, 배치 위치 (0, 64)
+       맨 위 ProjectSwitcher(현재 프로젝트, 누르면 검색 드롭다운) → 아래 메뉴는 모두 선택한 프로젝트 기준
+       모든 항목은 기본 상태로 그리고, 화면별 활성 항목은 build.ps1 이 위에 덧그립니다.
+       항목 y: 대시보드 108 / 칸반 보드 156 / 간트 차트 204 / 내 작업 252 / 팀원 관리 340 / 권한 관리 388 / 설정 740 -->
+  <rect x="0" y="0" width="240" height="836" fill="#FFFFFF" stroke="#E5E7EB"/>
+
+  <g id="project-switcher">
+    <rect x="12.5" y="16.5" width="215" height="47" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="24" y="28" width="24" height="24" rx="6" fill="#6366F1"/>
+    <text x="36" y="45" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+    <text x="58" y="37" font-size="13" font-weight="600" fill="#111827">모바일 앱 리뉴얼</text>
+    <text x="58" y="53" font-size="11" fill="#9CA3AF">Task 48 · 팀원 6</text>
+    <path d="M206 37 L210 41 L214 37" stroke="#6B7280" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g id="menu-work">
+    <text x="24" y="92" font-size="11" font-weight="600" fill="#9CA3AF" letter-spacing="1">WORK</text>
+    <g fill="#D1D5DB">
+      <rect x="28" y="120" width="16" height="16" rx="4"/>
+      <rect x="28" y="168" width="16" height="16" rx="4"/>
+      <rect x="28" y="216" width="16" height="16" rx="4"/>
+      <rect x="28" y="264" width="16" height="16" rx="4"/>
+    </g>
+    <g font-size="14" fill="#374151">
+      <text x="56" y="133">대시보드</text>
+      <text x="56" y="181">칸반 보드</text>
+      <text x="56" y="229">간트 차트</text>
+      <text x="56" y="277">내 작업</text>
+    </g>
+    <rect x="192" y="264" width="24" height="18" rx="9" fill="#EEF2FF"/>
+    <text x="204" y="277" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">5</text>
+  </g>
+
+  <g id="menu-team">
+    <text x="24" y="324" font-size="11" font-weight="600" fill="#9CA3AF" letter-spacing="1">TEAM</text>
+    <g fill="#D1D5DB">
+      <rect x="28" y="352" width="16" height="16" rx="4"/>
+      <rect x="28" y="400" width="16" height="16" rx="4"/>
+    </g>
+    <g font-size="14" fill="#374151">
+      <text x="56" y="365">팀원 관리</text>
+      <text x="56" y="413">권한 관리</text>
+    </g>
+  </g>
+
+  <g id="menu-bottom">
+    <line x1="12" y1="728" x2="228" y2="728" stroke="#F3F4F6"/>
+    <rect x="28" y="752" width="16" height="16" rx="4" fill="#D1D5DB"/>
+    <text x="56" y="765" font-size="14" fill="#374151">설정</text>
+  </g>
+
+  <g class="area-label" font-size="12" font-weight="700" fill="#EF4444">
+    <text x="150" y="816">LEFT MENU</text>
+  </g>
+    <g id="menu-active">
+      <rect x="12" y="740" width="216" height="40" rx="8" fill="#EEF2FF"/>
+      <rect x="28" y="752" width="16" height="16" rx="4" fill="#6366F1"/>
+      <text x="56" y="765" font-size="14" font-weight="600" fill="#4338CA">설정</text>
+    </g>  </g>
+  <g id="page" transform="translate(240, 64)">
+  <!-- 설정 > 검색: Qdrant 연결 + 하이브리드 검색 방식 + 색인 상태 + 검색 테스트. 워크스페이스 공통, 관리자만 변경 -->
+  <rect x="0" y="0" width="820" height="836" fill="#F4F5F7"/>
+
+  <g id="page-title">
+    <text x="32" y="46" font-size="22" font-weight="700" fill="#111827">설정</text>
+    <text x="32" y="70" font-size="13" fill="#6B7280">워크스페이스 공통 · 관리자만 변경할 수 있어요 · 마지막 저장 12.06 김하늘</text>
+    <rect x="664" y="30" width="124" height="36" rx="8" fill="#6366F1"/>
+    <text x="726" y="53" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">변경사항 저장</text>
+  </g>
+
+  <g id="settings-tabs" font-size="14">
+    <text x="32" y="108" fill="#6B7280">일반</text>
+    <text x="92" y="108" fill="#6B7280">팀·초대</text>
+    <text x="170" y="108" fill="#6B7280">LLM</text>
+    <text x="230" y="108" font-weight="600" fill="#4338CA">검색</text>
+    <rect x="226" y="121" width="36" height="3" rx="1.5" fill="#6366F1"/>
+    <text x="290" y="108" fill="#6B7280">메모리</text>
+    <text x="362" y="108" fill="#6B7280">알림</text>
+    <line x1="32" y1="124.5" x2="788" y2="124.5" stroke="#E5E7EB"/>
+  </g>
+
+  <!-- Qdrant 연결 -->
+  <g id="qdrant-connection">
+    <rect x="32.5" y="140.5" width="755" height="151" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="56" y="170" font-size="15" font-weight="600" fill="#111827">Qdrant 연결</text>
+    <text x="56" y="190" font-size="12" fill="#6B7280">백엔드가 이 주소로 Qdrant에 접속해 Task·댓글 벡터를 저장하고 검색해요</text>
+    <circle cx="530" cy="171" r="4" fill="#10B981"/>
+    <text x="540" y="175" font-size="12" font-weight="600" fill="#047857">연결됨 · v1.15 · 12ms</text>
+    <rect x="660.5" y="155.5" width="111" height="31" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="716" y="176" font-size="13" font-weight="600" fill="#374151" text-anchor="middle">연결 테스트</text>
+
+    <g font-size="13" font-weight="600" fill="#374151">
+      <text x="56" y="226">URL</text><text x="372" y="226">API 키</text><text x="608" y="226">컬렉션 이름</text>
+    </g>
+    <g font-size="14" fill="#111827">
+      <rect x="56.5" y="234.5" width="299" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="72" y="259">http://localhost:6333</text>
+      <rect x="372.5" y="234.5" width="219" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="388" y="259" fill="#9CA3AF">키 없음 (선택 입력)</text>
+      <rect x="608.5" y="234.5" width="155" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="624" y="259">mento_tasks</text>
+    </g>
+  </g>
+
+  <!-- 하이브리드 검색 -->
+  <g id="hybrid-search">
+    <rect x="32.5" y="306.5" width="755" height="219" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="56" y="336" font-size="15" font-weight="600" fill="#111827">하이브리드 검색</text>
+    <text x="56" y="356" font-size="12" fill="#6B7280">헤더 검색창 · 칸반 검색 · Agent가 같은 방식으로 Task를 찾아요. 의미 검색과 키워드 검색 결과를 RRF로 합쳐요</text>
+
+    <g font-size="13" font-weight="600" fill="#374151">
+      <text x="56" y="392">기본 검색 방식</text><text x="412" y="392">임베딩 모델</text>
+      <text x="56" y="466">색인 대상</text><text x="412" y="466">키워드 검색 (BM25)</text><text x="648" y="466">후보 수</text>
+    </g>
+
+    <rect x="56" y="400" width="330" height="40" rx="8" fill="#F3F4F6"/>
+    <rect x="60" y="404" width="118" height="32" rx="6" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <g font-size="13" text-anchor="middle">
+      <text x="119" y="425" font-weight="600" fill="#4338CA">하이브리드</text>
+      <text x="230" y="425" fill="#6B7280">의미</text>
+      <text x="330" y="425" fill="#6B7280">키워드</text>
+    </g>
+
+    <rect x="412.5" y="400.5" width="351" height="39" rx="8" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <text x="428" y="425" font-size="14" fill="#111827">bge-m3 · 1024차원</text>
+    <text x="748" y="425" font-size="12" font-weight="600" fill="#4338CA" text-anchor="end">LLM 설정에서 변경</text>
+
+    <g font-size="13" fill="#374151">
+      <rect x="56" y="480" width="18" height="18" rx="4" fill="#6366F1"/><path d="M60 489 L64 493 L70 485" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="82" y="494">Task 제목·설명</text>
+      <rect x="186" y="480" width="18" height="18" rx="4" fill="#6366F1"/><path d="M190 489 L194 493 L200 485" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="212" y="494">체크리스트</text>
+      <rect x="296" y="480" width="18" height="18" rx="4" fill="#6366F1"/><path d="M300 489 L304 493 L310 485" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="322" y="494">댓글</text>
+    </g>
+
+    <g font-size="14" fill="#111827">
+      <rect x="412.5" y="474.5" width="219" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="428" y="499">한글 2글자 단위 토큰</text>
+      <path d="M608 491 L613 496 L618 491" stroke="#6B7280" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <rect x="648.5" y="474.5" width="115" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="664" y="499">50</text>
+      <text x="748" y="499" font-size="12" fill="#9CA3AF" text-anchor="end">건씩</text>
+    </g>
+  </g>
+
+  <!-- 색인 상태 -->
+  <g id="index-status">
+    <rect x="32.5" y="540.5" width="369" height="271" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="56" y="570" font-size="15" font-weight="600" fill="#111827">색인 상태</text>
+    <rect x="300" y="556" width="84" height="22" rx="11" fill="#D1FAE5"/>
+    <text x="342" y="571" font-size="12" font-weight="600" fill="#047857" text-anchor="middle">최신 · 대기 0</text>
+    <text x="56" y="598" font-size="12" fill="#6B7280">컬렉션 mento_tasks_v1 → 별칭 mento_tasks</text>
+
+    <g text-anchor="middle">
+      <rect x="56" y="614" width="98" height="64" rx="8" fill="#F9FAFB"/>
+      <text x="105" y="644" font-size="20" font-weight="700" fill="#111827">127</text>
+      <text x="105" y="664" font-size="12" fill="#6B7280">Task</text>
+      <rect x="166" y="614" width="98" height="64" rx="8" fill="#F9FAFB"/>
+      <text x="215" y="644" font-size="20" font-weight="700" fill="#111827">342</text>
+      <text x="215" y="664" font-size="12" fill="#6B7280">댓글</text>
+      <rect x="276" y="614" width="102" height="64" rx="8" fill="#F9FAFB"/>
+      <text x="327" y="644" font-size="20" font-weight="700" fill="#111827">469</text>
+      <text x="327" y="664" font-size="12" fill="#6B7280">벡터 합계</text>
+    </g>
+    <text x="56" y="704" font-size="13" fill="#374151">마지막 색인 12.06 10:12 · 키워드 전용 0건</text>
+
+    <rect x="56.5" y="720.5" width="131" height="35" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="122" y="743" font-size="13" font-weight="600" fill="#374151" text-anchor="middle">전체 재색인</text>
+    <text x="56" y="782" font-size="11.5" fill="#6B7280">재색인은 새 컬렉션을 다 만든 뒤 별칭을 옮겨요.</text>
+    <text x="56" y="798" font-size="11.5" fill="#6B7280">그동안에도 검색은 계속 돼요.</text>
+  </g>
+
+  <!-- 검색 테스트 -->
+  <g id="search-test">
+    <rect x="418.5" y="540.5" width="369" height="271" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="442" y="570" font-size="15" font-weight="600" fill="#111827">검색 테스트</text>
+    <text x="764" y="570" font-size="12" fill="#6B7280" text-anchor="end">모바일 앱 리뉴얼</text>
+
+    <rect x="442.5" y="584.5" width="245" height="35" rx="8" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+    <text x="456" y="607" font-size="14" fill="#111827">결제 오류</text>
+    <rect x="696" y="584" width="68" height="36" rx="8" fill="#6366F1"/>
+    <text x="730" y="607" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">검색</text>
+
+    <rect x="442" y="630" width="104" height="20" rx="10" fill="#EEF2FF"/>
+    <text x="494" y="644" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">하이브리드 · 38ms</text>
+    <text x="764" y="644" font-size="11" fill="#9CA3AF" text-anchor="end">3건</text>
+
+    <g font-size="13">
+      <line x1="442" y1="660.5" x2="764" y2="660.5" stroke="#F3F4F6"/>
+      <text x="442" y="682" font-weight="600" fill="#111827">PG 연동 테스트</text>
+      <text x="764" y="682" font-size="11" fill="#6B7280" text-anchor="end">의미 + 키워드</text>
+      <text x="442" y="700" font-size="12" fill="#6B7280">댓글 · …결제 <tspan font-weight="700" fill="#4338CA">오류</tspan> 재현 완료, 승인 실패 로그 첨부</text>
+
+      <line x1="442" y1="712.5" x2="764" y2="712.5" stroke="#F3F4F6"/>
+      <text x="442" y="734" font-weight="600" fill="#111827">결제 화면 개발</text>
+      <text x="764" y="734" font-size="11" fill="#6B7280" text-anchor="end">키워드</text>
+      <text x="442" y="752" font-size="12" fill="#6B7280">제목 · <tspan font-weight="700" fill="#4338CA">결제</tspan> 화면 개발</text>
+
+      <line x1="442" y1="764.5" x2="764" y2="764.5" stroke="#F3F4F6"/>
+      <text x="442" y="786" font-weight="600" fill="#111827">QA 시나리오 작성</text>
+      <text x="764" y="786" font-size="11" fill="#6B7280" text-anchor="end">의미</text>
+      <text x="442" y="804" font-size="12" fill="#6B7280">체크리스트 · 카드 승인 실패 케이스</text>
+    </g>
+  </g>
+  </g>
+  <g id="chat" transform="translate(1060, 64)">
+  <!-- Agent Chat: 380 x 836, 배치 위치 (1060, 64) -->
+  <rect x="0" y="0" width="380" height="836" fill="#FFFFFF" stroke="#E5E7EB"/>
+
+  <g id="chat-header">
+    <rect x="0" y="0" width="380" height="56" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="28" cy="28" r="12" fill="#6366F1"/>
+    <text x="50" y="33" font-size="15" font-weight="600" fill="#111827">Agent</text>
+    <circle cx="106" cy="28" r="4" fill="#10B981"/>
+  </g>
+
+  <g id="chat-messages" font-size="13">
+    <g id="msg-agent-1">
+      <rect x="20" y="80" width="280" height="44" rx="12" fill="#F3F4F6"/>
+      <text x="36" y="107" fill="#374151">안녕하세요! 일정 관리를 도와드릴게요.</text>
+    </g>
+    <g id="msg-user-1">
+      <rect x="140" y="144" width="220" height="44" rx="12" fill="#6366F1"/>
+      <text x="156" y="171" fill="#FFFFFF">이번 주 지연된 task 알려줘</text>
+    </g>
+    <g id="msg-agent-2">
+      <rect x="20" y="208" width="300" height="132" rx="12" fill="#F3F4F6"/>
+      <text x="36" y="234" fill="#374151">지연된 task가 2건 있어요.</text>
+      <rect x="36" y="248" width="268" height="36" rx="8" fill="#FFFFFF"/>
+      <circle cx="54" cy="266" r="8" fill="#F59E0B"/>
+      <text x="70" y="270" font-size="12" fill="#111827">API 연동 · 박민수</text>
+      <text x="292" y="270" font-size="11" font-weight="600" fill="#DC2626" text-anchor="end">D+2</text>
+      <rect x="36" y="290" width="268" height="36" rx="8" fill="#FFFFFF"/>
+      <circle cx="54" cy="308" r="8" fill="#10B981"/>
+      <text x="70" y="312" font-size="12" fill="#111827">QA 시나리오 · 이지은</text>
+      <text x="292" y="312" font-size="11" font-weight="600" fill="#DC2626" text-anchor="end">D+1</text>
+    </g>
+    <g id="msg-suggestions" font-size="12">
+      <rect x="20" y="356" width="116" height="30" rx="15" fill="#FFFFFF" stroke="#C7D2FE"/>
+      <text x="78" y="375" fill="#4338CA" text-anchor="middle">담당자에게 알림</text>
+      <rect x="144" y="356" width="104" height="30" rx="15" fill="#FFFFFF" stroke="#C7D2FE"/>
+      <text x="196" y="375" fill="#4338CA" text-anchor="middle">일정 조정 제안</text>
+    </g>
+  </g>
+
+  <g id="chat-input">
+    <line x1="0" y1="748" x2="380" y2="748" stroke="#E5E7EB"/>
+    <rect x="16" y="764" width="348" height="52" rx="12" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <text x="34" y="795" font-size="13" fill="#9CA3AF">메시지를 입력하세요…</text>
+    <circle cx="338" cy="790" r="16" fill="#6366F1"/>
+    <path d="M332 790 L344 790 M339 785 L344 790 L339 795" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g class="area-label" font-size="12" font-weight="700" fill="#EF4444">
+    <text x="290" y="33">AGENT CHAT</text>
+  </g>
+  </g>
+</svg>

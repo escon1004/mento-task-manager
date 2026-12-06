@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 프로젝트 선택 드롭다운: 좌측 메뉴 ProjectSwitcher 를 누르면 열림 (화면 전체 좌표)
+       검색 → 최근/전체 프로젝트 목록(내 역할 표시) → 새 프로젝트 만들기 -->
+
+  <!-- 열린 상태의 선택기 -->
+  <rect x="12.5" y="80.5" width="215" height="47" rx="8" fill="#FFFFFF" stroke="#6366F1" stroke-width="2"/>
+  <rect x="24" y="92" width="24" height="24" rx="6" fill="#6366F1"/>
+  <text x="36" y="109" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+  <text x="58" y="101" font-size="13" font-weight="600" fill="#111827">모바일 앱 리뉴얼</text>
+  <text x="58" y="117" font-size="11" fill="#9CA3AF">Task 48 · 팀원 6</text>
+  <path d="M206 105 L210 101 L214 105" stroke="#6366F1" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+
+  <rect x="10" y="138" width="304" height="396" rx="12" fill="#111827" fill-opacity="0.08"/>
+  <rect x="12" y="134" width="300" height="392" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+
+  <g id="project-search">
+    <rect x="24" y="146" width="276" height="36" rx="8" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+    <circle cx="42" cy="163" r="6" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+    <line x1="46.5" y1="167.5" x2="50" y2="171" stroke="#6B7280" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="58" y="169" font-size="13" fill="#9CA3AF">프로젝트 검색</text>
+    <line x1="58" y1="156" x2="58" y2="172" stroke="#111827"/>
+  </g>
+
+  <g id="project-list" font-size="13">
+    <text x="28" y="204" font-size="11" font-weight="600" fill="#9CA3AF" letter-spacing="0.5">최근</text>
+
+    <rect x="20" y="212" width="284" height="44" rx="8" fill="#EEF2FF"/>
+    <rect x="32" y="222" width="24" height="24" rx="6" fill="#6366F1"/><text x="44" y="239" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+    <text x="66" y="232" font-weight="600" fill="#4338CA">모바일 앱 리뉴얼</text><text x="66" y="248" font-size="11" fill="#6B7280">Task 48 · 6명</text>
+    <path d="M282 234 L287 239 L295 229" stroke="#6366F1" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="32" y="266" width="24" height="24" rx="6" fill="#10B981"/><text x="44" y="283" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">고</text>
+    <text x="66" y="276" font-weight="600" fill="#111827">고객센터 개편</text><text x="66" y="292" font-size="11" fill="#9CA3AF">Task 23 · 4명</text>
+    <text x="296" y="281" font-size="11" fill="#9CA3AF" text-anchor="end">매니저</text>
+
+    <rect x="32" y="310" width="24" height="24" rx="6" fill="#F59E0B"/><text x="44" y="327" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">마</text>
+    <text x="66" y="320" font-weight="600" fill="#111827">2027 마케팅 캠페인</text><text x="66" y="336" font-size="11" fill="#9CA3AF">Task 31 · 5명</text>
+    <text x="296" y="325" font-size="11" fill="#9CA3AF" text-anchor="end">멤버</text>
+
+    <text x="28" y="364" font-size="11" font-weight="600" fill="#9CA3AF" letter-spacing="0.5">전체 프로젝트</text>
+
+    <rect x="20" y="372" width="284" height="44" rx="8" fill="#F9FAFB"/>
+    <rect x="32" y="382" width="24" height="24" rx="6" fill="#EC4899"/><text x="44" y="399" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">위</text>
+    <text x="66" y="392" font-weight="600" fill="#111827">사내 위키 구축</text><text x="66" y="408" font-size="11" fill="#9CA3AF">Task 12 · 3명</text>
+    <text x="296" y="397" font-size="11" fill="#9CA3AF" text-anchor="end">관리자</text>
+
+    <rect x="32" y="426" width="24" height="24" rx="6" fill="#0EA5E9"/><text x="44" y="443" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">데</text>
+    <text x="66" y="436" font-weight="600" fill="#111827">데이터 파이프라인</text><text x="66" y="452" font-size="11" fill="#9CA3AF">Task 40 · 7명</text>
+    <text x="296" y="441" font-size="11" fill="#9CA3AF" text-anchor="end">뷰어</text>
+  </g>
+
+  <line x1="12" y1="472" x2="312" y2="472" stroke="#F3F4F6"/>
+  <g id="project-new-action">
+    <rect x="32" y="485" width="24" height="24" rx="6" fill="#EEF2FF"/>
+    <path d="M44 491 V503 M38 497 H50" stroke="#4338CA" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="66" y="502" font-size="13" font-weight="600" fill="#4338CA">새 프로젝트 만들기</text>
+  </g>
+</svg>

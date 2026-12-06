@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 모바일 로그인: 브랜드 영역은 상단 로고·문구로 축소, 폼은 전체 폭 -->
+  <rect width="375" height="812" fill="#FFFFFF"/>
+  <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+  <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/><rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+
+  <rect x="163.5" y="112" width="48" height="48" rx="12" fill="#6366F1"/>
+  <text x="187.5" y="196" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">Mento</text>
+  <text x="187.5" y="220" font-size="13" fill="#6B7280" text-anchor="middle">팀의 모든 일정을 한 곳에서</text>
+
+  <g font-size="14">
+    <text x="24" y="276" font-size="13" font-weight="600" fill="#374151">이메일</text>
+    <rect x="24.5" y="286.5" width="326" height="47" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="40" y="315" fill="#9CA3AF">name@company.com</text>
+
+    <text x="24" y="362" font-size="13" font-weight="600" fill="#374151">비밀번호</text>
+    <rect x="24.5" y="372.5" width="326" height="47" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+    <text x="40" y="402" font-size="16" letter-spacing="2" fill="#111827">••••••</text>
+    <g stroke="#9CA3AF" stroke-width="1.5" fill="none"><path d="M314 396 C320 387 332 387 338 396 C332 405 320 405 314 396 Z"/><circle cx="326" cy="396" r="3"/></g>
+    <text x="24" y="440" font-size="12" fill="#DC2626">이메일 또는 비밀번호가 올바르지 않아요</text>
+
+    <rect x="24" y="460" width="18" height="18" rx="4" fill="#6366F1"/>
+    <path d="M28 469 L32 473 L38 465" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="474" font-size="13" fill="#374151">로그인 상태 유지</text>
+    <text x="351" y="474" font-size="13" font-weight="600" fill="#4338CA" text-anchor="end">비밀번호 찾기</text>
+
+    <rect x="24" y="498" width="327" height="52" rx="10" fill="#6366F1"/>
+    <text x="187.5" y="530" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">로그인</text>
+
+    <line x1="24" y1="584" x2="164" y2="584" stroke="#E5E7EB"/>
+    <text x="187.5" y="588" font-size="12" fill="#9CA3AF" text-anchor="middle">또는</text>
+    <line x1="211" y1="584" x2="351" y2="584" stroke="#E5E7EB"/>
+
+    <rect x="24.5" y="606.5" width="326" height="51" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="187.5" y="638" font-size="16" font-weight="600" fill="#374151" text-anchor="middle">SSO로 로그인</text>
+
+    <text x="187.5" y="712" font-size="13" fill="#6B7280" text-anchor="middle">계정이 없나요? <tspan font-weight="600" fill="#4338CA">관리자에게 초대 요청</tspan></text>
+  </g>
+  <rect x="120.5" y="796" width="134" height="5" rx="2.5" fill="#111827"/>
+</svg>

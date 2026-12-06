@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="506" height="112" viewBox="0 0 506 112" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- StatCard: Card 기반 244x110. 지표명 13px + 값 26px/700 + 증감(상승 녹색 / 하락 빨강) -->
+  <g id="stat-card-up">
+    <rect x="1" y="1" width="244" height="110" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="21" y="30" font-size="13" fill="#6B7280">전체 사용자</text>
+    <text x="21" y="70" font-size="26" font-weight="700" fill="#111827">128</text>
+    <text x="21" y="95" font-size="12"><tspan font-weight="600" fill="#059669">▲ 12%</tspan><tspan fill="#9CA3AF"> 지난주 대비</tspan></text>
+  </g>
+  <g id="stat-card-down">
+    <rect x="261" y="1" width="244" height="110" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="281" y="30" font-size="13" fill="#6B7280">전환율</text>
+    <text x="281" y="70" font-size="26" font-weight="700" fill="#111827">64%</text>
+    <text x="281" y="95" font-size="12"><tspan font-weight="600" fill="#DC2626">▼ 3%</tspan><tspan fill="#9CA3AF"> 지난주 대비</tspan></text>
+  </g>
+</svg>

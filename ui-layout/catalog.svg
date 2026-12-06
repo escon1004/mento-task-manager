@@ -1,0 +1,485 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="3202" viewBox="0 0 1280 3202" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 자동 생성 파일: ui/**/*.svg 를 수정한 뒤 build.ps1 을 실행하세요 -->
+  <rect width="1280" height="3202" fill="#FAFAFB"/>
+  <text x="40" y="64" font-size="26" font-weight="700" fill="#111827">UI Components</text>
+  <line x1="40" y1="96" x2="1240" y2="96" stroke="#E5E7EB"/>
+  <text x="40" y="130" font-size="18" font-weight="700" fill="#4338CA">Common</text>
+  <text x="40" y="164" font-size="12" font-weight="600" fill="#6B7280">avatar</text>
+  <svg x="40" y="174" xmlns="http://www.w3.org/2000/svg" width="210" height="72" viewBox="0 0 210 72" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- Avatar: sm 24 / md 32 / lg 40, 상태 점(online/offline) 옵션 -->
+  <circle id="avatar-sm" cx="13" cy="26" r="12" fill="#6366F1"/>
+  <circle id="avatar-md" cx="60" cy="26" r="16" fill="#9CA3AF"/>
+  <g id="avatar-lg-online">
+    <circle cx="116" cy="26" r="20" fill="#6366F1"/>
+    <circle cx="130" cy="40" r="5" fill="#10B981" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+  <g id="avatar-lg-offline">
+    <circle cx="180" cy="26" r="20" fill="#9CA3AF"/>
+    <circle cx="194" cy="40" r="5" fill="#D1D5DB" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+  <g font-size="11" fill="#9CA3AF" text-anchor="middle">
+    <text x="13" y="66">sm</text>
+    <text x="60" y="66">md</text>
+    <text x="116" y="66">online</text>
+    <text x="180" y="66">offline</text>
+  </g>
+</svg>
+  <text x="290" y="164" font-size="12" font-weight="600" fill="#6B7280">badge</text>
+  <svg x="290" y="174" xmlns="http://www.w3.org/2000/svg" width="300" height="56" viewBox="0 0 300 56" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- StatusBadge: h22, rx11, 12px/600 — Task 상태 (할 일 / 진행중 / 검토 / 완료 / 지연) -->
+  <g id="badge-todo">
+    <rect x="1" y="6" width="50" height="22" rx="11" fill="#F3F4F6"/>
+    <text x="26" y="21" font-size="12" font-weight="600" fill="#4B5563" text-anchor="middle">할 일</text>
+  </g>
+  <g id="badge-progress">
+    <rect x="59" y="6" width="58" height="22" rx="11" fill="#E0E7FF"/>
+    <text x="88" y="21" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">진행중</text>
+  </g>
+  <g id="badge-review">
+    <rect x="125" y="6" width="46" height="22" rx="11" fill="#FEF3C7"/>
+    <text x="148" y="21" font-size="12" font-weight="600" fill="#B45309" text-anchor="middle">검토</text>
+  </g>
+  <g id="badge-done">
+    <rect x="179" y="6" width="46" height="22" rx="11" fill="#D1FAE5"/>
+    <text x="202" y="21" font-size="12" font-weight="600" fill="#047857" text-anchor="middle">완료</text>
+  </g>
+  <g id="badge-delayed">
+    <rect x="233" y="6" width="46" height="22" rx="11" fill="#FEE2E2"/>
+    <text x="256" y="21" font-size="12" font-weight="600" fill="#B91C1C" text-anchor="middle">지연</text>
+  </g>
+  <g font-size="11" fill="#9CA3AF" text-anchor="middle">
+    <text x="26" y="50">todo</text><text x="88" y="50">progress</text><text x="148" y="50">review</text>
+    <text x="202" y="50">done</text><text x="256" y="50">delayed</text>
+  </g>
+</svg>
+  <text x="630" y="164" font-size="12" font-weight="600" fill="#6B7280">button</text>
+  <svg x="630" y="174" xmlns="http://www.w3.org/2000/svg" width="490" height="72" viewBox="0 0 490 72" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- Button: h36, rx8, padding 0 16, 14px/600 -->
+  <g id="button-primary">
+    <rect x="1" y="8" width="96" height="36" rx="8" fill="#6366F1"/>
+    <text x="49" y="31" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">확인</text>
+  </g>
+  <g id="button-secondary">
+    <rect x="113" y="8" width="96" height="36" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="161" y="31" font-size="14" font-weight="600" fill="#374151" text-anchor="middle">취소</text>
+  </g>
+  <g id="button-ghost">
+    <text x="273" y="31" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle">더보기</text>
+  </g>
+  <g id="button-disabled">
+    <rect x="337" y="8" width="96" height="36" rx="8" fill="#E5E7EB"/>
+    <text x="385" y="31" font-size="14" font-weight="600" fill="#9CA3AF" text-anchor="middle">비활성</text>
+  </g>
+  <g id="button-icon">
+    <circle cx="468" cy="26" r="16" fill="#4B5563"/>
+    <circle cx="468" cy="26" r="5" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+  <g font-size="11" fill="#9CA3AF" text-anchor="middle">
+    <text x="49" y="66">primary</text>
+    <text x="161" y="66">secondary</text>
+    <text x="273" y="66">ghost</text>
+    <text x="385" y="66">disabled</text>
+    <text x="468" y="66">icon</text>
+  </g>
+</svg>
+  <text x="40" y="290" font-size="12" font-weight="600" fill="#6B7280">card</text>
+  <svg x="40" y="300" xmlns="http://www.w3.org/2000/svg" width="242" height="122" viewBox="0 0 242 122" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- Card: 흰 배경, 1px #E5E7EB 테두리, rx10, 내부 padding 20 — StatCard/ChartPanel/DataTable 의 바탕 -->
+  <rect x="1" y="1" width="240" height="120" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <rect x="21" y="21" width="200" height="80" fill="none" stroke="#C7D2FE" stroke-dasharray="4 3"/>
+  <text x="121" y="66" font-size="11" fill="#A5B4FC" text-anchor="middle">content (padding 20)</text>
+</svg>
+  <text x="322" y="290" font-size="12" font-weight="600" fill="#6B7280">skeleton</text>
+  <svg x="322" y="300" xmlns="http://www.w3.org/2000/svg" width="200" height="72" viewBox="0 0 200 72" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- Skeleton: 로딩/더미 텍스트 자리. 높이 8 / 10 / 12, rx = 높이/2 -->
+  <rect x="0" y="6" width="180" height="8" rx="4" fill="#E5E7EB"/>
+  <rect x="0" y="22" width="140" height="10" rx="5" fill="#E5E7EB"/>
+  <rect x="0" y="40" width="100" height="12" rx="6" fill="#E5E7EB"/>
+  <text x="0" y="68" font-size="11" fill="#9CA3AF">h 8 / 10 / 12</text>
+</svg>
+  <line x1="40" y1="462" x2="1240" y2="462" stroke="#E5E7EB"/>
+  <text x="40" y="496" font-size="18" font-weight="700" fill="#4338CA">Header</text>
+  <text x="40" y="530" font-size="12" font-weight="600" fill="#6B7280">header-actions</text>
+  <svg x="40" y="540" xmlns="http://www.w3.org/2000/svg" width="120" height="44" viewBox="0 0 120 44" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- HeaderActions: 알림 IconButton(새 알림 점) + 사용자 Avatar(md) -->
+  <rect x="0" y="0" width="120" height="44" rx="6" fill="#1F2937"/>
+  <g id="notification-button">
+    <circle cx="34" cy="22" r="12" fill="#4B5563"/>
+    <path d="M29 25 L39 25 M30 25 C30 17 38 17 38 25 M33 27.5 L35 27.5" stroke="#FFFFFF" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <circle cx="43" cy="13" r="4" fill="#EF4444"/>
+  </g>
+  <circle id="user-avatar" cx="84" cy="22" r="16" fill="#9CA3AF"/>
+</svg>
+  <text x="200" y="530" font-size="12" font-weight="600" fill="#6B7280">logo</text>
+  <svg x="200" y="540" xmlns="http://www.w3.org/2000/svg" width="140" height="44" viewBox="0 0 140 44" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- Logo: 28x28 마크 + 서비스명 18px/700, 헤더(어두운 배경) 위에 배치 -->
+  <rect x="0" y="0" width="140" height="44" rx="6" fill="#1F2937"/>
+  <rect x="12" y="8" width="28" height="28" rx="6" fill="#6366F1"/>
+  <text x="52" y="29" font-size="18" font-weight="700" fill="#FFFFFF">Mento</text>
+</svg>
+  <text x="380" y="530" font-size="12" font-weight="600" fill="#6B7280">search-bar</text>
+  <svg x="380" y="540" xmlns="http://www.w3.org/2000/svg" width="600" height="112" viewBox="0 0 600 112" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- SearchBar: 560x32, rx16, 검색 아이콘 + placeholder. 상태: default / focused -->
+  <rect x="0" y="0" width="600" height="112" rx="6" fill="#1F2937"/>
+
+  <g id="search-default">
+    <rect x="20" y="16" width="480" height="32" rx="16" fill="#374151"/>
+    <circle cx="40" cy="31" r="6" fill="none" stroke="#9CA3AF" stroke-width="1.5"/>
+    <line x1="44.5" y1="35.5" x2="48" y2="39" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="58" y="37" font-size="13" fill="#9CA3AF">검색…</text>
+  </g>
+
+  <g id="search-focused">
+    <rect x="20" y="64" width="480" height="32" rx="16" fill="#374151" stroke="#6366F1" stroke-width="2"/>
+    <circle cx="40" cy="79" r="6" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+    <line x1="44.5" y1="83.5" x2="48" y2="87" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="58" y="85" font-size="13" fill="#FFFFFF">리포트</text>
+    <line x1="99" y1="73" x2="99" y2="89" stroke="#FFFFFF"/>
+  </g>
+
+  <g font-size="11" fill="#6B7280">
+    <text x="516" y="36">default</text>
+    <text x="516" y="84">focused</text>
+  </g>
+</svg>
+  <line x1="40" y1="692" x2="1240" y2="692" stroke="#E5E7EB"/>
+  <text x="40" y="726" font-size="18" font-weight="700" fill="#4338CA">Left Menu</text>
+  <text x="40" y="760" font-size="12" font-weight="600" fill="#6B7280">menu-item</text>
+  <svg x="40" y="770" xmlns="http://www.w3.org/2000/svg" width="290" height="142" viewBox="0 0 290 142" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- MenuItem: 216x40, rx8, 아이콘 16 + 라벨 14px. 상태: default / hover / active -->
+  <g id="menu-item-default">
+    <rect x="1" y="1" width="216" height="40" rx="8" fill="#FFFFFF"/>
+    <rect x="17" y="13" width="16" height="16" rx="4" fill="#D1D5DB"/>
+    <text x="45" y="26" font-size="14" fill="#374151">프로젝트</text>
+  </g>
+  <g id="menu-item-hover">
+    <rect x="1" y="51" width="216" height="40" rx="8" fill="#F3F4F6"/>
+    <rect x="17" y="63" width="16" height="16" rx="4" fill="#9CA3AF"/>
+    <text x="45" y="76" font-size="14" fill="#111827">프로젝트</text>
+  </g>
+  <g id="menu-item-active">
+    <rect x="1" y="101" width="216" height="40" rx="8" fill="#EEF2FF"/>
+    <rect x="17" y="113" width="16" height="16" rx="4" fill="#6366F1"/>
+    <text x="45" y="126" font-size="14" font-weight="600" fill="#4338CA">대시보드</text>
+  </g>
+  <g font-size="11" fill="#9CA3AF">
+    <text x="232" y="25">default</text>
+    <text x="232" y="75">hover</text>
+    <text x="232" y="125">active</text>
+  </g>
+</svg>
+  <text x="370" y="760" font-size="12" font-weight="600" fill="#6B7280">menu-section-label</text>
+  <svg x="370" y="770" xmlns="http://www.w3.org/2000/svg" width="216" height="20" viewBox="0 0 216 20" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- MenuSectionLabel: 메뉴 그룹 제목, 11px/600, 대문자, letter-spacing 1 -->
+  <text x="12" y="14" font-size="11" font-weight="600" fill="#9CA3AF" letter-spacing="1">MENU</text>
+</svg>
+  <text x="626" y="760" font-size="12" font-weight="600" fill="#6B7280">project-switcher</text>
+  <svg x="626" y="770" xmlns="http://www.w3.org/2000/svg" width="350" height="252" viewBox="0 0 350 252" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- ProjectSwitcher: 216x48 선택기 (closed / open) + 드롭다운 항목(선택됨 / 기본 / 새 프로젝트) -->
+  <g id="switcher-closed">
+    <rect x="0.5" y="0.5" width="215" height="47" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="12" y="12" width="24" height="24" rx="6" fill="#6366F1"/><text x="24" y="29" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+    <text x="46" y="21" font-size="13" font-weight="600" fill="#111827">모바일 앱 리뉴얼</text>
+    <text x="46" y="37" font-size="11" fill="#9CA3AF">Task 48 · 팀원 6</text>
+    <path d="M194 21 L198 25 L202 21" stroke="#6B7280" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="228" y="29" font-size="11" fill="#9CA3AF">closed</text>
+
+  <g id="switcher-items" font-size="13">
+    <rect x="0" y="64" width="284" height="44" rx="8" fill="#EEF2FF"/>
+    <rect x="12" y="74" width="24" height="24" rx="6" fill="#6366F1"/><text x="24" y="91" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+    <text x="46" y="84" font-weight="600" fill="#4338CA">모바일 앱 리뉴얼</text><text x="46" y="100" font-size="11" fill="#6B7280">Task 48 · 6명</text>
+    <path d="M262 86 L267 91 L275 81" stroke="#6366F1" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="292" y="90" font-size="11" fill="#9CA3AF">selected</text>
+
+    <rect x="12" y="126" width="24" height="24" rx="6" fill="#10B981"/><text x="24" y="143" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">고</text>
+    <text x="46" y="136" font-weight="600" fill="#111827">고객센터 개편</text><text x="46" y="152" font-size="11" fill="#9CA3AF">Task 23 · 4명</text>
+    <text x="276" y="141" font-size="11" fill="#9CA3AF" text-anchor="end">매니저</text>
+    <text x="292" y="141" font-size="11" fill="#9CA3AF">default</text>
+
+    <line x1="0" y1="172" x2="284" y2="172" stroke="#F3F4F6"/>
+    <rect x="12" y="186" width="24" height="24" rx="6" fill="#EEF2FF"/>
+    <path d="M24 192 V204 M18 198 H30" stroke="#4338CA" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="46" y="203" font-weight="600" fill="#4338CA">새 프로젝트 만들기</text>
+    <text x="0" y="244" font-size="11" fill="#9CA3AF">항목 오른쪽 = 그 프로젝트에서 내 역할</text>
+  </g>
+</svg>
+  <line x1="40" y1="1062" x2="1240" y2="1062" stroke="#E5E7EB"/>
+  <text x="40" y="1096" font-size="18" font-weight="700" fill="#4338CA">Page</text>
+  <text x="40" y="1130" font-size="12" font-weight="600" fill="#6B7280">chart-panel</text>
+  <svg x="40" y="1140" xmlns="http://www.w3.org/2000/svg" width="482" height="262" viewBox="0 0 482 262" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- ChartPanel: Card 기반, 가로 가변. 제목 15px/600 + 기간 SegmentedControl + 라인 차트 -->
+  <rect x="1" y="1" width="480" height="260" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="21" y="34" font-size="15" font-weight="600" fill="#111827">주간 추이</text>
+
+  <g id="segmented-control">
+    <rect x="341" y="14" width="120" height="28" rx="6" fill="#F3F4F6"/>
+    <rect x="345" y="18" width="56" height="20" rx="4" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="373" y="32" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">주간</text>
+    <text x="429" y="32" font-size="12" fill="#6B7280" text-anchor="middle">월간</text>
+  </g>
+
+  <g id="line-chart">
+    <g stroke="#F3F4F6">
+      <line x1="21" y1="90" x2="461" y2="90"/>
+      <line x1="21" y1="140" x2="461" y2="140"/>
+      <line x1="21" y1="190" x2="461" y2="190"/>
+    </g>
+    <line x1="21" y1="236" x2="461" y2="236" stroke="#E5E7EB"/>
+    <polyline points="21,220 84,180 147,195 210,140 273,160 336,110 399,125 461,80" fill="none" stroke="#6366F1" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="461" cy="80" r="4" fill="#6366F1" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+</svg>
+  <text x="562" y="1130" font-size="12" font-weight="600" fill="#6B7280">data-table</text>
+  <svg x="562" y="1140" xmlns="http://www.w3.org/2000/svg" width="482" height="214" viewBox="0 0 482 214" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- DataTable: Card 기반, 가로 가변. 제목 + 헤더 행(h32) + 데이터 행(h40, 상태는 Badge) -->
+  <rect x="1" y="1" width="480" height="212" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="21" y="32" font-size="15" font-weight="600" fill="#111827">최근 작업</text>
+
+  <g id="table-header">
+    <rect x="1" y="48" width="480" height="32" fill="#F9FAFB"/>
+    <g font-size="12" font-weight="600" fill="#6B7280">
+      <text x="21" y="68">이름</text>
+      <text x="241" y="68">상태</text>
+      <text x="381" y="68">날짜</text>
+    </g>
+  </g>
+
+  <g id="table-rows">
+    <g stroke="#F3F4F6">
+      <line x1="1" y1="120" x2="481" y2="120"/>
+      <line x1="1" y1="160" x2="481" y2="160"/>
+    </g>
+    <g font-size="13" fill="#374151">
+      <text x="21" y="105">리포트 생성</text>
+      <text x="21" y="145">데이터 동기화</text>
+      <text x="21" y="185">알림 발송</text>
+      <text x="381" y="105">12.04</text>
+      <text x="381" y="145">12.05</text>
+      <text x="381" y="185">12.06</text>
+    </g>
+    <g font-size="12" font-weight="600" text-anchor="middle">
+      <rect x="241" y="89" width="56" height="22" rx="11" fill="#D1FAE5"/>
+      <text x="269" y="104" fill="#047857">완료</text>
+      <rect x="241" y="129" width="64" height="22" rx="11" fill="#FEF3C7"/>
+      <text x="273" y="144" fill="#B45309">진행중</text>
+      <rect x="241" y="169" width="52" height="22" rx="11" fill="#FEE2E2"/>
+      <text x="267" y="184" fill="#B91C1C">오류</text>
+    </g>
+  </g>
+</svg>
+  <text x="40" y="1446" font-size="12" font-weight="600" fill="#6B7280">page-title</text>
+  <svg x="40" y="1456" xmlns="http://www.w3.org/2000/svg" width="756" height="56" viewBox="0 0 756 56" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- PageTitle: 제목 22px/700 + 설명 13px + 우측 주요 동작 Button(primary) -->
+  <text x="0" y="26" font-size="22" font-weight="700" fill="#111827">페이지 제목</text>
+  <text x="0" y="50" font-size="13" fill="#6B7280">페이지에 대한 짧은 설명</text>
+  <g id="page-title-action">
+    <rect x="636" y="8" width="120" height="36" rx="8" fill="#6366F1"/>
+    <text x="696" y="31" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">+ 새로 만들기</text>
+  </g>
+</svg>
+  <text x="40" y="1556" font-size="12" font-weight="600" fill="#6B7280">stat-card</text>
+  <svg x="40" y="1566" xmlns="http://www.w3.org/2000/svg" width="506" height="112" viewBox="0 0 506 112" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- StatCard: Card 기반 244x110. 지표명 13px + 값 26px/700 + 증감(상승 녹색 / 하락 빨강) -->
+  <g id="stat-card-up">
+    <rect x="1" y="1" width="244" height="110" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="21" y="30" font-size="13" fill="#6B7280">전체 사용자</text>
+    <text x="21" y="70" font-size="26" font-weight="700" fill="#111827">128</text>
+    <text x="21" y="95" font-size="12"><tspan font-weight="600" fill="#059669">▲ 12%</tspan><tspan fill="#9CA3AF"> 지난주 대비</tspan></text>
+  </g>
+  <g id="stat-card-down">
+    <rect x="261" y="1" width="244" height="110" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="281" y="30" font-size="13" fill="#6B7280">전환율</text>
+    <text x="281" y="70" font-size="26" font-weight="700" fill="#111827">64%</text>
+    <text x="281" y="95" font-size="12"><tspan font-weight="600" fill="#DC2626">▼ 3%</tspan><tspan fill="#9CA3AF"> 지난주 대비</tspan></text>
+  </g>
+</svg>
+  <line x1="40" y1="1718" x2="1240" y2="1718" stroke="#E5E7EB"/>
+  <text x="40" y="1752" font-size="18" font-weight="700" fill="#4338CA">Task / 일정</text>
+  <text x="40" y="1786" font-size="12" font-weight="600" fill="#6B7280">checklist-item</text>
+  <svg x="40" y="1796" xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- ChecklistItem: h40. 체크박스 18 + 내용 13px + 마감·담당자. 상태: done(취소선) / todo / hover(배경 + 끌기 손잡이) / add(새 항목 입력) -->
+  <g font-size="13">
+    <rect x="16" y="11" width="18" height="18" rx="4" fill="#6366F1"/>
+    <path d="M20 20 L24 24 L30 16" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="46" y="25" fill="#9CA3AF" text-decoration="line-through">로그인 UI 마크업</text>
+    <text x="420" y="25" font-size="12" fill="#9CA3AF" text-anchor="end">12.04</text><circle cx="446" cy="20" r="9" fill="#0EA5E9"/>
+
+    <rect x="16.5" y="51.5" width="17" height="17" rx="4" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="46" y="65" fill="#111827">에러 메시지 처리</text>
+    <text x="420" y="65" font-size="12" fill="#6B7280" text-anchor="end">12.08</text><circle cx="446" cy="60" r="9" fill="#0EA5E9"/>
+
+    <rect x="0" y="80" width="470" height="40" rx="8" fill="#F9FAFB"/>
+    <g fill="#9CA3AF"><circle cx="6" cy="95" r="1.3"/><circle cx="6" cy="100" r="1.3"/><circle cx="6" cy="105" r="1.3"/>
+      <circle cx="10" cy="95" r="1.3"/><circle cx="10" cy="100" r="1.3"/><circle cx="10" cy="105" r="1.3"/></g>
+    <rect x="16.5" y="91.5" width="17" height="17" rx="4" fill="#FFFFFF" stroke="#9CA3AF"/>
+    <text x="46" y="105" fill="#111827">로그인 API 연결</text>
+    <text x="420" y="105" font-size="12" fill="#B45309" text-anchor="end">12.07</text><circle cx="446" cy="100" r="9" fill="#F59E0B"/>
+
+    <rect x="16.5" y="128.5" width="453" height="35" rx="8" fill="#FFFFFF" stroke="#D1D5DB" stroke-dasharray="4 3"/>
+    <text x="32" y="151" fill="#9CA3AF">+ 새 항목을 입력하고 Enter</text>
+  </g>
+</svg>
+  <text x="560" y="1786" font-size="12" font-weight="600" fill="#6B7280">gantt-bar</text>
+  <svg x="560" y="1796" xmlns="http://www.w3.org/2000/svg" width="420" height="132" viewBox="0 0 420 132" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- GanttBar: h20, rx5, 하루 38px(모바일 24px). 계획 기간(22% 투명) 위에 진행률. 지연은 빨간 점선 연장, 마일스톤은 마름모 -->
+  <g font-size="11" font-weight="600">
+    <rect x="0" y="4" width="182" height="20" rx="5" fill="#0EA5E9" fill-opacity="0.22"/>
+    <rect x="0" y="4" width="109" height="20" rx="5" fill="#0EA5E9"/>
+    <text x="190" y="18" fill="#6B7280">60% · 진행중</text>
+
+    <rect x="0" y="40" width="182" height="20" rx="5" fill="#EC4899"/>
+    <text x="190" y="54" fill="#6B7280">100% · 완료</text>
+
+    <rect x="0" y="76" width="68" height="20" rx="5" fill="#0EA5E9" fill-opacity="0.22"/>
+    <rect x="0" y="76" width="22" height="20" rx="5" fill="#0EA5E9"/>
+    <rect x="68" y="76" width="76" height="20" rx="5" fill="#FEE2E2" stroke="#EF4444" stroke-dasharray="4 3"/>
+    <text x="152" y="90" fill="#DC2626">33% · D+2 지연</text>
+
+    <rect x="5" y="113" width="14" height="14" fill="#111827" transform="rotate(45 12 120)"/>
+    <text x="32" y="124" fill="#6B7280">마일스톤</text>
+    <path d="M120 120 H150" stroke="#9CA3AF" stroke-width="1.2"/><path d="M146 117 L150 120 L146 123" fill="none" stroke="#9CA3AF" stroke-width="1.2"/>
+    <text x="158" y="124" fill="#6B7280">선행 관계</text>
+    <line x1="260" y1="108" x2="260" y2="132" stroke="#EF4444" stroke-width="1.5"/>
+    <text x="268" y="124" fill="#6B7280">오늘</text>
+  </g>
+</svg>
+  <text x="40" y="2008" font-size="12" font-weight="600" fill="#6B7280">progress-bar</text>
+  <svg x="40" y="2018" xmlns="http://www.w3.org/2000/svg" width="300" height="110" viewBox="0 0 300 110" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- ProgressBar: 높이 4(카드) / 6(목록) / 8(상세). 진행률 = 완료 체크리스트 ÷ 전체. 진행 indigo, 지연 red, 100% green -->
+  <g font-size="11" fill="#6B7280">
+    <rect x="0" y="8" width="240" height="8" rx="4" fill="#F3F4F6"/><rect x="0" y="8" width="144" height="8" rx="4" fill="#6366F1"/>
+    <text x="252" y="16">60%</text>
+    <rect x="0" y="36" width="240" height="8" rx="4" fill="#F3F4F6"/><rect x="0" y="36" width="80" height="8" rx="4" fill="#EF4444"/>
+    <text x="252" y="44" fill="#DC2626">33% 지연</text>
+    <rect x="0" y="64" width="240" height="8" rx="4" fill="#10B981"/>
+    <text x="252" y="72">100%</text>
+    <rect x="0" y="92" width="240" height="8" rx="4" fill="#F3F4F6"/>
+    <text x="252" y="100">0%</text>
+  </g>
+</svg>
+  <text x="380" y="2008" font-size="12" font-weight="600" fill="#6B7280">task-card</text>
+  <svg x="380" y="2018" xmlns="http://www.w3.org/2000/svg" width="356" height="126" viewBox="0 0 356 126" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- TaskCard: 칸반 카드 164x104 (모바일은 전체 폭). 라벨 / 제목 / 체크리스트 진행 바 / ☑완료수·마감·담당자. 지연이면 빨간 테두리 + D+n -->
+  <g id="task-card-default" font-size="11">
+    <rect x="1" y="1" width="164" height="104" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="13" y="13" width="46" height="18" rx="4" fill="#E0F2FE"/><text x="36" y="26" fill="#0369A1" text-anchor="middle">프론트</text>
+    <text x="13" y="53" font-size="13" font-weight="600" fill="#111827">로그인 화면 개발</text>
+    <rect x="13" y="65" width="140" height="4" rx="2" fill="#F3F4F6"/><rect x="13" y="65" width="84" height="4" rx="2" fill="#6366F1"/>
+    <text x="13" y="91" fill="#6B7280">☑ 3/5</text><text x="57" y="91" fill="#6B7280">12.08</text>
+    <circle cx="145" cy="87" r="10" fill="#0EA5E9"/>
+  </g>
+  <g id="task-card-delayed" font-size="11">
+    <rect x="189" y="1" width="164" height="104" rx="8" fill="#FFFFFF" stroke="#FCA5A5"/>
+    <rect x="189" y="9" width="3" height="88" rx="1.5" fill="#EF4444"/>
+    <rect x="201" y="13" width="46" height="18" rx="4" fill="#FEF3C7"/><text x="224" y="26" fill="#B45309" text-anchor="middle">백엔드</text>
+    <text x="201" y="53" font-size="13" font-weight="600" fill="#111827">API 연동</text>
+    <rect x="201" y="65" width="140" height="4" rx="2" fill="#F3F4F6"/><rect x="201" y="65" width="47" height="4" rx="2" fill="#EF4444"/>
+    <text x="201" y="91" fill="#6B7280">☑ 2/6</text><text x="245" y="91" font-weight="600" fill="#DC2626">D+2</text>
+    <circle cx="333" cy="87" r="10" fill="#F59E0B"/>
+  </g>
+  <g font-size="11" fill="#9CA3AF"><text x="1" y="122">default</text><text x="189" y="122">delayed</text></g>
+</svg>
+  <line x1="40" y1="2184" x2="1240" y2="2184" stroke="#E5E7EB"/>
+  <text x="40" y="2218" font-size="18" font-weight="700" fill="#4338CA">Team / 권한</text>
+  <text x="40" y="2252" font-size="12" font-weight="600" fill="#6B7280">permission-toggle</text>
+  <svg x="40" y="2262" xmlns="http://www.w3.org/2000/svg" width="300" height="56" viewBox="0 0 300 56" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- PermissionToggle: 32x18 스위치. on / off / locked(관리자 고정) / changed(저장 전 노란 배경) -->
+  <rect x="0" y="4" width="32" height="18" rx="9" fill="#6366F1"/><circle cx="23" cy="13" r="7" fill="#FFFFFF"/>
+  <rect x="70" y="4" width="32" height="18" rx="9" fill="#E5E7EB"/><circle cx="79" cy="13" r="7" fill="#FFFFFF"/>
+  <rect x="140" y="4" width="32" height="18" rx="9" fill="#C7D2FE"/><circle cx="163" cy="13" r="7" fill="#FFFFFF"/>
+  <rect x="204" y="0" width="64" height="26" rx="6" fill="#FEF3C7"/>
+  <rect x="220" y="4" width="32" height="18" rx="9" fill="#E5E7EB"/><circle cx="229" cy="13" r="7" fill="#FFFFFF"/>
+  <g font-size="11" fill="#9CA3AF" text-anchor="middle">
+    <text x="16" y="48">on</text><text x="86" y="48">off</text><text x="156" y="48">locked</text><text x="236" y="48">changed</text>
+  </g>
+</svg>
+  <text x="380" y="2252" font-size="12" font-weight="600" fill="#6B7280">role-badge</text>
+  <svg x="380" y="2262" xmlns="http://www.w3.org/2000/svg" width="330" height="56" viewBox="0 0 330 56" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- RoleBadge: 프로젝트 역할 h24 pill. ▾ 가 있으면 드롭다운으로 변경 가능(권한 있는 사람에게만) -->
+  <g font-size="12" font-weight="600">
+    <rect x="0" y="4" width="76" height="24" rx="12" fill="#EDE9FE"/><text x="12" y="20" fill="#6D28D9">관리자 ▾</text>
+    <rect x="86" y="4" width="76" height="24" rx="12" fill="#E0E7FF"/><text x="98" y="20" fill="#4338CA">매니저 ▾</text>
+    <rect x="172" y="4" width="64" height="24" rx="12" fill="#F3F4F6"/><text x="184" y="20" fill="#374151">멤버 ▾</text>
+    <rect x="246.5" y="4.5" width="63" height="23" rx="11.5" fill="#FFFFFF" stroke="#D1D5DB"/><text x="258" y="20" fill="#6B7280">뷰어 ▾</text>
+  </g>
+  <g font-size="11" fill="#9CA3AF" text-anchor="middle">
+    <text x="38" y="50">admin</text><text x="124" y="50">manager</text><text x="204" y="50">member</text><text x="278" y="50">viewer</text>
+  </g>
+</svg>
+  <line x1="40" y1="2358" x2="1240" y2="2358" stroke="#E5E7EB"/>
+  <text x="40" y="2392" font-size="18" font-weight="700" fill="#4338CA">Auth</text>
+  <text x="40" y="2426" font-size="12" font-weight="600" fill="#6B7280">text-field</text>
+  <svg x="40" y="2436" xmlns="http://www.w3.org/2000/svg" width="460" height="196" viewBox="0 0 460 196" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- TextField: 라벨 13px/600 + 입력 h44 rx8. 상태: default / focused / error(빨간 테두리 + 안내 문구) -->
+  <g font-size="13">
+    <text x="0" y="14" font-weight="600" fill="#374151">이메일</text>
+    <rect x="0.5" y="22.5" width="399" height="43" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="16" y="49" fill="#9CA3AF">name@company.com</text>
+
+    <rect x="0" y="80" width="400" height="44" rx="8" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+    <text x="16" y="107" fill="#111827">haneul@example.com</text>
+    <line x1="147" y1="90" x2="147" y2="114" stroke="#111827"/>
+
+    <rect x="0" y="136" width="400" height="44" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+    <text x="16" y="164" font-size="16" letter-spacing="2" fill="#111827">••••••</text>
+    <text x="0" y="194" font-size="12" fill="#DC2626">이메일 또는 비밀번호가 올바르지 않아요</text>
+  </g>
+  <g font-size="11" fill="#9CA3AF"><text x="408" y="48">default</text><text x="408" y="106">focused</text><text x="408" y="162">error</text></g>
+</svg>
+  <line x1="40" y1="2672" x2="1240" y2="2672" stroke="#E5E7EB"/>
+  <text x="40" y="2706" font-size="18" font-weight="700" fill="#4338CA">Agent Chat</text>
+  <text x="40" y="2740" font-size="12" font-weight="600" fill="#6B7280">chat-header</text>
+  <svg x="40" y="2750" xmlns="http://www.w3.org/2000/svg" width="380" height="56" viewBox="0 0 380 56" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- ChatHeader: 380x56. Agent Avatar(sm) + 이름 15px/600 + 상태 + 더보기 메뉴 -->
+  <rect x="0.5" y="0.5" width="379" height="55" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <circle cx="28" cy="28" r="12" fill="#6366F1"/>
+  <text x="50" y="33" font-size="15" font-weight="600" fill="#111827">Agent</text>
+  <circle cx="106" cy="28" r="4" fill="#10B981"/>
+  <text x="116" y="32" font-size="12" fill="#059669">온라인</text>
+  <g id="chat-more" fill="#9CA3AF">
+    <circle cx="344" cy="28" r="2"/>
+    <circle cx="352" cy="28" r="2"/>
+    <circle cx="360" cy="28" r="2"/>
+  </g>
+</svg>
+  <text x="460" y="2740" font-size="12" font-weight="600" fill="#6B7280">chat-input</text>
+  <svg x="460" y="2750" xmlns="http://www.w3.org/2000/svg" width="380" height="152" viewBox="0 0 380 152" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- ChatInput: 348x52, rx12 + SendButton(32 원형). 비어 있으면 전송 비활성 -->
+  <g id="chat-input-empty">
+    <rect x="16" y="8" width="348" height="52" rx="12" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <text x="34" y="39" font-size="13" fill="#9CA3AF">메시지를 입력하세요…</text>
+    <circle cx="338" cy="34" r="16" fill="#C7D2FE"/>
+    <path d="M332 34 L344 34 M339 29 L344 34 L339 39" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <text x="16" y="76" font-size="11" fill="#9CA3AF">empty · 전송 비활성</text>
+  </g>
+  <g id="chat-input-focused">
+    <rect x="16" y="84" width="348" height="52" rx="12" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+    <text x="34" y="115" font-size="13" fill="#111827">지난달이랑 비교해줘</text>
+    <circle cx="338" cy="110" r="16" fill="#6366F1"/>
+    <path d="M332 110 L344 110 M339 105 L344 110 L339 115" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <text x="16" y="150" font-size="11" fill="#9CA3AF">focused · 입력됨</text>
+  </g>
+</svg>
+  <text x="40" y="2946" font-size="12" font-weight="600" fill="#6B7280">message-bubble</text>
+  <svg x="40" y="2956" xmlns="http://www.w3.org/2000/svg" width="380" height="206" viewBox="0 0 380 206" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- MessageBubble: rx12, 최대 너비 300, 13px. agent(좌측, 회색) / user(우측, 보라) / typing(입력 중) -->
+  <g id="bubble-agent">
+    <rect x="20" y="8" width="260" height="44" rx="12" fill="#F3F4F6"/>
+    <text x="36" y="35" font-size="13" fill="#374151">안녕하세요! 무엇을 도와드릴까요?</text>
+    <text x="20" y="68" font-size="11" fill="#9CA3AF">Agent · 오전 10:12</text>
+  </g>
+  <g id="bubble-user">
+    <rect x="120" y="84" width="240" height="44" rx="12" fill="#6366F1"/>
+    <text x="136" y="111" font-size="13" fill="#FFFFFF">이번 주 리포트 요약해줘</text>
+    <text x="360" y="144" font-size="11" fill="#9CA3AF" text-anchor="end">오전 10:13</text>
+  </g>
+  <g id="bubble-typing">
+    <rect x="20" y="160" width="64" height="36" rx="12" fill="#F3F4F6"/>
+    <circle cx="38" cy="178" r="3" fill="#9CA3AF"/>
+    <circle cx="52" cy="178" r="3" fill="#6B7280"/>
+    <circle cx="66" cy="178" r="3" fill="#9CA3AF"/>
+    <text x="96" y="182" font-size="11" fill="#9CA3AF">typing</text>
+  </g>
+</svg>
+</svg>

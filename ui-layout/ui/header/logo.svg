@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="44" viewBox="0 0 140 44" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- Logo: 28x28 마크 + 서비스명 18px/700, 헤더(어두운 배경) 위에 배치 -->
+  <rect x="0" y="0" width="140" height="44" rx="6" fill="#1F2937"/>
+  <rect x="12" y="8" width="28" height="28" rx="6" fill="#6366F1"/>
+  <text x="52" y="29" font-size="18" font-weight="700" fill="#FFFFFF">Mento</text>
+</svg>

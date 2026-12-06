@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="356" height="126" viewBox="0 0 356 126" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- TaskCard: 칸반 카드 164x104 (모바일은 전체 폭). 라벨 / 제목 / 체크리스트 진행 바 / ☑완료수·마감·담당자. 지연이면 빨간 테두리 + D+n -->
+  <g id="task-card-default" font-size="11">
+    <rect x="1" y="1" width="164" height="104" rx="8" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="13" y="13" width="46" height="18" rx="4" fill="#E0F2FE"/><text x="36" y="26" fill="#0369A1" text-anchor="middle">프론트</text>
+    <text x="13" y="53" font-size="13" font-weight="600" fill="#111827">로그인 화면 개발</text>
+    <rect x="13" y="65" width="140" height="4" rx="2" fill="#F3F4F6"/><rect x="13" y="65" width="84" height="4" rx="2" fill="#6366F1"/>
+    <text x="13" y="91" fill="#6B7280">☑ 3/5</text><text x="57" y="91" fill="#6B7280">12.08</text>
+    <circle cx="145" cy="87" r="10" fill="#0EA5E9"/>
+  </g>
+  <g id="task-card-delayed" font-size="11">
+    <rect x="189" y="1" width="164" height="104" rx="8" fill="#FFFFFF" stroke="#FCA5A5"/>
+    <rect x="189" y="9" width="3" height="88" rx="1.5" fill="#EF4444"/>
+    <rect x="201" y="13" width="46" height="18" rx="4" fill="#FEF3C7"/><text x="224" y="26" fill="#B45309" text-anchor="middle">백엔드</text>
+    <text x="201" y="53" font-size="13" font-weight="600" fill="#111827">API 연동</text>
+    <rect x="201" y="65" width="140" height="4" rx="2" fill="#F3F4F6"/><rect x="201" y="65" width="47" height="4" rx="2" fill="#EF4444"/>
+    <text x="201" y="91" fill="#6B7280">☑ 2/6</text><text x="245" y="91" font-weight="600" fill="#DC2626">D+2</text>
+    <circle cx="333" cy="87" r="10" fill="#F59E0B"/>
+  </g>
+  <g font-size="11" fill="#9CA3AF"><text x="1" y="122">default</text><text x="189" y="122">delayed</text></g>
+</svg>

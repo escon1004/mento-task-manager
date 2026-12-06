@@ -1,0 +1,1064 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1740" height="2792" viewBox="0 0 1740 2792" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <rect width="1740" height="2792" fill="#EEF0F3"/>
+  <text x="48" y="76" font-size="30" font-weight="700" fill="#111827">Mobile · 375 × 812</text>
+  <text x="48" y="126" font-size="16" font-weight="600" fill="#374151">m-login</text>
+  <clipPath id="clip-0"><rect x="48" y="140" width="375" height="812" rx="28"/></clipPath>
+  <g clip-path="url(#clip-0)"><svg x="48" y="140" xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 모바일 로그인: 브랜드 영역은 상단 로고·문구로 축소, 폼은 전체 폭 -->
+  <rect width="375" height="812" fill="#FFFFFF"/>
+  <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+  <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/><rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+
+  <rect x="163.5" y="112" width="48" height="48" rx="12" fill="#6366F1"/>
+  <text x="187.5" y="196" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">Mento</text>
+  <text x="187.5" y="220" font-size="13" fill="#6B7280" text-anchor="middle">팀의 모든 일정을 한 곳에서</text>
+
+  <g font-size="14">
+    <text x="24" y="276" font-size="13" font-weight="600" fill="#374151">이메일</text>
+    <rect x="24.5" y="286.5" width="326" height="47" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="40" y="315" fill="#9CA3AF">name@company.com</text>
+
+    <text x="24" y="362" font-size="13" font-weight="600" fill="#374151">비밀번호</text>
+    <rect x="24.5" y="372.5" width="326" height="47" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+    <text x="40" y="402" font-size="16" letter-spacing="2" fill="#111827">••••••</text>
+    <g stroke="#9CA3AF" stroke-width="1.5" fill="none"><path d="M314 396 C320 387 332 387 338 396 C332 405 320 405 314 396 Z"/><circle cx="326" cy="396" r="3"/></g>
+    <text x="24" y="440" font-size="12" fill="#DC2626">이메일 또는 비밀번호가 올바르지 않아요</text>
+
+    <rect x="24" y="460" width="18" height="18" rx="4" fill="#6366F1"/>
+    <path d="M28 469 L32 473 L38 465" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="474" font-size="13" fill="#374151">로그인 상태 유지</text>
+    <text x="351" y="474" font-size="13" font-weight="600" fill="#4338CA" text-anchor="end">비밀번호 찾기</text>
+
+    <rect x="24" y="498" width="327" height="52" rx="10" fill="#6366F1"/>
+    <text x="187.5" y="530" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">로그인</text>
+
+    <line x1="24" y1="584" x2="164" y2="584" stroke="#E5E7EB"/>
+    <text x="187.5" y="588" font-size="12" fill="#9CA3AF" text-anchor="middle">또는</text>
+    <line x1="211" y1="584" x2="351" y2="584" stroke="#E5E7EB"/>
+
+    <rect x="24.5" y="606.5" width="326" height="51" rx="10" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="187.5" y="638" font-size="16" font-weight="600" fill="#374151" text-anchor="middle">SSO로 로그인</text>
+
+    <text x="187.5" y="712" font-size="13" fill="#6B7280" text-anchor="middle">계정이 없나요? <tspan font-weight="600" fill="#4338CA">관리자에게 초대 요청</tspan></text>
+  </g>
+  <rect x="120.5" y="796" width="134" height="5" rx="2.5" fill="#111827"/>
+</svg></g>
+  <rect x="48" y="140" width="375" height="812" rx="28" fill="none" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="471" y="126" font-size="16" font-weight="600" fill="#374151">m-dashboard</text>
+  <clipPath id="clip-1"><rect x="471" y="140" width="375" height="812" rx="28"/></clipPath>
+  <g clip-path="url(#clip-1)"><svg x="471" y="140" xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 자동 생성 파일: components/m-*.svg, pages/mobile/ 을 수정한 뒤 build.ps1 을 실행하세요 -->
+  <rect width="375" height="812" fill="#F4F5F7"/>
+  <g id="m-page" transform="translate(0, 100)">
+  <!-- 모바일 대시보드: 지표 2x2 → 마감 임박 카드 목록 → 팀원별 진행률 (세로 1열) -->
+  <rect width="375" height="628" fill="#F4F5F7"/>
+  <text x="16" y="34" font-size="20" font-weight="700" fill="#111827">대시보드</text>
+  <text x="16" y="54" font-size="12" fill="#6B7280">12월 1주차</text>
+
+  <g id="m-stats">
+    <rect x="16" y="70" width="165" height="76" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="30" y="94" font-size="12" fill="#6B7280">전체 Task</text><text x="30" y="128" font-size="22" font-weight="700" fill="#111827">48</text>
+    <rect x="194" y="70" width="165" height="76" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="208" y="94" font-size="12" fill="#6B7280">진행중</text><text x="208" y="128" font-size="22" font-weight="700" fill="#111827">17</text>
+    <rect x="16" y="154" width="165" height="76" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="30" y="178" font-size="12" fill="#6B7280">이번 주 마감</text><text x="30" y="212" font-size="22" font-weight="700" fill="#111827">9</text>
+    <rect x="194" y="154" width="165" height="76" rx="10" fill="#FFFFFF" stroke="#FECACA"/>
+    <text x="208" y="178" font-size="12" fill="#6B7280">지연</text><text x="208" y="212" font-size="22" font-weight="700" fill="#DC2626">2</text>
+  </g>
+
+  <g id="m-due-soon">
+    <text x="16" y="266" font-size="15" font-weight="600" fill="#111827">마감 임박</text>
+    <text x="359" y="266" font-size="12" font-weight="600" fill="#4338CA" text-anchor="end">전체 →</text>
+
+    <rect x="16" y="280" width="343" height="64" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="32" y="306" font-size="14" font-weight="600" fill="#111827">로그인 화면 개발</text>
+    <text x="32" y="328" font-size="12" fill="#6B7280">정다온 · ☑ 3/5 · 12.08</text>
+    <rect x="285" y="301" width="58" height="22" rx="11" fill="#E0E7FF"/><text x="314" y="316" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">진행중</text>
+
+    <rect x="16" y="352" width="343" height="64" rx="10" fill="#FFFFFF" stroke="#FCA5A5"/>
+    <rect x="16" y="360" width="3" height="48" rx="1.5" fill="#EF4444"/>
+    <text x="32" y="378" font-size="14" font-weight="600" fill="#111827">API 연동</text>
+    <text x="32" y="400" font-size="12" fill="#6B7280">박민수 · ☑ 2/6 · <tspan fill="#DC2626" font-weight="600">D+2</tspan></text>
+    <rect x="299" y="373" width="44" height="22" rx="11" fill="#FEE2E2"/><text x="321" y="388" font-size="12" font-weight="600" fill="#B91C1C" text-anchor="middle">지연</text>
+
+    <rect x="16" y="424" width="343" height="64" rx="10" fill="#FFFFFF" stroke="#FCA5A5"/>
+    <rect x="16" y="432" width="3" height="48" rx="1.5" fill="#EF4444"/>
+    <text x="32" y="450" font-size="14" font-weight="600" fill="#111827">QA 시나리오 작성</text>
+    <text x="32" y="472" font-size="12" fill="#6B7280">이지은 · ☑ 4/7 · <tspan fill="#DC2626" font-weight="600">D+1</tspan></text>
+    <rect x="299" y="445" width="44" height="22" rx="11" fill="#FEE2E2"/><text x="321" y="460" font-size="12" font-weight="600" fill="#B91C1C" text-anchor="middle">지연</text>
+  </g>
+
+  <g id="m-member-progress" font-size="12">
+    <text x="16" y="522" font-size="15" font-weight="600" fill="#111827">팀원별 진행률</text>
+    <rect x="16" y="534" width="343" height="94" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="38" cy="556" r="9" fill="#6366F1"/><text x="54" y="560" fill="#111827">김하늘</text>
+    <rect x="120" y="553" width="180" height="6" rx="3" fill="#F3F4F6"/><rect x="120" y="553" width="130" height="6" rx="3" fill="#6366F1"/>
+    <text x="343" y="560" font-weight="600" fill="#111827" text-anchor="end">72%</text>
+    <circle cx="38" cy="584" r="9" fill="#F59E0B"/><text x="54" y="588" fill="#111827">박민수</text>
+    <rect x="120" y="581" width="180" height="6" rx="3" fill="#F3F4F6"/><rect x="120" y="581" width="68" height="6" rx="3" fill="#F59E0B"/>
+    <text x="343" y="588" font-weight="600" fill="#111827" text-anchor="end">38%</text>
+    <circle cx="38" cy="612" r="9" fill="#0EA5E9"/><text x="54" y="616" fill="#111827">정다온</text>
+    <rect x="120" y="609" width="180" height="6" rx="3" fill="#F3F4F6"/><rect x="120" y="609" width="115" height="6" rx="3" fill="#0EA5E9"/>
+    <text x="343" y="616" font-weight="600" fill="#111827" text-anchor="end">64%</text>
+  </g>
+  </g>
+  <g id="m-topbar">
+  <!-- Mobile Top Bar: 375 x 100 = 상태 표시줄 44 + 앱 바 56. 메뉴(드로어) / 프로젝트 선택기 / 알림 -->
+  <rect x="0" y="0" width="375" height="100" fill="#FFFFFF"/>
+  <g id="status-bar">
+    <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+    <g fill="#111827">
+      <rect x="296" y="22" width="3" height="6" rx="1"/><rect x="301" y="20" width="3" height="8" rx="1"/>
+      <rect x="306" y="18" width="3" height="10" rx="1"/><rect x="311" y="16" width="3" height="12" rx="1"/>
+    </g>
+    <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/>
+    <rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+    <rect x="348" y="20" width="2" height="5" rx="1" fill="#111827"/>
+  </g>
+  <g id="app-bar">
+    <g stroke="#374151" stroke-width="2" stroke-linecap="round">
+      <line x1="16" y1="64" x2="34" y2="64"/><line x1="16" y1="72" x2="34" y2="72"/><line x1="16" y1="80" x2="34" y2="80"/>
+    </g>
+    <g id="m-project-switcher">
+      <rect x="50" y="60" width="24" height="24" rx="6" fill="#6366F1"/>
+      <text x="62" y="77" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+      <text x="82" y="78" font-size="16" font-weight="600" fill="#111827">모바일 앱 리뉴얼</text>
+      <path d="M210 70 L214 74 L218 70" stroke="#6B7280" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    </g>
+    <g stroke="#374151" stroke-width="1.6" fill="none" stroke-linecap="round">
+      <path d="M337 77 L355 77 M339 77 C339 65 353 65 353 77 M343 81 L349 81"/>
+    </g>
+    <circle cx="355" cy="64" r="4" fill="#EF4444"/>
+    <line x1="0" y1="99.5" x2="375" y2="99.5" stroke="#E5E7EB"/>
+  </g>
+  </g>
+  <g id="m-tabbar" transform="translate(0, 728)">
+  <!-- Mobile Tab Bar: 375 x 84, 배치 위치 (0, 728). 탭 중심 x: 37.5 / 112.5 / 187.5 / 262.5 / 337.5
+       활성 탭은 build.ps1 이 위에 덧그립니다. 좌측 메뉴의 나머지 항목(내 작업, 권한 관리, 설정)은 ☰ 드로어로 이동 -->
+  <rect x="0" y="0" width="375" height="84" fill="#FFFFFF"/>
+  <line x1="0" y1="0.5" x2="375" y2="0.5" stroke="#E5E7EB"/>
+  <g fill="#D1D5DB">
+    <rect x="26.5" y="10" width="22" height="22" rx="6"/><rect x="101.5" y="10" width="22" height="22" rx="6"/>
+    <rect x="176.5" y="10" width="22" height="22" rx="6"/><rect x="251.5" y="10" width="22" height="22" rx="6"/>
+    <rect x="326.5" y="10" width="22" height="22" rx="6"/>
+  </g>
+  <g font-size="11" fill="#6B7280" text-anchor="middle">
+    <text x="37.5" y="48">홈</text><text x="112.5" y="48">칸반</text><text x="187.5" y="48">간트</text>
+    <text x="262.5" y="48">팀원</text><text x="337.5" y="48">Agent</text>
+  </g>
+  <circle cx="347" cy="12" r="4" fill="#6366F1"/>
+  <rect x="120.5" y="70" width="134" height="5" rx="2.5" fill="#111827"/>
+    <g id="tab-active">
+      <rect x="26.5" y="10" width="22" height="22" rx="6" fill="#6366F1"/>
+      <rect x="7.5" y="36" width="60" height="16" fill="#FFFFFF"/>
+      <text x="37.5" y="48" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">홈</text>
+    </g>  </g>
+</svg></g>
+  <rect x="471" y="140" width="375" height="812" rx="28" fill="none" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="894" y="126" font-size="16" font-weight="600" fill="#374151">m-project-switcher</text>
+  <clipPath id="clip-2"><rect x="894" y="140" width="375" height="812" rx="28"/></clipPath>
+  <g clip-path="url(#clip-2)"><svg x="894" y="140" xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 자동 생성 파일: components/m-*.svg, pages/mobile/ 을 수정한 뒤 build.ps1 을 실행하세요 -->
+  <rect width="375" height="812" fill="#F4F5F7"/>
+  <g id="m-page" transform="translate(0, 100)">
+  <!-- 모바일 대시보드: 지표 2x2 → 마감 임박 카드 목록 → 팀원별 진행률 (세로 1열) -->
+  <rect width="375" height="628" fill="#F4F5F7"/>
+  <text x="16" y="34" font-size="20" font-weight="700" fill="#111827">대시보드</text>
+  <text x="16" y="54" font-size="12" fill="#6B7280">12월 1주차</text>
+
+  <g id="m-stats">
+    <rect x="16" y="70" width="165" height="76" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="30" y="94" font-size="12" fill="#6B7280">전체 Task</text><text x="30" y="128" font-size="22" font-weight="700" fill="#111827">48</text>
+    <rect x="194" y="70" width="165" height="76" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="208" y="94" font-size="12" fill="#6B7280">진행중</text><text x="208" y="128" font-size="22" font-weight="700" fill="#111827">17</text>
+    <rect x="16" y="154" width="165" height="76" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="30" y="178" font-size="12" fill="#6B7280">이번 주 마감</text><text x="30" y="212" font-size="22" font-weight="700" fill="#111827">9</text>
+    <rect x="194" y="154" width="165" height="76" rx="10" fill="#FFFFFF" stroke="#FECACA"/>
+    <text x="208" y="178" font-size="12" fill="#6B7280">지연</text><text x="208" y="212" font-size="22" font-weight="700" fill="#DC2626">2</text>
+  </g>
+
+  <g id="m-due-soon">
+    <text x="16" y="266" font-size="15" font-weight="600" fill="#111827">마감 임박</text>
+    <text x="359" y="266" font-size="12" font-weight="600" fill="#4338CA" text-anchor="end">전체 →</text>
+
+    <rect x="16" y="280" width="343" height="64" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="32" y="306" font-size="14" font-weight="600" fill="#111827">로그인 화면 개발</text>
+    <text x="32" y="328" font-size="12" fill="#6B7280">정다온 · ☑ 3/5 · 12.08</text>
+    <rect x="285" y="301" width="58" height="22" rx="11" fill="#E0E7FF"/><text x="314" y="316" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">진행중</text>
+
+    <rect x="16" y="352" width="343" height="64" rx="10" fill="#FFFFFF" stroke="#FCA5A5"/>
+    <rect x="16" y="360" width="3" height="48" rx="1.5" fill="#EF4444"/>
+    <text x="32" y="378" font-size="14" font-weight="600" fill="#111827">API 연동</text>
+    <text x="32" y="400" font-size="12" fill="#6B7280">박민수 · ☑ 2/6 · <tspan fill="#DC2626" font-weight="600">D+2</tspan></text>
+    <rect x="299" y="373" width="44" height="22" rx="11" fill="#FEE2E2"/><text x="321" y="388" font-size="12" font-weight="600" fill="#B91C1C" text-anchor="middle">지연</text>
+
+    <rect x="16" y="424" width="343" height="64" rx="10" fill="#FFFFFF" stroke="#FCA5A5"/>
+    <rect x="16" y="432" width="3" height="48" rx="1.5" fill="#EF4444"/>
+    <text x="32" y="450" font-size="14" font-weight="600" fill="#111827">QA 시나리오 작성</text>
+    <text x="32" y="472" font-size="12" fill="#6B7280">이지은 · ☑ 4/7 · <tspan fill="#DC2626" font-weight="600">D+1</tspan></text>
+    <rect x="299" y="445" width="44" height="22" rx="11" fill="#FEE2E2"/><text x="321" y="460" font-size="12" font-weight="600" fill="#B91C1C" text-anchor="middle">지연</text>
+  </g>
+
+  <g id="m-member-progress" font-size="12">
+    <text x="16" y="522" font-size="15" font-weight="600" fill="#111827">팀원별 진행률</text>
+    <rect x="16" y="534" width="343" height="94" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="38" cy="556" r="9" fill="#6366F1"/><text x="54" y="560" fill="#111827">김하늘</text>
+    <rect x="120" y="553" width="180" height="6" rx="3" fill="#F3F4F6"/><rect x="120" y="553" width="130" height="6" rx="3" fill="#6366F1"/>
+    <text x="343" y="560" font-weight="600" fill="#111827" text-anchor="end">72%</text>
+    <circle cx="38" cy="584" r="9" fill="#F59E0B"/><text x="54" y="588" fill="#111827">박민수</text>
+    <rect x="120" y="581" width="180" height="6" rx="3" fill="#F3F4F6"/><rect x="120" y="581" width="68" height="6" rx="3" fill="#F59E0B"/>
+    <text x="343" y="588" font-weight="600" fill="#111827" text-anchor="end">38%</text>
+    <circle cx="38" cy="612" r="9" fill="#0EA5E9"/><text x="54" y="616" fill="#111827">정다온</text>
+    <rect x="120" y="609" width="180" height="6" rx="3" fill="#F3F4F6"/><rect x="120" y="609" width="115" height="6" rx="3" fill="#0EA5E9"/>
+    <text x="343" y="616" font-weight="600" fill="#111827" text-anchor="end">64%</text>
+  </g>
+  </g>
+  <g id="m-topbar">
+  <!-- Mobile Top Bar: 375 x 100 = 상태 표시줄 44 + 앱 바 56. 메뉴(드로어) / 프로젝트 선택기 / 알림 -->
+  <rect x="0" y="0" width="375" height="100" fill="#FFFFFF"/>
+  <g id="status-bar">
+    <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+    <g fill="#111827">
+      <rect x="296" y="22" width="3" height="6" rx="1"/><rect x="301" y="20" width="3" height="8" rx="1"/>
+      <rect x="306" y="18" width="3" height="10" rx="1"/><rect x="311" y="16" width="3" height="12" rx="1"/>
+    </g>
+    <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/>
+    <rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+    <rect x="348" y="20" width="2" height="5" rx="1" fill="#111827"/>
+  </g>
+  <g id="app-bar">
+    <g stroke="#374151" stroke-width="2" stroke-linecap="round">
+      <line x1="16" y1="64" x2="34" y2="64"/><line x1="16" y1="72" x2="34" y2="72"/><line x1="16" y1="80" x2="34" y2="80"/>
+    </g>
+    <g id="m-project-switcher">
+      <rect x="50" y="60" width="24" height="24" rx="6" fill="#6366F1"/>
+      <text x="62" y="77" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+      <text x="82" y="78" font-size="16" font-weight="600" fill="#111827">모바일 앱 리뉴얼</text>
+      <path d="M210 70 L214 74 L218 70" stroke="#6B7280" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    </g>
+    <g stroke="#374151" stroke-width="1.6" fill="none" stroke-linecap="round">
+      <path d="M337 77 L355 77 M339 77 C339 65 353 65 353 77 M343 81 L349 81"/>
+    </g>
+    <circle cx="355" cy="64" r="4" fill="#EF4444"/>
+    <line x1="0" y1="99.5" x2="375" y2="99.5" stroke="#E5E7EB"/>
+  </g>
+  </g>
+  <g id="m-tabbar" transform="translate(0, 728)">
+  <!-- Mobile Tab Bar: 375 x 84, 배치 위치 (0, 728). 탭 중심 x: 37.5 / 112.5 / 187.5 / 262.5 / 337.5
+       활성 탭은 build.ps1 이 위에 덧그립니다. 좌측 메뉴의 나머지 항목(내 작업, 권한 관리, 설정)은 ☰ 드로어로 이동 -->
+  <rect x="0" y="0" width="375" height="84" fill="#FFFFFF"/>
+  <line x1="0" y1="0.5" x2="375" y2="0.5" stroke="#E5E7EB"/>
+  <g fill="#D1D5DB">
+    <rect x="26.5" y="10" width="22" height="22" rx="6"/><rect x="101.5" y="10" width="22" height="22" rx="6"/>
+    <rect x="176.5" y="10" width="22" height="22" rx="6"/><rect x="251.5" y="10" width="22" height="22" rx="6"/>
+    <rect x="326.5" y="10" width="22" height="22" rx="6"/>
+  </g>
+  <g font-size="11" fill="#6B7280" text-anchor="middle">
+    <text x="37.5" y="48">홈</text><text x="112.5" y="48">칸반</text><text x="187.5" y="48">간트</text>
+    <text x="262.5" y="48">팀원</text><text x="337.5" y="48">Agent</text>
+  </g>
+  <circle cx="347" cy="12" r="4" fill="#6366F1"/>
+  <rect x="120.5" y="70" width="134" height="5" rx="2.5" fill="#111827"/>
+    <g id="tab-active">
+      <rect x="26.5" y="10" width="22" height="22" rx="6" fill="#6366F1"/>
+      <rect x="7.5" y="36" width="60" height="16" fill="#FFFFFF"/>
+      <text x="37.5" y="48" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">홈</text>
+    </g>  </g>
+  <g id="overlay">
+  <!-- 모바일 프로젝트 선택: 상단 프로젝트명을 누르면 아래에서 올라오는 시트 -->
+  <rect width="375" height="812" fill="#111827" fill-opacity="0.45"/>
+  <rect x="0" y="292" width="375" height="540" rx="20" fill="#FFFFFF"/>
+  <rect x="167.5" y="302" width="40" height="5" rx="2.5" fill="#D1D5DB"/>
+  <text x="20" y="342" font-size="18" font-weight="700" fill="#111827">프로젝트 선택</text>
+
+  <rect x="16.5" y="358.5" width="342" height="41" rx="10" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <circle cx="36" cy="379" r="6" fill="none" stroke="#9CA3AF" stroke-width="1.5"/>
+  <line x1="40.5" y1="383.5" x2="44" y2="387" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="54" y="384" font-size="14" fill="#9CA3AF">프로젝트 검색</text>
+
+  <g font-size="14">
+    <rect x="12" y="412" width="351" height="56" rx="10" fill="#EEF2FF"/>
+    <rect x="24" y="424" width="32" height="32" rx="8" fill="#6366F1"/><text x="40" y="445" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+    <text x="68" y="437" font-weight="600" fill="#4338CA">모바일 앱 리뉴얼</text><text x="68" y="456" font-size="12" fill="#6B7280">Task 48 · 6명 · 관리자</text>
+    <path d="M336 440 L341 445 L349 435" stroke="#6366F1" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="24" y="480" width="32" height="32" rx="8" fill="#10B981"/><text x="40" y="501" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">고</text>
+    <text x="68" y="493" font-weight="600" fill="#111827">고객센터 개편</text><text x="68" y="512" font-size="12" fill="#9CA3AF">Task 23 · 4명 · 매니저</text>
+
+    <rect x="24" y="536" width="32" height="32" rx="8" fill="#F59E0B"/><text x="40" y="557" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">마</text>
+    <text x="68" y="549" font-weight="600" fill="#111827">2027 마케팅 캠페인</text><text x="68" y="568" font-size="12" fill="#9CA3AF">Task 31 · 5명 · 멤버</text>
+
+    <rect x="24" y="592" width="32" height="32" rx="8" fill="#EC4899"/><text x="40" y="613" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">위</text>
+    <text x="68" y="605" font-weight="600" fill="#111827">사내 위키 구축</text><text x="68" y="624" font-size="12" fill="#9CA3AF">Task 12 · 3명 · 관리자</text>
+
+    <rect x="24" y="648" width="32" height="32" rx="8" fill="#0EA5E9"/><text x="40" y="669" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">데</text>
+    <text x="68" y="661" font-weight="600" fill="#111827">데이터 파이프라인</text><text x="68" y="680" font-size="12" fill="#9CA3AF">Task 40 · 7명 · 뷰어</text>
+  </g>
+
+  <rect x="16.5" y="712.5" width="342" height="47" rx="10" fill="#FFFFFF" stroke="#C7D2FE"/>
+  <text x="187.5" y="742" font-size="15" font-weight="600" fill="#4338CA" text-anchor="middle">+ 새 프로젝트 만들기</text>
+  <rect x="120.5" y="796" width="134" height="5" rx="2.5" fill="#111827"/>
+  </g>
+</svg></g>
+  <rect x="894" y="140" width="375" height="812" rx="28" fill="none" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="1317" y="126" font-size="16" font-weight="600" fill="#374151">m-kanban</text>
+  <clipPath id="clip-3"><rect x="1317" y="140" width="375" height="812" rx="28"/></clipPath>
+  <g clip-path="url(#clip-3)"><svg x="1317" y="140" xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 자동 생성 파일: components/m-*.svg, pages/mobile/ 을 수정한 뒤 build.ps1 을 실행하세요 -->
+  <rect width="375" height="812" fill="#F4F5F7"/>
+  <g id="m-page" transform="translate(0, 100)">
+  <!-- 모바일 칸반: 단계 탭(가로 스크롤)으로 한 컬럼씩 보기, 좌우로 밀어 단계 이동. 카드 길게 눌러 다른 단계로 이동 -->
+  <rect width="375" height="628" fill="#F4F5F7"/>
+  <text x="16" y="34" font-size="20" font-weight="700" fill="#111827">칸반 보드</text>
+  <g stroke="#374151" stroke-width="1.6" stroke-linecap="round">
+    <line x1="333" y1="22" x2="355" y2="22"/><line x1="337" y1="29" x2="351" y2="29"/><line x1="341" y1="36" x2="347" y2="36"/>
+  </g>
+
+  <g id="m-stage-tabs" font-size="13" text-anchor="middle">
+    <rect x="16.5" y="50.5" width="77" height="31" rx="15.5" fill="#FFFFFF" stroke="#D1D5DB"/><text x="55" y="71" fill="#374151">할 일 3</text>
+    <rect x="100" y="50" width="88" height="32" rx="16" fill="#6366F1"/><text x="144" y="71" font-weight="600" fill="#FFFFFF">진행중 3</text>
+    <rect x="194.5" y="50.5" width="73" height="31" rx="15.5" fill="#FFFFFF" stroke="#D1D5DB"/><text x="231" y="71" fill="#374151">검토 2</text>
+    <rect x="274.5" y="50.5" width="73" height="31" rx="15.5" fill="#FFFFFF" stroke="#D1D5DB"/><text x="311" y="71" fill="#374151">완료 2</text>
+  </g>
+
+  <g id="m-cards" font-size="12">
+    <rect x="16" y="98" width="343" height="104" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <rect x="30" y="112" width="46" height="18" rx="4" fill="#E0F2FE"/><text x="53" y="125" font-size="11" fill="#0369A1" text-anchor="middle">프론트</text>
+    <text x="30" y="152" font-size="15" font-weight="600" fill="#111827">로그인 화면 개발</text>
+    <rect x="30" y="164" width="315" height="4" rx="2" fill="#F3F4F6"/><rect x="30" y="164" width="189" height="4" rx="2" fill="#6366F1"/>
+    <text x="30" y="190" fill="#6B7280">☑ 3/5   12.08</text>
+    <circle cx="333" cy="186" r="11" fill="#0EA5E9"/>
+
+    <rect x="16" y="212" width="343" height="104" rx="10" fill="#FFFFFF" stroke="#FCA5A5"/>
+    <rect x="16" y="220" width="3" height="88" rx="1.5" fill="#EF4444"/>
+    <rect x="30" y="226" width="46" height="18" rx="4" fill="#FEF3C7"/><text x="53" y="239" font-size="11" fill="#B45309" text-anchor="middle">백엔드</text>
+    <text x="30" y="266" font-size="15" font-weight="600" fill="#111827">API 연동</text>
+    <rect x="30" y="278" width="315" height="4" rx="2" fill="#F3F4F6"/><rect x="30" y="278" width="104" height="4" rx="2" fill="#EF4444"/>
+    <text x="30" y="304" fill="#6B7280">☑ 2/6   <tspan font-weight="600" fill="#DC2626">D+2</tspan></text>
+    <circle cx="333" cy="300" r="11" fill="#F59E0B"/>
+
+    <rect x="16" y="326" width="343" height="104" rx="10" fill="#FFFFFF" stroke="#FCA5A5"/>
+    <rect x="16" y="334" width="3" height="88" rx="1.5" fill="#EF4444"/>
+    <rect x="30" y="340" width="32" height="18" rx="4" fill="#D1FAE5"/><text x="46" y="353" font-size="11" fill="#047857" text-anchor="middle">QA</text>
+    <text x="30" y="380" font-size="15" font-weight="600" fill="#111827">QA 시나리오 작성</text>
+    <rect x="30" y="392" width="315" height="4" rx="2" fill="#F3F4F6"/><rect x="30" y="392" width="180" height="4" rx="2" fill="#EF4444"/>
+    <text x="30" y="418" fill="#6B7280">☑ 4/7   <tspan font-weight="600" fill="#DC2626">D+1</tspan></text>
+    <circle cx="333" cy="414" r="11" fill="#10B981"/>
+  </g>
+
+  <g id="m-swipe-hint">
+    <circle cx="171" cy="456" r="3" fill="#D1D5DB"/><circle cx="183" cy="456" r="3" fill="#6366F1"/>
+    <circle cx="195" cy="456" r="3" fill="#D1D5DB"/><circle cx="207" cy="456" r="3" fill="#D1D5DB"/>
+    <text x="187.5" y="480" font-size="11" fill="#9CA3AF" text-anchor="middle">좌우로 밀어 단계 이동 · 길게 눌러 카드 옮기기</text>
+  </g>
+
+  <g id="m-fab">
+    <circle cx="327" cy="580" r="26" fill="#6366F1"/>
+    <path d="M327 570 V590 M317 580 H337" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  </g>
+  <g id="m-topbar">
+  <!-- Mobile Top Bar: 375 x 100 = 상태 표시줄 44 + 앱 바 56. 메뉴(드로어) / 프로젝트 선택기 / 알림 -->
+  <rect x="0" y="0" width="375" height="100" fill="#FFFFFF"/>
+  <g id="status-bar">
+    <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+    <g fill="#111827">
+      <rect x="296" y="22" width="3" height="6" rx="1"/><rect x="301" y="20" width="3" height="8" rx="1"/>
+      <rect x="306" y="18" width="3" height="10" rx="1"/><rect x="311" y="16" width="3" height="12" rx="1"/>
+    </g>
+    <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/>
+    <rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+    <rect x="348" y="20" width="2" height="5" rx="1" fill="#111827"/>
+  </g>
+  <g id="app-bar">
+    <g stroke="#374151" stroke-width="2" stroke-linecap="round">
+      <line x1="16" y1="64" x2="34" y2="64"/><line x1="16" y1="72" x2="34" y2="72"/><line x1="16" y1="80" x2="34" y2="80"/>
+    </g>
+    <g id="m-project-switcher">
+      <rect x="50" y="60" width="24" height="24" rx="6" fill="#6366F1"/>
+      <text x="62" y="77" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+      <text x="82" y="78" font-size="16" font-weight="600" fill="#111827">모바일 앱 리뉴얼</text>
+      <path d="M210 70 L214 74 L218 70" stroke="#6B7280" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    </g>
+    <g stroke="#374151" stroke-width="1.6" fill="none" stroke-linecap="round">
+      <path d="M337 77 L355 77 M339 77 C339 65 353 65 353 77 M343 81 L349 81"/>
+    </g>
+    <circle cx="355" cy="64" r="4" fill="#EF4444"/>
+    <line x1="0" y1="99.5" x2="375" y2="99.5" stroke="#E5E7EB"/>
+  </g>
+  </g>
+  <g id="m-tabbar" transform="translate(0, 728)">
+  <!-- Mobile Tab Bar: 375 x 84, 배치 위치 (0, 728). 탭 중심 x: 37.5 / 112.5 / 187.5 / 262.5 / 337.5
+       활성 탭은 build.ps1 이 위에 덧그립니다. 좌측 메뉴의 나머지 항목(내 작업, 권한 관리, 설정)은 ☰ 드로어로 이동 -->
+  <rect x="0" y="0" width="375" height="84" fill="#FFFFFF"/>
+  <line x1="0" y1="0.5" x2="375" y2="0.5" stroke="#E5E7EB"/>
+  <g fill="#D1D5DB">
+    <rect x="26.5" y="10" width="22" height="22" rx="6"/><rect x="101.5" y="10" width="22" height="22" rx="6"/>
+    <rect x="176.5" y="10" width="22" height="22" rx="6"/><rect x="251.5" y="10" width="22" height="22" rx="6"/>
+    <rect x="326.5" y="10" width="22" height="22" rx="6"/>
+  </g>
+  <g font-size="11" fill="#6B7280" text-anchor="middle">
+    <text x="37.5" y="48">홈</text><text x="112.5" y="48">칸반</text><text x="187.5" y="48">간트</text>
+    <text x="262.5" y="48">팀원</text><text x="337.5" y="48">Agent</text>
+  </g>
+  <circle cx="347" cy="12" r="4" fill="#6366F1"/>
+  <rect x="120.5" y="70" width="134" height="5" rx="2.5" fill="#111827"/>
+    <g id="tab-active">
+      <rect x="101.5" y="10" width="22" height="22" rx="6" fill="#6366F1"/>
+      <rect x="82.5" y="36" width="60" height="16" fill="#FFFFFF"/>
+      <text x="112.5" y="48" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">칸반</text>
+    </g>  </g>
+</svg></g>
+  <rect x="1317" y="140" width="375" height="812" rx="28" fill="none" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="48" y="1022" font-size="16" font-weight="600" fill="#374151">m-task-detail</text>
+  <clipPath id="clip-4"><rect x="48" y="1036" width="375" height="812" rx="28"/></clipPath>
+  <g clip-path="url(#clip-4)"><svg x="48" y="1036" xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 모바일 Task 상세: 데스크톱 드로어 → 전체 화면 페이지. 하단에 댓글 입력 고정 -->
+  <rect width="375" height="812" fill="#FFFFFF"/>
+  <g id="status-bar">
+    <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+    <g fill="#111827"><rect x="296" y="22" width="3" height="6" rx="1"/><rect x="301" y="20" width="3" height="8" rx="1"/><rect x="306" y="18" width="3" height="10" rx="1"/><rect x="311" y="16" width="3" height="12" rx="1"/></g>
+    <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/><rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+  </g>
+  <g id="detail-bar">
+    <path d="M24 64 L16 72 L24 80" stroke="#374151" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="34" y="77" font-size="15" fill="#374151">칸반 보드</text>
+    <g fill="#6B7280"><circle cx="339" cy="72" r="2"/><circle cx="347" cy="72" r="2"/><circle cx="355" cy="72" r="2"/></g>
+    <line x1="0" y1="99.5" x2="375" y2="99.5" stroke="#E5E7EB"/>
+  </g>
+
+  <rect x="16" y="116" width="46" height="20" rx="4" fill="#E0F2FE"/>
+  <text x="39" y="130" font-size="11" fill="#0369A1" text-anchor="middle">프론트</text>
+  <text x="16" y="168" font-size="22" font-weight="700" fill="#111827">로그인 화면 개발</text>
+
+  <g font-size="14">
+    <g fill="#6B7280"><text x="16" y="206">상태</text><text x="16" y="240">담당자</text><text x="16" y="274">기간</text></g>
+    <rect x="96" y="190" width="72" height="24" rx="12" fill="#E0E7FF"/><text x="108" y="207" font-size="12" font-weight="600" fill="#4338CA">진행중 ▾</text>
+    <circle cx="106" cy="235" r="10" fill="#0EA5E9"/><text x="122" y="240" fill="#111827">정다온</text>
+    <text x="96" y="274" fill="#111827">12.04 – 12.08 · 5일</text>
+  </g>
+  <line x1="16" y1="294" x2="359" y2="294" stroke="#F3F4F6"/>
+
+  <text x="16" y="326" font-size="16" font-weight="600" fill="#111827">진행률</text>
+  <text x="359" y="326" font-size="16" font-weight="700" fill="#4338CA" text-anchor="end">60%</text>
+  <rect x="16" y="340" width="343" height="8" rx="4" fill="#F3F4F6"/><rect x="16" y="340" width="206" height="8" rx="4" fill="#6366F1"/>
+  <text x="16" y="368" font-size="12" fill="#9CA3AF">체크리스트 5개 중 3개 완료 · 자동 계산</text>
+
+  <text x="16" y="408" font-size="16" font-weight="600" fill="#111827">체크리스트 <tspan font-size="13" font-weight="400" fill="#6B7280">3/5</tspan></text>
+  <g font-size="14">
+    <rect x="16" y="426" width="22" height="22" rx="5" fill="#6366F1"/>
+    <path d="M21 437 L25 441 L33 432" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="442" fill="#9CA3AF" text-decoration="line-through">로그인 UI 마크업</text>
+    <rect x="16" y="474" width="22" height="22" rx="5" fill="#6366F1"/>
+    <path d="M21 485 L25 489 L33 480" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="490" fill="#9CA3AF" text-decoration="line-through">이메일·비밀번호 유효성 검사</text>
+    <rect x="16" y="522" width="22" height="22" rx="5" fill="#6366F1"/>
+    <path d="M21 533 L25 537 L33 528" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="538" fill="#9CA3AF" text-decoration="line-through">소셜 로그인 버튼 배치</text>
+    <rect x="16.5" y="570.5" width="21" height="21" rx="5" fill="#FFFFFF" stroke="#9CA3AF"/>
+    <text x="50" y="586" fill="#111827">로그인 API 연결</text>
+    <text x="330" y="586" font-size="12" fill="#B45309" text-anchor="end">12.07</text><circle cx="349" cy="581" r="9" fill="#F59E0B"/>
+    <rect x="16.5" y="618.5" width="21" height="21" rx="5" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="50" y="634" fill="#111827">에러 메시지 처리</text>
+    <text x="330" y="634" font-size="12" fill="#6B7280" text-anchor="end">12.08</text><circle cx="349" cy="629" r="9" fill="#0EA5E9"/>
+  </g>
+  <rect x="16.5" y="660.5" width="342" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB" stroke-dasharray="4 3"/>
+  <text x="32" y="685" font-size="14" fill="#9CA3AF">+ 새 항목 추가</text>
+
+  <rect x="0" y="716" width="375" height="96" fill="#FFFFFF"/>
+  <line x1="0" y1="716.5" x2="375" y2="716.5" stroke="#E5E7EB"/>
+  <rect x="16.5" y="726.5" width="342" height="41" rx="10" fill="#F9FAFB" stroke="#E5E7EB"/>
+  <text x="32" y="752" font-size="14" fill="#9CA3AF">댓글 입력… (@로 언급)</text>
+  <rect x="120.5" y="796" width="134" height="5" rx="2.5" fill="#111827"/>
+</svg></g>
+  <rect x="48" y="1036" width="375" height="812" rx="28" fill="none" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="471" y="1022" font-size="16" font-weight="600" fill="#374151">m-gantt</text>
+  <clipPath id="clip-5"><rect x="471" y="1036" width="375" height="812" rx="28"/></clipPath>
+  <g clip-path="url(#clip-5)"><svg x="471" y="1036" xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 자동 생성 파일: components/m-*.svg, pages/mobile/ 을 수정한 뒤 build.ps1 을 실행하세요 -->
+  <rect width="375" height="812" fill="#F4F5F7"/>
+  <g id="m-page" transform="translate(0, 100)">
+  <!-- 모바일 간트: 좌측 목록 열을 없애고 Task 이름을 막대 위에 표시. 하루 24px, 가로로 밀어 기간 이동 -->
+  <rect width="375" height="628" fill="#F4F5F7"/>
+  <text x="16" y="34" font-size="20" font-weight="700" fill="#111827">간트 차트</text>
+  <text x="16" y="54" font-size="12" fill="#6B7280">12.1 – 12.14</text>
+  <g font-size="12" text-anchor="middle">
+    <rect x="263" y="20" width="96" height="28" rx="8" fill="#E5E7EB"/>
+    <text x="287" y="38" fill="#6B7280">일</text>
+    <rect x="313" y="23" width="42" height="22" rx="6" fill="#FFFFFF"/><text x="334" y="38" font-weight="600" fill="#111827">주</text>
+  </g>
+
+  <rect x="16" y="66" width="343" height="500" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <!-- 주말 음영 / 날짜 머리글: x = 22 + (일-1)*24 -->
+  <rect x="118" y="96" width="48" height="466" fill="#FAFAFB"/>
+  <rect x="286" y="96" width="48" height="466" fill="#FAFAFB"/>
+  <line x1="16" y1="96" x2="359" y2="96" stroke="#E5E7EB"/>
+  <g font-size="10" fill="#6B7280" text-anchor="middle">
+    <text x="34" y="86">1</text><text x="58" y="86">2</text><text x="82" y="86">3</text><text x="106" y="86">4</text>
+    <text x="130" y="86" fill="#9CA3AF">5</text><text x="178" y="86">7</text><text x="202" y="86">8</text>
+    <text x="226" y="86">9</text><text x="250" y="86">10</text><text x="274" y="86">11</text><text x="298" y="86" fill="#9CA3AF">12</text>
+    <text x="322" y="86" fill="#9CA3AF">13</text><text x="346" y="86">14</text>
+  </g>
+  <circle cx="154" cy="82" r="9" fill="#EF4444"/>
+  <text x="154" y="86" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+
+  <g stroke="#F3F4F6">
+    <line x1="16" y1="142" x2="359" y2="142"/><line x1="16" y1="188" x2="359" y2="188"/><line x1="16" y1="234" x2="359" y2="234"/>
+    <line x1="16" y1="280" x2="359" y2="280"/><line x1="16" y1="326" x2="359" y2="326"/><line x1="16" y1="372" x2="359" y2="372"/>
+    <line x1="16" y1="418" x2="359" y2="418"/><line x1="16" y1="464" x2="359" y2="464"/><line x1="16" y1="510" x2="359" y2="510"/>
+  </g>
+
+  <!-- 행: 이름(y+16) + 막대(y+24, h14), 행 높이 46, 시작 y 96 -->
+  <g font-size="12" fill="#374151">
+    <text x="26" y="114">요구사항 정의 · 김하늘</text>
+    <text x="146" y="160">결제 정책 정리 · 김하늘</text>
+    <text x="50" y="206">디자인 시스템 정리 · 최유진</text>
+    <text x="218" y="252">온보딩 일러스트</text>
+    <text x="26" y="298">DB 스키마 설계 · 박민수</text>
+    <text x="74" y="344" fill="#DC2626" font-weight="600">API 연동 · D+2</text>
+    <text x="98" y="390">로그인 화면 개발 · 정다온</text>
+    <text x="242" y="436">알림 서버 구축</text>
+    <text x="74" y="482" fill="#DC2626" font-weight="600">QA 시나리오 작성 · D+1</text>
+    <text x="250" y="528">통합 테스트</text>
+  </g>
+  <g>
+    <rect x="24" y="120" width="68" height="14" rx="4" fill="#8B5CF6"/>
+    <rect x="144" y="166" width="92" height="14" rx="4" fill="#8B5CF6" fill-opacity="0.22"/><rect x="144" y="166" width="18" height="14" rx="4" fill="#8B5CF6"/>
+    <rect x="48" y="212" width="164" height="14" rx="4" fill="#EC4899"/>
+    <rect x="216" y="258" width="92" height="14" rx="4" fill="#EC4899" fill-opacity="0.22"/>
+    <rect x="24" y="304" width="44" height="14" rx="4" fill="#0EA5E9"/>
+    <rect x="72" y="350" width="44" height="14" rx="4" fill="#0EA5E9" fill-opacity="0.22"/><rect x="72" y="350" width="15" height="14" rx="4" fill="#0EA5E9"/>
+    <rect x="116" y="350" width="48" height="14" rx="4" fill="#FEE2E2" stroke="#EF4444" stroke-dasharray="3 2"/>
+    <rect x="96" y="396" width="116" height="14" rx="4" fill="#0EA5E9" fill-opacity="0.22"/><rect x="96" y="396" width="70" height="14" rx="4" fill="#0EA5E9"/>
+    <rect x="240" y="442" width="116" height="14" rx="4" fill="#0EA5E9" fill-opacity="0.22"/>
+    <rect x="72" y="488" width="68" height="14" rx="4" fill="#10B981" fill-opacity="0.22"/><rect x="72" y="488" width="39" height="14" rx="4" fill="#10B981"/>
+    <rect x="140" y="488" width="24" height="14" rx="4" fill="#FEE2E2" stroke="#EF4444" stroke-dasharray="3 2"/>
+    <rect x="264" y="534" width="68" height="14" rx="4" fill="#10B981" fill-opacity="0.22"/>
+    <rect x="341" y="536" width="10" height="10" fill="#111827" transform="rotate(45 346 541)"/>
+  </g>
+  <line x1="154" y1="91" x2="154" y2="562" stroke="#EF4444" stroke-width="1.5"/>
+
+  <text x="187.5" y="592" font-size="11" fill="#9CA3AF" text-anchor="middle">가로로 밀어 기간 이동 · 막대를 누르면 Task 상세</text>
+  </g>
+  <g id="m-topbar">
+  <!-- Mobile Top Bar: 375 x 100 = 상태 표시줄 44 + 앱 바 56. 메뉴(드로어) / 프로젝트 선택기 / 알림 -->
+  <rect x="0" y="0" width="375" height="100" fill="#FFFFFF"/>
+  <g id="status-bar">
+    <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+    <g fill="#111827">
+      <rect x="296" y="22" width="3" height="6" rx="1"/><rect x="301" y="20" width="3" height="8" rx="1"/>
+      <rect x="306" y="18" width="3" height="10" rx="1"/><rect x="311" y="16" width="3" height="12" rx="1"/>
+    </g>
+    <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/>
+    <rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+    <rect x="348" y="20" width="2" height="5" rx="1" fill="#111827"/>
+  </g>
+  <g id="app-bar">
+    <g stroke="#374151" stroke-width="2" stroke-linecap="round">
+      <line x1="16" y1="64" x2="34" y2="64"/><line x1="16" y1="72" x2="34" y2="72"/><line x1="16" y1="80" x2="34" y2="80"/>
+    </g>
+    <g id="m-project-switcher">
+      <rect x="50" y="60" width="24" height="24" rx="6" fill="#6366F1"/>
+      <text x="62" y="77" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+      <text x="82" y="78" font-size="16" font-weight="600" fill="#111827">모바일 앱 리뉴얼</text>
+      <path d="M210 70 L214 74 L218 70" stroke="#6B7280" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    </g>
+    <g stroke="#374151" stroke-width="1.6" fill="none" stroke-linecap="round">
+      <path d="M337 77 L355 77 M339 77 C339 65 353 65 353 77 M343 81 L349 81"/>
+    </g>
+    <circle cx="355" cy="64" r="4" fill="#EF4444"/>
+    <line x1="0" y1="99.5" x2="375" y2="99.5" stroke="#E5E7EB"/>
+  </g>
+  </g>
+  <g id="m-tabbar" transform="translate(0, 728)">
+  <!-- Mobile Tab Bar: 375 x 84, 배치 위치 (0, 728). 탭 중심 x: 37.5 / 112.5 / 187.5 / 262.5 / 337.5
+       활성 탭은 build.ps1 이 위에 덧그립니다. 좌측 메뉴의 나머지 항목(내 작업, 권한 관리, 설정)은 ☰ 드로어로 이동 -->
+  <rect x="0" y="0" width="375" height="84" fill="#FFFFFF"/>
+  <line x1="0" y1="0.5" x2="375" y2="0.5" stroke="#E5E7EB"/>
+  <g fill="#D1D5DB">
+    <rect x="26.5" y="10" width="22" height="22" rx="6"/><rect x="101.5" y="10" width="22" height="22" rx="6"/>
+    <rect x="176.5" y="10" width="22" height="22" rx="6"/><rect x="251.5" y="10" width="22" height="22" rx="6"/>
+    <rect x="326.5" y="10" width="22" height="22" rx="6"/>
+  </g>
+  <g font-size="11" fill="#6B7280" text-anchor="middle">
+    <text x="37.5" y="48">홈</text><text x="112.5" y="48">칸반</text><text x="187.5" y="48">간트</text>
+    <text x="262.5" y="48">팀원</text><text x="337.5" y="48">Agent</text>
+  </g>
+  <circle cx="347" cy="12" r="4" fill="#6366F1"/>
+  <rect x="120.5" y="70" width="134" height="5" rx="2.5" fill="#111827"/>
+    <g id="tab-active">
+      <rect x="176.5" y="10" width="22" height="22" rx="6" fill="#6366F1"/>
+      <rect x="157.5" y="36" width="60" height="16" fill="#FFFFFF"/>
+      <text x="187.5" y="48" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">간트</text>
+    </g>  </g>
+</svg></g>
+  <rect x="471" y="1036" width="375" height="812" rx="28" fill="none" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="894" y="1022" font-size="16" font-weight="600" fill="#374151">m-members</text>
+  <clipPath id="clip-6"><rect x="894" y="1036" width="375" height="812" rx="28"/></clipPath>
+  <g clip-path="url(#clip-6)"><svg x="894" y="1036" xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 자동 생성 파일: components/m-*.svg, pages/mobile/ 을 수정한 뒤 build.ps1 을 실행하세요 -->
+  <rect width="375" height="812" fill="#F4F5F7"/>
+  <g id="m-page" transform="translate(0, 100)">
+  <!-- 모바일 팀원 관리: 표 대신 목록 행(이름/직무/업무량 + 역할 드롭다운). 행을 누르면 팀원 상세·일정 -->
+  <rect width="375" height="628" fill="#F4F5F7"/>
+  <text x="16" y="34" font-size="20" font-weight="700" fill="#111827">팀원 관리</text>
+  <rect x="279" y="16" width="80" height="30" rx="8" fill="#6366F1"/>
+  <text x="319" y="36" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">+ 추가</text>
+
+  <g id="m-tabs" font-size="13">
+    <line x1="16" y1="70" x2="359" y2="70" stroke="#E5E7EB"/>
+    <text x="16" y="60" font-weight="600" fill="#4338CA">프로젝트 멤버 6</text>
+    <rect x="16" y="68" width="104" height="3" rx="1.5" fill="#6366F1"/>
+    <text x="140" y="60" fill="#6B7280">전체 팀원 12</text>
+  </g>
+
+  <rect x="16.5" y="82.5" width="342" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <circle cx="36" cy="101" r="6" fill="none" stroke="#9CA3AF" stroke-width="1.5"/>
+  <line x1="40.5" y1="105.5" x2="44" y2="109" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="54" y="107" font-size="13" fill="#9CA3AF">이름, 이메일 검색</text>
+
+  <rect x="16" y="134" width="343" height="424" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <g stroke="#F3F4F6">
+    <line x1="17" y1="194" x2="358" y2="194"/><line x1="17" y1="254" x2="358" y2="254"/><line x1="17" y1="314" x2="358" y2="314"/>
+    <line x1="17" y1="374" x2="358" y2="374"/><line x1="17" y1="434" x2="358" y2="434"/><line x1="17" y1="494" x2="358" y2="494"/>
+  </g>
+  <!-- 행 높이 60, 시작 y 134 -->
+  <g font-size="14">
+    <circle cx="46" cy="164" r="16" fill="#6366F1"/><text x="72" y="160" font-weight="600" fill="#111827">김하늘</text>
+    <text x="72" y="179" font-size="12" fill="#9CA3AF">PM · 진행중 4건</text>
+    <circle cx="46" cy="224" r="16" fill="#F59E0B"/><text x="72" y="220" font-weight="600" fill="#111827">박민수</text>
+    <text x="72" y="239" font-size="12" fill="#9CA3AF">백엔드 · <tspan fill="#DC2626" font-weight="600">진행중 6건 (과부하)</tspan></text>
+    <circle cx="46" cy="284" r="16" fill="#0EA5E9"/><text x="72" y="280" font-weight="600" fill="#111827">정다온</text>
+    <text x="72" y="299" font-size="12" fill="#9CA3AF">프론트엔드 · 진행중 5건</text>
+    <circle cx="46" cy="344" r="16" fill="#EC4899"/><text x="72" y="340" font-weight="600" fill="#111827">최유진</text>
+    <text x="72" y="359" font-size="12" fill="#9CA3AF">디자인 · 진행중 3건</text>
+    <circle cx="46" cy="404" r="16" fill="#10B981"/><text x="72" y="400" font-weight="600" fill="#111827">이지은</text>
+    <text x="72" y="419" font-size="12" fill="#9CA3AF">QA · 휴가 ~12.08</text>
+    <circle cx="46" cy="464" r="16" fill="#64748B"/><text x="72" y="460" font-weight="600" fill="#111827">한서준</text>
+    <text x="72" y="479" font-size="12" fill="#9CA3AF">외부 협력 · 진행중 0건</text>
+    <circle cx="46" cy="526" r="15.5" fill="#FFFFFF" stroke="#9CA3AF" stroke-dasharray="3 2"/>
+    <text x="72" y="522" font-weight="600" fill="#6B7280">yoon@example.com</text>
+    <text x="72" y="541" font-size="12" fill="#B45309">초대 대기 · 재전송</text>
+  </g>
+  <g font-size="12" font-weight="600">
+    <rect x="267" y="152" width="76" height="24" rx="12" fill="#EDE9FE"/><text x="279" y="168" fill="#6D28D9">관리자 ▾</text>
+    <rect x="267" y="212" width="76" height="24" rx="12" fill="#E0E7FF"/><text x="279" y="228" fill="#4338CA">매니저 ▾</text>
+    <rect x="279" y="272" width="64" height="24" rx="12" fill="#F3F4F6"/><text x="291" y="288" fill="#374151">멤버 ▾</text>
+    <rect x="279" y="332" width="64" height="24" rx="12" fill="#F3F4F6"/><text x="291" y="348" fill="#374151">멤버 ▾</text>
+    <rect x="279" y="392" width="64" height="24" rx="12" fill="#F3F4F6"/><text x="291" y="408" fill="#374151">멤버 ▾</text>
+    <rect x="279.5" y="452.5" width="63" height="23" rx="11.5" fill="#FFFFFF" stroke="#D1D5DB"/><text x="291" y="468" fill="#6B7280">뷰어 ▾</text>
+    <rect x="279" y="514" width="64" height="24" rx="12" fill="#F3F4F6"/><text x="291" y="530" fill="#374151">멤버 ▾</text>
+  </g>
+  <text x="187.5" y="588" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">이번 주 팀원 일정 보기 →</text>
+  </g>
+  <g id="m-topbar">
+  <!-- Mobile Top Bar: 375 x 100 = 상태 표시줄 44 + 앱 바 56. 메뉴(드로어) / 프로젝트 선택기 / 알림 -->
+  <rect x="0" y="0" width="375" height="100" fill="#FFFFFF"/>
+  <g id="status-bar">
+    <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+    <g fill="#111827">
+      <rect x="296" y="22" width="3" height="6" rx="1"/><rect x="301" y="20" width="3" height="8" rx="1"/>
+      <rect x="306" y="18" width="3" height="10" rx="1"/><rect x="311" y="16" width="3" height="12" rx="1"/>
+    </g>
+    <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/>
+    <rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+    <rect x="348" y="20" width="2" height="5" rx="1" fill="#111827"/>
+  </g>
+  <g id="app-bar">
+    <g stroke="#374151" stroke-width="2" stroke-linecap="round">
+      <line x1="16" y1="64" x2="34" y2="64"/><line x1="16" y1="72" x2="34" y2="72"/><line x1="16" y1="80" x2="34" y2="80"/>
+    </g>
+    <g id="m-project-switcher">
+      <rect x="50" y="60" width="24" height="24" rx="6" fill="#6366F1"/>
+      <text x="62" y="77" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+      <text x="82" y="78" font-size="16" font-weight="600" fill="#111827">모바일 앱 리뉴얼</text>
+      <path d="M210 70 L214 74 L218 70" stroke="#6B7280" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    </g>
+    <g stroke="#374151" stroke-width="1.6" fill="none" stroke-linecap="round">
+      <path d="M337 77 L355 77 M339 77 C339 65 353 65 353 77 M343 81 L349 81"/>
+    </g>
+    <circle cx="355" cy="64" r="4" fill="#EF4444"/>
+    <line x1="0" y1="99.5" x2="375" y2="99.5" stroke="#E5E7EB"/>
+  </g>
+  </g>
+  <g id="m-tabbar" transform="translate(0, 728)">
+  <!-- Mobile Tab Bar: 375 x 84, 배치 위치 (0, 728). 탭 중심 x: 37.5 / 112.5 / 187.5 / 262.5 / 337.5
+       활성 탭은 build.ps1 이 위에 덧그립니다. 좌측 메뉴의 나머지 항목(내 작업, 권한 관리, 설정)은 ☰ 드로어로 이동 -->
+  <rect x="0" y="0" width="375" height="84" fill="#FFFFFF"/>
+  <line x1="0" y1="0.5" x2="375" y2="0.5" stroke="#E5E7EB"/>
+  <g fill="#D1D5DB">
+    <rect x="26.5" y="10" width="22" height="22" rx="6"/><rect x="101.5" y="10" width="22" height="22" rx="6"/>
+    <rect x="176.5" y="10" width="22" height="22" rx="6"/><rect x="251.5" y="10" width="22" height="22" rx="6"/>
+    <rect x="326.5" y="10" width="22" height="22" rx="6"/>
+  </g>
+  <g font-size="11" fill="#6B7280" text-anchor="middle">
+    <text x="37.5" y="48">홈</text><text x="112.5" y="48">칸반</text><text x="187.5" y="48">간트</text>
+    <text x="262.5" y="48">팀원</text><text x="337.5" y="48">Agent</text>
+  </g>
+  <circle cx="347" cy="12" r="4" fill="#6366F1"/>
+  <rect x="120.5" y="70" width="134" height="5" rx="2.5" fill="#111827"/>
+    <g id="tab-active">
+      <rect x="251.5" y="10" width="22" height="22" rx="6" fill="#6366F1"/>
+      <rect x="232.5" y="36" width="60" height="16" fill="#FFFFFF"/>
+      <text x="262.5" y="48" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">팀원</text>
+    </g>  </g>
+</svg></g>
+  <rect x="894" y="1036" width="375" height="812" rx="28" fill="none" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="1317" y="1022" font-size="16" font-weight="600" fill="#374151">m-agent</text>
+  <clipPath id="clip-7"><rect x="1317" y="1036" width="375" height="812" rx="28"/></clipPath>
+  <g clip-path="url(#clip-7)"><svg x="1317" y="1036" xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 자동 생성 파일: components/m-*.svg, pages/mobile/ 을 수정한 뒤 build.ps1 을 실행하세요 -->
+  <rect width="375" height="812" fill="#F4F5F7"/>
+  <g id="m-page" transform="translate(0, 100)">
+  <!-- 모바일 Agent: 데스크톱 우측 채팅 패널이 탭 하나로 전체 화면 -->
+  <rect width="375" height="628" fill="#FFFFFF"/>
+  <rect x="122" y="12" width="131" height="24" rx="12" fill="#F3F4F6"/>
+  <text x="187.5" y="28" font-size="11" fill="#6B7280" text-anchor="middle">모바일 앱 리뉴얼 기준으로 답해요</text>
+
+  <g font-size="14">
+    <rect x="16" y="52" width="270" height="44" rx="14" fill="#F3F4F6"/>
+    <text x="32" y="79" fill="#374151">안녕하세요! 일정 관리를 도와드릴게요.</text>
+
+    <rect x="139" y="112" width="220" height="44" rx="14" fill="#6366F1"/>
+    <text x="155" y="139" fill="#FFFFFF">이번 주 지연된 task 알려줘</text>
+
+    <rect x="16" y="172" width="300" height="140" rx="14" fill="#F3F4F6"/>
+    <text x="32" y="198" fill="#374151">지연된 task가 2건 있어요.</text>
+    <rect x="30" y="212" width="272" height="40" rx="8" fill="#FFFFFF"/>
+    <circle cx="48" cy="232" r="8" fill="#F59E0B"/>
+    <text x="64" y="237" font-size="13" fill="#111827">API 연동 · 박민수</text>
+    <text x="290" y="237" font-size="12" font-weight="600" fill="#DC2626" text-anchor="end">D+2</text>
+    <rect x="30" y="258" width="272" height="40" rx="8" fill="#FFFFFF"/>
+    <circle cx="48" cy="278" r="8" fill="#10B981"/>
+    <text x="64" y="283" font-size="13" fill="#111827">QA 시나리오 · 이지은</text>
+    <text x="290" y="283" font-size="12" font-weight="600" fill="#DC2626" text-anchor="end">D+1</text>
+  </g>
+  <g font-size="13">
+    <rect x="16.5" y="328.5" width="123" height="33" rx="16.5" fill="#FFFFFF" stroke="#C7D2FE"/>
+    <text x="78" y="350" fill="#4338CA" text-anchor="middle">담당자에게 알림</text>
+    <rect x="147.5" y="328.5" width="111" height="33" rx="16.5" fill="#FFFFFF" stroke="#C7D2FE"/>
+    <text x="203" y="350" fill="#4338CA" text-anchor="middle">일정 조정 제안</text>
+  </g>
+  <g fill="#F3F4F6">
+    <rect x="16" y="378" width="64" height="36" rx="12"/>
+  </g>
+  <circle cx="34" cy="396" r="3" fill="#9CA3AF"/><circle cx="48" cy="396" r="3" fill="#6B7280"/><circle cx="62" cy="396" r="3" fill="#9CA3AF"/>
+
+  <line x1="0" y1="560" x2="375" y2="560" stroke="#E5E7EB"/>
+  <rect x="16.5" y="570.5" width="342" height="47" rx="12" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <text x="34" y="599" font-size="14" fill="#9CA3AF">메시지를 입력하세요…</text>
+  <circle cx="334" cy="594" r="16" fill="#C7D2FE"/>
+  <path d="M328 594 L340 594 M335 589 L340 594 L335 599" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="m-topbar">
+  <!-- Mobile Top Bar: 375 x 100 = 상태 표시줄 44 + 앱 바 56. 메뉴(드로어) / 프로젝트 선택기 / 알림 -->
+  <rect x="0" y="0" width="375" height="100" fill="#FFFFFF"/>
+  <g id="status-bar">
+    <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+    <g fill="#111827">
+      <rect x="296" y="22" width="3" height="6" rx="1"/><rect x="301" y="20" width="3" height="8" rx="1"/>
+      <rect x="306" y="18" width="3" height="10" rx="1"/><rect x="311" y="16" width="3" height="12" rx="1"/>
+    </g>
+    <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/>
+    <rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+    <rect x="348" y="20" width="2" height="5" rx="1" fill="#111827"/>
+  </g>
+  <g id="app-bar">
+    <g stroke="#374151" stroke-width="2" stroke-linecap="round">
+      <line x1="16" y1="64" x2="34" y2="64"/><line x1="16" y1="72" x2="34" y2="72"/><line x1="16" y1="80" x2="34" y2="80"/>
+    </g>
+    <g id="m-project-switcher">
+      <rect x="50" y="60" width="24" height="24" rx="6" fill="#6366F1"/>
+      <text x="62" y="77" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+      <text x="82" y="78" font-size="16" font-weight="600" fill="#111827">모바일 앱 리뉴얼</text>
+      <path d="M210 70 L214 74 L218 70" stroke="#6B7280" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+    </g>
+    <g stroke="#374151" stroke-width="1.6" fill="none" stroke-linecap="round">
+      <path d="M337 77 L355 77 M339 77 C339 65 353 65 353 77 M343 81 L349 81"/>
+    </g>
+    <circle cx="355" cy="64" r="4" fill="#EF4444"/>
+    <line x1="0" y1="99.5" x2="375" y2="99.5" stroke="#E5E7EB"/>
+  </g>
+  </g>
+  <g id="m-tabbar" transform="translate(0, 728)">
+  <!-- Mobile Tab Bar: 375 x 84, 배치 위치 (0, 728). 탭 중심 x: 37.5 / 112.5 / 187.5 / 262.5 / 337.5
+       활성 탭은 build.ps1 이 위에 덧그립니다. 좌측 메뉴의 나머지 항목(내 작업, 권한 관리, 설정)은 ☰ 드로어로 이동 -->
+  <rect x="0" y="0" width="375" height="84" fill="#FFFFFF"/>
+  <line x1="0" y1="0.5" x2="375" y2="0.5" stroke="#E5E7EB"/>
+  <g fill="#D1D5DB">
+    <rect x="26.5" y="10" width="22" height="22" rx="6"/><rect x="101.5" y="10" width="22" height="22" rx="6"/>
+    <rect x="176.5" y="10" width="22" height="22" rx="6"/><rect x="251.5" y="10" width="22" height="22" rx="6"/>
+    <rect x="326.5" y="10" width="22" height="22" rx="6"/>
+  </g>
+  <g font-size="11" fill="#6B7280" text-anchor="middle">
+    <text x="37.5" y="48">홈</text><text x="112.5" y="48">칸반</text><text x="187.5" y="48">간트</text>
+    <text x="262.5" y="48">팀원</text><text x="337.5" y="48">Agent</text>
+  </g>
+  <circle cx="347" cy="12" r="4" fill="#6366F1"/>
+  <rect x="120.5" y="70" width="134" height="5" rx="2.5" fill="#111827"/>
+    <g id="tab-active">
+      <rect x="326.5" y="10" width="22" height="22" rx="6" fill="#6366F1"/>
+      <rect x="307.5" y="36" width="60" height="16" fill="#FFFFFF"/>
+      <text x="337.5" y="48" font-size="11" font-weight="600" fill="#4338CA" text-anchor="middle">Agent</text>
+    </g>  </g>
+</svg></g>
+  <rect x="1317" y="1036" width="375" height="812" rx="28" fill="none" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="48" y="1918" font-size="16" font-weight="600" fill="#374151">m-settings-llm</text>
+  <clipPath id="clip-8"><rect x="48" y="1932" width="375" height="812" rx="28"/></clipPath>
+  <g clip-path="url(#clip-8)"><svg x="48" y="1932" xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 모바일 설정 > LLM: ☰ 드로어의 설정에서 진입. 한 열로 쌓고, 저장 버튼은 하단 고정 -->
+  <rect width="375" height="812" fill="#F4F5F7"/>
+  <g id="status-bar">
+    <rect width="375" height="100" fill="#FFFFFF"/>
+    <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+    <g fill="#111827"><rect x="296" y="22" width="3" height="6" rx="1"/><rect x="301" y="20" width="3" height="8" rx="1"/><rect x="306" y="18" width="3" height="10" rx="1"/><rect x="311" y="16" width="3" height="12" rx="1"/></g>
+    <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/><rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+  </g>
+  <g id="detail-bar">
+    <path d="M24 64 L16 72 L24 80" stroke="#374151" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="34" y="77" font-size="15" fill="#374151">설정</text>
+    <text x="187.5" y="77" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">LLM</text>
+    <line x1="0" y1="99.5" x2="375" y2="99.5" stroke="#E5E7EB"/>
+  </g>
+
+  <!-- 채팅 모델 -->
+  <g id="chat-model">
+    <rect x="12.5" y="112.5" width="350" height="363" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="28" y="140" font-size="15" font-weight="600" fill="#111827">채팅 모델 · Agent</text>
+    <circle cx="272" cy="135" r="4" fill="#10B981"/>
+    <text x="282" y="139" font-size="12" font-weight="600" fill="#047857">연결됨</text>
+
+    <g font-size="12" font-weight="600" fill="#374151">
+      <text x="28" y="168">공급자</text>
+      <text x="28" y="230">Base URL</text>
+      <text x="28" y="292">API 키</text>
+      <text x="28" y="354">모델 ID</text>
+    </g>
+    <g font-size="14" fill="#111827">
+      <rect x="28.5" y="176.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="201">OpenAI 호환 · 직접 입력</text>
+      <path d="M324 193 L329 198 L334 193" stroke="#6B7280" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <rect x="28.5" y="238.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="263">https://api.openai.com/v1</text>
+      <rect x="28.5" y="300.5" width="318" height="39" rx="8" fill="#F9FAFB" stroke="#D1D5DB"/>
+      <text x="42" y="325" letter-spacing="0.5">sk-proj-••••••3f9a</text>
+      <text x="332" y="325" font-size="13" font-weight="600" fill="#4338CA" text-anchor="end">변경</text>
+      <rect x="28.5" y="362.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="387">gpt-4o-mini</text>
+      <rect x="270" y="368" width="70" height="28" rx="6" fill="#EEF2FF"/>
+      <text x="305" y="387" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">목록</text>
+    </g>
+    <rect x="28.5" y="418.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="187.5" y="443" font-size="14" font-weight="600" fill="#374151" text-anchor="middle">연결 테스트 · 820ms</text>
+  </g>
+
+  <!-- 임베딩 모델 -->
+  <g id="embedding-model">
+    <rect x="12.5" y="487.5" width="350" height="237" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="28" y="515" font-size="15" font-weight="600" fill="#111827">임베딩 모델</text>
+    <circle cx="272" cy="510" r="4" fill="#10B981"/>
+    <text x="282" y="514" font-size="12" font-weight="600" fill="#047857">연결됨</text>
+
+    <rect x="28" y="530" width="32" height="18" rx="9" fill="#E5E7EB"/><circle cx="37" cy="539" r="7" fill="#FFFFFF"/>
+    <text x="70" y="544" font-size="13" fill="#374151">채팅 모델과 같은 주소·키 사용</text>
+
+    <g font-size="12" font-weight="600" fill="#374151">
+      <text x="28" y="578">Base URL</text>
+      <text x="28" y="640">모델 ID</text><text x="236" y="640">벡터 차원</text>
+    </g>
+    <g font-size="14" fill="#111827">
+      <rect x="28.5" y="586.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="611">http://localhost:11434/v1</text>
+      <rect x="28.5" y="648.5" width="195" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="673">bge-m3</text>
+      <rect x="236.5" y="648.5" width="110" height="39" rx="8" fill="#F9FAFB" stroke="#D1D5DB"/>
+      <text x="250" y="673">1024</text>
+      <text x="332" y="672" font-size="11" font-weight="600" fill="#047857" text-anchor="end">자동</text>
+    </g>
+    <text x="28" y="708" font-size="11.5" fill="#B45309">⚠ 모델·차원을 바꾸면 벡터를 다시 만들어요 (재색인)</text>
+  </g>
+
+  <g id="save-bar">
+    <rect x="0" y="740" width="375" height="72" fill="#FFFFFF"/>
+    <line x1="0" y1="740.5" x2="375" y2="740.5" stroke="#E5E7EB"/>
+    <rect x="16" y="752" width="343" height="44" rx="10" fill="#6366F1"/>
+    <text x="187.5" y="779" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">변경사항 저장</text>
+  </g>
+</svg></g>
+  <rect x="48" y="1932" width="375" height="812" rx="28" fill="none" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="471" y="1918" font-size="16" font-weight="600" fill="#374151">m-settings-search</text>
+  <clipPath id="clip-9"><rect x="471" y="1932" width="375" height="812" rx="28"/></clipPath>
+  <g clip-path="url(#clip-9)"><svg x="471" y="1932" xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 모바일 설정 > 검색: Qdrant 연결 + 하이브리드 검색 + 색인 상태. 검색 테스트는 데스크톱 전용 -->
+  <rect width="375" height="812" fill="#F4F5F7"/>
+  <g id="status-bar">
+    <rect width="375" height="100" fill="#FFFFFF"/>
+    <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+    <g fill="#111827"><rect x="296" y="22" width="3" height="6" rx="1"/><rect x="301" y="20" width="3" height="8" rx="1"/><rect x="306" y="18" width="3" height="10" rx="1"/><rect x="311" y="16" width="3" height="12" rx="1"/></g>
+    <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/><rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+  </g>
+  <g id="detail-bar">
+    <path d="M24 64 L16 72 L24 80" stroke="#374151" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="34" y="77" font-size="15" fill="#374151">설정</text>
+    <text x="187.5" y="77" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">검색</text>
+    <line x1="0" y1="99.5" x2="375" y2="99.5" stroke="#E5E7EB"/>
+  </g>
+
+  <!-- Qdrant 연결 -->
+  <g id="qdrant-connection">
+    <rect x="12.5" y="112.5" width="350" height="231" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="28" y="140" font-size="15" font-weight="600" fill="#111827">Qdrant 연결</text>
+    <circle cx="272" cy="135" r="4" fill="#10B981"/>
+    <text x="282" y="139" font-size="12" font-weight="600" fill="#047857">연결됨</text>
+    <g font-size="12" font-weight="600" fill="#374151"><text x="28" y="168">URL</text><text x="28" y="230">API 키</text></g>
+    <g font-size="14" fill="#111827">
+      <rect x="28.5" y="176.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="201">http://localhost:6333</text>
+      <rect x="28.5" y="238.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="263" fill="#9CA3AF">키 없음 (선택 입력)</text>
+    </g>
+    <rect x="28.5" y="290.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="187.5" y="315" font-size="14" font-weight="600" fill="#374151" text-anchor="middle">연결 테스트 · v1.15 · 12ms</text>
+  </g>
+
+  <!-- 하이브리드 검색 -->
+  <g id="hybrid-search">
+    <rect x="12.5" y="355.5" width="350" height="215" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="28" y="383" font-size="15" font-weight="600" fill="#111827">하이브리드 검색</text>
+    <g font-size="12" font-weight="600" fill="#374151"><text x="28" y="410">기본 검색 방식</text><text x="28" y="476">색인 대상</text><text x="28" y="526">키워드 검색 (BM25)</text></g>
+    <rect x="28" y="418" width="318" height="40" rx="8" fill="#F3F4F6"/>
+    <rect x="32" y="422" width="104" height="32" rx="6" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <g font-size="13" text-anchor="middle">
+      <text x="84" y="443" font-weight="600" fill="#4338CA">하이브리드</text>
+      <text x="187" y="443" fill="#6B7280">의미</text>
+      <text x="292" y="443" fill="#6B7280">키워드</text>
+    </g>
+    <g font-size="13" fill="#374151">
+      <rect x="28" y="486" width="16" height="16" rx="4" fill="#6366F1"/><path d="M31.5 494 L35 497.5 L40.5 490.5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="50" y="499">Task</text>
+      <rect x="104" y="486" width="16" height="16" rx="4" fill="#6366F1"/><path d="M107.5 494 L111 497.5 L116.5 490.5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="126" y="499">체크리스트</text>
+      <rect x="212" y="486" width="16" height="16" rx="4" fill="#6366F1"/><path d="M215.5 494 L219 497.5 L224.5 490.5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="234" y="499">댓글</text>
+    </g>
+    <rect x="28.5" y="534.5" width="318" height="27" rx="6" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="42" y="553" font-size="13" fill="#111827">한글 2글자 단위 토큰</text>
+    <path d="M324 545 L329 550 L334 545" stroke="#6B7280" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- 색인 상태 -->
+  <g id="index-status">
+    <rect x="12.5" y="582.5" width="350" height="145" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="28" y="610" font-size="15" font-weight="600" fill="#111827">색인 상태</text>
+    <rect x="262" y="596" width="84" height="22" rx="11" fill="#D1FAE5"/>
+    <text x="304" y="611" font-size="12" font-weight="600" fill="#047857" text-anchor="middle">최신 · 대기 0</text>
+    <g text-anchor="middle">
+      <rect x="28" y="626" width="98" height="52" rx="8" fill="#F9FAFB"/>
+      <text x="77" y="650" font-size="18" font-weight="700" fill="#111827">127</text><text x="77" y="668" font-size="11" fill="#6B7280">Task</text>
+      <rect x="138" y="626" width="98" height="52" rx="8" fill="#F9FAFB"/>
+      <text x="187" y="650" font-size="18" font-weight="700" fill="#111827">342</text><text x="187" y="668" font-size="11" fill="#6B7280">댓글</text>
+      <rect x="248" y="626" width="98" height="52" rx="8" fill="#F9FAFB"/>
+      <text x="297" y="650" font-size="18" font-weight="700" fill="#111827">469</text><text x="297" y="668" font-size="11" fill="#6B7280">합계</text>
+    </g>
+    <text x="28" y="702" font-size="12" fill="#6B7280">마지막 색인 12.06 10:12</text>
+    <text x="346" y="702" font-size="13" font-weight="600" fill="#4338CA" text-anchor="end">전체 재색인</text>
+  </g>
+
+  <g id="save-bar">
+    <rect x="0" y="740" width="375" height="72" fill="#FFFFFF"/>
+    <line x1="0" y1="740.5" x2="375" y2="740.5" stroke="#E5E7EB"/>
+    <rect x="16" y="752" width="343" height="44" rx="10" fill="#6366F1"/>
+    <text x="187.5" y="779" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">변경사항 저장</text>
+  </g>
+</svg></g>
+  <rect x="471" y="1932" width="375" height="812" rx="28" fill="none" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="894" y="1918" font-size="16" font-weight="600" fill="#374151">m-settings-memory</text>
+  <clipPath id="clip-10"><rect x="894" y="1932" width="375" height="812" rx="28"/></clipPath>
+  <g clip-path="url(#clip-10)"><svg x="894" y="1932" xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 모바일 설정 > 메모리: 장기 메모리 토글 + 기억 목록(필터 칩, 행 왼쪽으로 밀어 삭제) -->
+  <defs>
+    <g id="trash"><path d="M-6 -5 H6 M-2 -5 V-7 H2 V-5 M-5 -5 L-4 7 H4 L5 -5" stroke="#9CA3AF" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </defs>
+  <rect width="375" height="812" fill="#F4F5F7"/>
+  <g id="status-bar">
+    <rect width="375" height="100" fill="#FFFFFF"/>
+    <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+    <g fill="#111827"><rect x="296" y="22" width="3" height="6" rx="1"/><rect x="301" y="20" width="3" height="8" rx="1"/><rect x="306" y="18" width="3" height="10" rx="1"/><rect x="311" y="16" width="3" height="12" rx="1"/></g>
+    <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/><rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+  </g>
+  <g id="detail-bar">
+    <path d="M24 64 L16 72 L24 80" stroke="#374151" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="34" y="77" font-size="15" fill="#374151">설정</text>
+    <text x="187.5" y="77" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">메모리</text>
+    <line x1="0" y1="99.5" x2="375" y2="99.5" stroke="#E5E7EB"/>
+  </g>
+
+  <g id="memory-toggle">
+    <rect x="12.5" y="112.5" width="350" height="91" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="28" y="140" font-size="15" font-weight="600" fill="#111827">장기 메모리</text>
+    <rect x="302" y="124" width="44" height="24" rx="12" fill="#6366F1"/><circle cx="334" cy="136" r="9" fill="#FFFFFF"/>
+    <text x="28" y="164" font-size="12" fill="#6B7280">대화에서 선호 · 결정 · 사실을 기억해 참고해요</text>
+    <text x="28" y="184" font-size="11.5" fill="#9CA3AF">180일 미사용 시 정리 · 관리자만 변경</text>
+  </g>
+
+  <g id="memory-list">
+    <rect x="12.5" y="215.5" width="350" height="513" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="28" y="243" font-size="15" font-weight="600" fill="#111827">기억 목록</text>
+    <text x="346" y="243" font-size="12" fill="#6B7280" text-anchor="end">7개</text>
+
+    <g font-size="12" text-anchor="middle">
+      <rect x="28" y="256" width="58" height="28" rx="14" fill="#6366F1"/><text x="57" y="274" font-weight="600" fill="#FFFFFF">전체</text>
+      <rect x="94.5" y="256.5" width="73" height="27" rx="13.5" fill="#FFFFFF" stroke="#D1D5DB"/><text x="131" y="274" fill="#374151">나만 보기</text>
+      <rect x="175.5" y="256.5" width="69" height="27" rx="13.5" fill="#FFFFFF" stroke="#D1D5DB"/><text x="210" y="274" fill="#374151">프로젝트</text>
+    </g>
+
+    <g font-size="13">
+      <line x1="28" y1="296.5" x2="346" y2="296.5" stroke="#F3F4F6"/>
+      <rect x="28" y="308" width="36" height="20" rx="10" fill="#EDE9FE"/><text x="46" y="322" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">선호</text>
+      <text x="72" y="323" font-size="11" fill="#9CA3AF">나만 · 오늘</text>
+      <use href="#trash" x="336" y="318"/>
+      <text x="28" y="348" fill="#111827">답변은 표로 정리하고 담당자를</text>
+      <text x="28" y="366" fill="#111827">꼭 함께 보여 주세요</text>
+
+      <line x1="28" y1="380.5" x2="346" y2="380.5" stroke="#F3F4F6"/>
+      <rect x="28" y="392" width="36" height="20" rx="10" fill="#FEF3C7"/><text x="46" y="406" font-size="11" font-weight="600" fill="#B45309" text-anchor="middle">결정</text>
+      <text x="72" y="407" font-size="11" fill="#9CA3AF">프로젝트 · 오늘</text>
+      <use href="#trash" x="336" y="402"/>
+      <text x="28" y="432" fill="#111827">릴리즈 마일스톤은 12.14로 고정</text>
+
+      <line x1="28" y1="446.5" x2="346" y2="446.5" stroke="#F3F4F6"/>
+      <rect x="28" y="458" width="36" height="20" rx="10" fill="#E0F2FE"/><text x="46" y="472" font-size="11" font-weight="600" fill="#0369A1" text-anchor="middle">사실</text>
+      <text x="72" y="473" font-size="11" fill="#9CA3AF">프로젝트 · 12.05</text>
+      <use href="#trash" x="336" y="468"/>
+      <text x="28" y="498" fill="#111827">박민수는 1월까지 결제 API를 담당</text>
+
+      <line x1="28" y1="512.5" x2="346" y2="512.5" stroke="#F3F4F6"/>
+      <rect x="28" y="524" width="36" height="20" rx="10" fill="#EDE9FE"/><text x="46" y="538" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">선호</text>
+      <text x="72" y="539" font-size="11" fill="#9CA3AF">나만 · 12.04</text>
+      <use href="#trash" x="336" y="534"/>
+      <text x="28" y="564" fill="#111827">지연 알림은 오전 9시에 한 번만</text>
+
+      <line x1="28" y1="578.5" x2="346" y2="578.5" stroke="#F3F4F6"/>
+      <rect x="28" y="590" width="36" height="20" rx="10" fill="#E0F2FE"/><text x="46" y="604" font-size="11" font-weight="600" fill="#0369A1" text-anchor="middle">사실</text>
+      <text x="72" y="605" font-size="11" fill="#9CA3AF">프로젝트 · 12.03</text>
+      <use href="#trash" x="336" y="600"/>
+      <text x="28" y="630" fill="#111827">이지은은 12.08까지 휴가</text>
+
+      <line x1="28" y1="644.5" x2="346" y2="644.5" stroke="#F3F4F6"/>
+      <rect x="28" y="656" width="36" height="20" rx="10" fill="#EDE9FE"/><text x="46" y="670" font-size="11" font-weight="600" fill="#6D28D9" text-anchor="middle">선호</text>
+      <text x="72" y="671" font-size="11" fill="#9CA3AF">나만 · 11.28</text>
+      <use href="#trash" x="336" y="666"/>
+      <text x="28" y="696" fill="#111827">간트는 주 단위로 보는 걸 선호</text>
+    </g>
+    <text x="187.5" y="718" font-size="12" font-weight="600" fill="#4338CA" text-anchor="middle">더 보기 (1)</text>
+  </g>
+
+  <g id="save-bar">
+    <rect x="0" y="740" width="375" height="72" fill="#FFFFFF"/>
+    <line x1="0" y1="740.5" x2="375" y2="740.5" stroke="#E5E7EB"/>
+    <rect x="16" y="752" width="343" height="44" rx="10" fill="#6366F1"/>
+    <text x="187.5" y="779" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">변경사항 저장</text>
+  </g>
+</svg></g>
+  <rect x="894" y="1932" width="375" height="812" rx="28" fill="none" stroke="#D1D5DB" stroke-width="2"/>
+</svg>

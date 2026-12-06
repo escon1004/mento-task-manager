@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="206" viewBox="0 0 380 206" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- MessageBubble: rx12, 최대 너비 300, 13px. agent(좌측, 회색) / user(우측, 보라) / typing(입력 중) -->
+  <g id="bubble-agent">
+    <rect x="20" y="8" width="260" height="44" rx="12" fill="#F3F4F6"/>
+    <text x="36" y="35" font-size="13" fill="#374151">안녕하세요! 무엇을 도와드릴까요?</text>
+    <text x="20" y="68" font-size="11" fill="#9CA3AF">Agent · 오전 10:12</text>
+  </g>
+  <g id="bubble-user">
+    <rect x="120" y="84" width="240" height="44" rx="12" fill="#6366F1"/>
+    <text x="136" y="111" font-size="13" fill="#FFFFFF">이번 주 리포트 요약해줘</text>
+    <text x="360" y="144" font-size="11" fill="#9CA3AF" text-anchor="end">오전 10:13</text>
+  </g>
+  <g id="bubble-typing">
+    <rect x="20" y="160" width="64" height="36" rx="12" fill="#F3F4F6"/>
+    <circle cx="38" cy="178" r="3" fill="#9CA3AF"/>
+    <circle cx="52" cy="178" r="3" fill="#6B7280"/>
+    <circle cx="66" cy="178" r="3" fill="#9CA3AF"/>
+    <text x="96" y="182" font-size="11" fill="#9CA3AF">typing</text>
+  </g>
+</svg>

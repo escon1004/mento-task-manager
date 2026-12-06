@@ -1,0 +1,30 @@
+{
+  "name": "mento-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mento Agent: OpenAI-compatible tool-calling loop over mento-mcp, streams SSE to the backend",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --import tsx src/index.ts",
+    "dev": "tsx watch --env-file-if-exists=.env src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx test/run.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.2",
+    "@langchain/langgraph": "^1.7.7",
+    "@langchain/mcp-adapters": "^2.0.3",
+    "@langchain/openai": "^1.8.6",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "langchain": "^1.6.10",
+    "tsx": "^4.23.15",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "~5.9.3"
+  }
+}

@@ -1,0 +1,517 @@
+// Mento data model.
+// Demo runs on SQLite; production moves to PostgreSQL by changing `provider` and creating a new migration.
+// Portability rules (see architecture doc "SQLite로 두기 위한 스키마 규칙"):
+//   - enums are plain String columns, validated in code (src/common/enums.ts + zod)
+//   - no array/JSON columns: join tables instead (participants, dependencies, role permissions, mentions)
+//   - case-insensitive search uses a lowercase `searchText` column
+//   - schedule dates are 'YYYY-MM-DD' strings; instants are DateTime (UTC)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Workspace {
+  id                       String    @id @default(uuid())
+  name                     String
+  /// Settings > 메모리: long-term agent memory on/off (workspace admin)
+  memoryEnabled            Boolean   @default(true)
+  agentSettingsUpdatedAt   DateTime?
+  agentSettingsUpdatedById String?
+  createdAt                DateTime  @default(now())
+  updatedAt                DateTime  @updatedAt
+
+  users        User[]
+  projects     Project[]
+  llmConfig    LlmConfig?
+  searchConfig SearchConfig?
+}
+
+model User {
+  id            String   @id @default(uuid())
+  workspaceId   String
+  email         String   @unique
+  name          String
+  job           String   @default("")
+  color         String
+  avatarUrl     String?
+  passwordHash  String?
+  /// admin | member
+  workspaceRole String   @default("member")
+  /// active | invited | disabled
+  status        String   @default("active")
+  searchText    String   @default("")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  workspace     Workspace       @relation(fields: [workspaceId], references: [id])
+  memberships   ProjectMember[]
+  refreshTokens RefreshToken[]
+  absences      Absence[]
+  notifications Notification[]  @relation("NotificationRecipient")
+
+  @@index([workspaceId])
+}
+
+model RefreshToken {
+  id         String    @id @default(uuid())
+  userId     String
+  tokenHash  String    @unique
+  persistent Boolean   @default(false)
+  expiresAt  DateTime
+  revokedAt  DateTime?
+  createdAt  DateTime  @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model Project {
+  id                     String    @id @default(uuid())
+  workspaceId            String
+  name                   String
+  mark                   String
+  description            String    @default("")
+  color                  String
+  startDate              String
+  endDate                String
+  archivedAt             DateTime?
+  searchText             String    @default("")
+  createdById            String?
+  permissionsUpdatedAt   DateTime  @default(now())
+  permissionsUpdatedById String?
+  createdAt              DateTime  @default(now())
+  updatedAt              DateTime  @updatedAt
+
+  workspace       Workspace        @relation(fields: [workspaceId], references: [id])
+  members         ProjectMember[]
+  invitations     Invitation[]
+  rolePermissions RolePermission[]
+  tasks           Task[]
+  milestones      Milestone[]
+  activities      Activity[]
+  agentMessages   AgentMessage[]
+  conversations   AgentConversation[]
+
+  @@index([workspaceId])
+}
+
+model ProjectMember {
+  id           String    @id @default(uuid())
+  projectId    String
+  userId       String
+  /// admin | manager | member | viewer
+  role         String
+  lastOpenedAt DateTime?
+  joinedAt     DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  project Project @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([projectId, userId])
+  @@index([userId])
+}
+
+/// Pending invitation of an email that has no account yet (status "invited" in the member list).
+model Invitation {
+  id          String    @id @default(uuid())
+  projectId   String
+  email       String
+  role        String
+  token       String    @unique
+  invitedById String?
+  invitedAt   DateTime  @default(now())
+  acceptedAt  DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+
+  project Project @relation(fields: [projectId], references: [id], onDelete: Cascade)
+
+  @@index([projectId, email])
+}
+
+/// One toggle cell of the permission screen. Admin rows are stored too but always read as allowed.
+model RolePermission {
+  projectId  String
+  role       String
+  permission String
+  allowed    Boolean
+
+  project Project @relation(fields: [projectId], references: [id], onDelete: Cascade)
+
+  @@id([projectId, role, permission])
+}
+
+model Task {
+  id              String   @id @default(uuid())
+  projectId       String
+  title           String
+  description     String   @default("")
+  /// plan | design | front | back | qa
+  label           String
+  /// plan | design | dev | qa
+  group           String
+  /// todo | progress | review | done
+  status          String   @default("todo")
+  /// high | medium | low
+  priority        String   @default("medium")
+  assigneeId      String
+  startDate       String
+  endDate         String
+  expectedEndDate String?
+  boardOrder      Float    @default(0)
+  searchText      String   @default("")
+  createdById     String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  project      Project           @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  participants TaskParticipant[]
+  dependsOn    TaskDependency[]  @relation("TaskDependsOn")
+  dependents   TaskDependency[]  @relation("TaskDependents")
+  checklist    ChecklistItem[]
+
+  @@index([projectId, status, boardOrder])
+  @@index([assigneeId])
+}
+
+model TaskParticipant {
+  taskId String
+  userId String
+
+  task Task @relation(fields: [taskId], references: [id], onDelete: Cascade)
+
+  @@id([taskId, userId])
+  @@index([userId])
+}
+
+model TaskDependency {
+  taskId      String
+  dependsOnId String
+
+  task      Task @relation("TaskDependsOn", fields: [taskId], references: [id], onDelete: Cascade)
+  dependsOn Task @relation("TaskDependents", fields: [dependsOnId], references: [id], onDelete: Cascade)
+
+  @@id([taskId, dependsOnId])
+}
+
+model ChecklistItem {
+  id         String    @id @default(uuid())
+  taskId     String
+  text       String
+  done       Boolean   @default(false)
+  dueDate    String
+  assigneeId String
+  order      Int
+  doneAt     DateTime?
+  doneById   String?
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+
+  task Task @relation(fields: [taskId], references: [id], onDelete: Cascade)
+
+  @@index([taskId, order])
+  @@index([assigneeId, dueDate])
+}
+
+/// Task activity feed + comments + project-wide audit trail (role/permission/member changes, agent actions).
+model Activity {
+  id          String   @id @default(uuid())
+  projectId   String
+  /// null for project-level events (member/permission changes)
+  taskId      String?
+  /// created | status_changed | assignee_changed | date_changed | checklist_done | checklist_undone | comment
+  /// | task_deleted | member_added | member_removed | role_changed | permissions_changed | invited
+  type        String
+  actorId     String?
+  /// user | agent
+  actorKind   String   @default("user")
+  text        String
+  commentBody String?
+  /// before/after values for audit, serialized JSON text (not queried)
+  payload     String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  project  Project           @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  mentions ActivityMention[]
+
+  @@index([taskId, createdAt])
+  @@index([projectId, createdAt])
+}
+
+model ActivityMention {
+  activityId String
+  userId     String
+
+  activity Activity @relation(fields: [activityId], references: [id], onDelete: Cascade)
+
+  @@id([activityId, userId])
+}
+
+model Milestone {
+  id        String   @id @default(uuid())
+  projectId String
+  name      String
+  date      String
+  group     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  project Project @relation(fields: [projectId], references: [id], onDelete: Cascade)
+
+  @@index([projectId, date])
+}
+
+model Absence {
+  id          String   @id @default(uuid())
+  userId      String
+  startDate   String
+  endDate     String
+  note        String   @default("")
+  createdById String?
+  createdAt   DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, startDate])
+}
+
+model Notification {
+  id        String    @id @default(uuid())
+  userId    String
+  /// mention | assigned | task_delayed | due_today | invited | agent_nudge | access_request
+  type      String
+  projectId String?
+  taskId    String?
+  actorId   String?
+  text      String
+  /// e.g. "task_delayed:<taskId>:2026-12-06" - one per task per day for scheduled notifications
+  dedupeKey String?   @unique
+  readAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  user User @relation("NotificationRecipient", fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model AccessRequest {
+  id        String   @id @default(uuid())
+  email     String
+  name      String
+  message   String   @default("")
+  createdAt DateTime @default(now())
+}
+
+model LlmConfig {
+  workspaceId       String    @id
+  chatProvider      String    @default("custom")
+  chatBaseUrl       String?
+  chatApiKeyEnc     String?
+  chatApiKeyLast4   String?
+  chatModel         String?
+  chatTemperature   Float     @default(0.2)
+  chatMaxTokens     Int       @default(4096)
+  embSameAsChat     Boolean   @default(true)
+  embBaseUrl        String?
+  embApiKeyEnc      String?
+  embApiKeyLast4    String?
+  embModel          String?
+  embDimension      Int?
+  updatedById       String?
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  workspace Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+}
+
+model ReindexJob {
+  id         String    @id @default(uuid())
+  /// why it ran: llm | search | manual | bootstrap
+  reason     String    @default("manual")
+  error      String?
+  /// queued | running | done | failed
+  status     String    @default("queued")
+  processed  Int       @default(0)
+  total      Int       @default(0)
+  startedAt  DateTime?
+  finishedAt DateTime?
+  createdAt  DateTime  @default(now())
+}
+
+model AgentConversation {
+  id                       String   @id @default(uuid())
+  projectId                String
+  userId                   String
+  title                    String   @default("새 대화")
+  summary                  String?
+  summarizedUntilMessageId String?
+  createdAt                DateTime @default(now())
+  lastMessageAt            DateTime @default(now())
+
+  project  Project        @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  messages AgentMessage[]
+
+  @@index([projectId, userId, lastMessageAt])
+}
+
+model AgentMessage {
+  id             String   @id @default(uuid())
+  conversationId String
+  projectId      String
+  userId         String
+  /// agent | user
+  role           String
+  content        String
+  model          String?
+  inputTokens    Int?
+  outputTokens   Int?
+  createdAt      DateTime @default(now())
+
+  conversation AgentConversation  @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  project      Project            @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  tasks        AgentMessageTask[]
+  actions      AgentAction[]
+  toolLogs     AgentToolLog[]
+
+  @@index([conversationId, createdAt])
+  @@index([projectId, userId, createdAt])
+}
+
+/// Debug log of agent tool calls (never exposed through the public API).
+model AgentToolLog {
+  id        String   @id @default(uuid())
+  messageId String
+  tool      String
+  argsJson  String   @default("{}")
+  ok        Boolean  @default(true)
+  ms        Int      @default(0)
+  createdAt DateTime @default(now())
+
+  message AgentMessage @relation(fields: [messageId], references: [id], onDelete: Cascade)
+
+  @@index([messageId])
+}
+
+/// Long-term agent memory. scope user = only its owner; scope project = every member of projectId.
+model AgentMemory {
+  id                   String    @id @default(uuid())
+  workspaceId          String
+  projectId            String?
+  userId               String
+  /// user | project
+  scope                String
+  /// preference | decision | fact
+  kind                 String
+  text                 String
+  searchText           String    @default("")
+  sourceConversationId String?
+  sourceMessageId      String?
+  createdAt            DateTime  @default(now())
+  updatedAt            DateTime  @updatedAt
+  lastUsedAt           DateTime?
+
+  @@index([workspaceId, userId, scope])
+  @@index([projectId, scope])
+}
+
+model AgentMessageTask {
+  messageId  String
+  position   Int
+  taskId     String?
+  title      String
+  assigneeId String?
+  badge      String  @default("")
+
+  message AgentMessage @relation(fields: [messageId], references: [id], onDelete: Cascade)
+
+  @@id([messageId, position])
+}
+
+model AgentAction {
+  id        String   @id @default(uuid())
+  messageId String
+  projectId String
+  userId    String
+  /// notify_assignees | propose_reschedule | ... (agent-defined)
+  type      String
+  label     String
+  /// serialized JSON text: action input + computed changes (not queried)
+  payload   String   @default("{}")
+  /// open | needs_confirmation | done | failed
+  status    String   @default("open")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  message AgentMessage @relation(fields: [messageId], references: [id], onDelete: Cascade)
+}
+
+/// Settings > 검색 (Qdrant hybrid search). DB values win over QDRANT_URL.
+model SearchConfig {
+  workspaceId      String   @id
+  qdrantUrl        String?
+  qdrantApiKeyEnc  String?
+  qdrantApiKeyLast4 String?
+  /// collection/alias prefix: aliases are <collection> (tasks) and <collection>_memories... see search.service
+  collection       String   @default("mento_tasks")
+  /// hybrid | semantic | keyword
+  defaultMode      String   @default("hybrid")
+  sourceTask       Boolean  @default(true)
+  sourceChecklist  Boolean  @default(true)
+  sourceComment    Boolean  @default(true)
+  /// ko_bigram | whitespace
+  tokenizer        String   @default("ko_bigram")
+  candidates       Int      @default(50)
+  /// current physical collection versions (alias -> <alias>_v<n>)
+  tasksVersion     Int      @default(0)
+  memoriesVersion  Int      @default(0)
+  /// dense dimension the current collections were built with (null = sparse only)
+  denseDimension   Int?
+  denseModel       String?
+  lastIndexedAt    DateTime?
+  lastError        String?
+  updatedById      String?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  workspace Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+}
+
+/// Changes waiting to be indexed into Qdrant (written next to the data change, drained by the worker every 3s).
+model SearchOutbox {
+  id          Int       @id @default(autoincrement())
+  /// task | comment | memory
+  kind        String
+  refId       String
+  /// upsert | delete
+  op          String
+  /// for deletes of comments: their task (so we can find the point)
+  taskId      String?
+  attempts    Int       @default(0)
+  error       String?
+  createdAt   DateTime  @default(now())
+  processedAt DateTime?
+
+  @@index([processedAt, id])
+}
+
+/// What is currently in Qdrant per point: lets the worker skip re-embedding when only payload changed.
+model SearchIndexState {
+  pointId   String   @id
+  kind      String
+  refId     String
+  taskId    String?
+  textHash  String
+  hasDense  Boolean  @default(false)
+  updatedAt DateTime @updatedAt
+
+  @@index([kind, refId])
+  @@index([hasDense])
+}

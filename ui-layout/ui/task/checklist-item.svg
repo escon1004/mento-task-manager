@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- ChecklistItem: h40. 체크박스 18 + 내용 13px + 마감·담당자. 상태: done(취소선) / todo / hover(배경 + 끌기 손잡이) / add(새 항목 입력) -->
+  <g font-size="13">
+    <rect x="16" y="11" width="18" height="18" rx="4" fill="#6366F1"/>
+    <path d="M20 20 L24 24 L30 16" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="46" y="25" fill="#9CA3AF" text-decoration="line-through">로그인 UI 마크업</text>
+    <text x="420" y="25" font-size="12" fill="#9CA3AF" text-anchor="end">12.04</text><circle cx="446" cy="20" r="9" fill="#0EA5E9"/>
+
+    <rect x="16.5" y="51.5" width="17" height="17" rx="4" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="46" y="65" fill="#111827">에러 메시지 처리</text>
+    <text x="420" y="65" font-size="12" fill="#6B7280" text-anchor="end">12.08</text><circle cx="446" cy="60" r="9" fill="#0EA5E9"/>
+
+    <rect x="0" y="80" width="470" height="40" rx="8" fill="#F9FAFB"/>
+    <g fill="#9CA3AF"><circle cx="6" cy="95" r="1.3"/><circle cx="6" cy="100" r="1.3"/><circle cx="6" cy="105" r="1.3"/>
+      <circle cx="10" cy="95" r="1.3"/><circle cx="10" cy="100" r="1.3"/><circle cx="10" cy="105" r="1.3"/></g>
+    <rect x="16.5" y="91.5" width="17" height="17" rx="4" fill="#FFFFFF" stroke="#9CA3AF"/>
+    <text x="46" y="105" fill="#111827">로그인 API 연결</text>
+    <text x="420" y="105" font-size="12" fill="#B45309" text-anchor="end">12.07</text><circle cx="446" cy="100" r="9" fill="#F59E0B"/>
+
+    <rect x="16.5" y="128.5" width="453" height="35" rx="8" fill="#FFFFFF" stroke="#D1D5DB" stroke-dasharray="4 3"/>
+    <text x="32" y="151" fill="#9CA3AF">+ 새 항목을 입력하고 Enter</text>
+  </g>
+</svg>

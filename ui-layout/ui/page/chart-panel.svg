@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="482" height="262" viewBox="0 0 482 262" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- ChartPanel: Card 기반, 가로 가변. 제목 15px/600 + 기간 SegmentedControl + 라인 차트 -->
+  <rect x="1" y="1" width="480" height="260" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="21" y="34" font-size="15" font-weight="600" fill="#111827">주간 추이</text>
+
+  <g id="segmented-control">
+    <rect x="341" y="14" width="120" height="28" rx="6" fill="#F3F4F6"/>
+    <rect x="345" y="18" width="56" height="20" rx="4" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="373" y="32" font-size="12" font-weight="600" fill="#111827" text-anchor="middle">주간</text>
+    <text x="429" y="32" font-size="12" fill="#6B7280" text-anchor="middle">월간</text>
+  </g>
+
+  <g id="line-chart">
+    <g stroke="#F3F4F6">
+      <line x1="21" y1="90" x2="461" y2="90"/>
+      <line x1="21" y1="140" x2="461" y2="140"/>
+      <line x1="21" y1="190" x2="461" y2="190"/>
+    </g>
+    <line x1="21" y1="236" x2="461" y2="236" stroke="#E5E7EB"/>
+    <polyline points="21,220 84,180 147,195 210,140 273,160 336,110 399,125 461,80" fill="none" stroke="#6366F1" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="461" cy="80" r="4" fill="#6366F1" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+</svg>

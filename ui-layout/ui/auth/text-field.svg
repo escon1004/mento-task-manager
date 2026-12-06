@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="196" viewBox="0 0 460 196" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- TextField: 라벨 13px/600 + 입력 h44 rx8. 상태: default / focused / error(빨간 테두리 + 안내 문구) -->
+  <g font-size="13">
+    <text x="0" y="14" font-weight="600" fill="#374151">이메일</text>
+    <rect x="0.5" y="22.5" width="399" height="43" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="16" y="49" fill="#9CA3AF">name@company.com</text>
+
+    <rect x="0" y="80" width="400" height="44" rx="8" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+    <text x="16" y="107" fill="#111827">haneul@example.com</text>
+    <line x1="147" y1="90" x2="147" y2="114" stroke="#111827"/>
+
+    <rect x="0" y="136" width="400" height="44" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+    <text x="16" y="164" font-size="16" letter-spacing="2" fill="#111827">••••••</text>
+    <text x="0" y="194" font-size="12" fill="#DC2626">이메일 또는 비밀번호가 올바르지 않아요</text>
+  </g>
+  <g font-size="11" fill="#9CA3AF"><text x="408" y="48">default</text><text x="408" y="106">focused</text><text x="408" y="162">error</text></g>
+</svg>

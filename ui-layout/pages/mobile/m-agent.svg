@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="628" viewBox="0 0 375 628" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 모바일 Agent: 데스크톱 우측 채팅 패널이 탭 하나로 전체 화면 -->
+  <rect width="375" height="628" fill="#FFFFFF"/>
+  <rect x="122" y="12" width="131" height="24" rx="12" fill="#F3F4F6"/>
+  <text x="187.5" y="28" font-size="11" fill="#6B7280" text-anchor="middle">모바일 앱 리뉴얼 기준으로 답해요</text>
+
+  <g font-size="14">
+    <rect x="16" y="52" width="270" height="44" rx="14" fill="#F3F4F6"/>
+    <text x="32" y="79" fill="#374151">안녕하세요! 일정 관리를 도와드릴게요.</text>
+
+    <rect x="139" y="112" width="220" height="44" rx="14" fill="#6366F1"/>
+    <text x="155" y="139" fill="#FFFFFF">이번 주 지연된 task 알려줘</text>
+
+    <rect x="16" y="172" width="300" height="140" rx="14" fill="#F3F4F6"/>
+    <text x="32" y="198" fill="#374151">지연된 task가 2건 있어요.</text>
+    <rect x="30" y="212" width="272" height="40" rx="8" fill="#FFFFFF"/>
+    <circle cx="48" cy="232" r="8" fill="#F59E0B"/>
+    <text x="64" y="237" font-size="13" fill="#111827">API 연동 · 박민수</text>
+    <text x="290" y="237" font-size="12" font-weight="600" fill="#DC2626" text-anchor="end">D+2</text>
+    <rect x="30" y="258" width="272" height="40" rx="8" fill="#FFFFFF"/>
+    <circle cx="48" cy="278" r="8" fill="#10B981"/>
+    <text x="64" y="283" font-size="13" fill="#111827">QA 시나리오 · 이지은</text>
+    <text x="290" y="283" font-size="12" font-weight="600" fill="#DC2626" text-anchor="end">D+1</text>
+  </g>
+  <g font-size="13">
+    <rect x="16.5" y="328.5" width="123" height="33" rx="16.5" fill="#FFFFFF" stroke="#C7D2FE"/>
+    <text x="78" y="350" fill="#4338CA" text-anchor="middle">담당자에게 알림</text>
+    <rect x="147.5" y="328.5" width="111" height="33" rx="16.5" fill="#FFFFFF" stroke="#C7D2FE"/>
+    <text x="203" y="350" fill="#4338CA" text-anchor="middle">일정 조정 제안</text>
+  </g>
+  <g fill="#F3F4F6">
+    <rect x="16" y="378" width="64" height="36" rx="12"/>
+  </g>
+  <circle cx="34" cy="396" r="3" fill="#9CA3AF"/><circle cx="48" cy="396" r="3" fill="#6B7280"/><circle cx="62" cy="396" r="3" fill="#9CA3AF"/>
+
+  <line x1="0" y1="560" x2="375" y2="560" stroke="#E5E7EB"/>
+  <rect x="16.5" y="570.5" width="342" height="47" rx="12" fill="#F9FAFB" stroke="#D1D5DB"/>
+  <text x="34" y="599" font-size="14" fill="#9CA3AF">메시지를 입력하세요…</text>
+  <circle cx="334" cy="594" r="16" fill="#C7D2FE"/>
+  <path d="M328 594 L340 594 M335 589 L340 594 L335 599" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

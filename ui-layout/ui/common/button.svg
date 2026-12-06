@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="72" viewBox="0 0 490 72" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- Button: h36, rx8, padding 0 16, 14px/600 -->
+  <g id="button-primary">
+    <rect x="1" y="8" width="96" height="36" rx="8" fill="#6366F1"/>
+    <text x="49" y="31" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">확인</text>
+  </g>
+  <g id="button-secondary">
+    <rect x="113" y="8" width="96" height="36" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="161" y="31" font-size="14" font-weight="600" fill="#374151" text-anchor="middle">취소</text>
+  </g>
+  <g id="button-ghost">
+    <text x="273" y="31" font-size="14" font-weight="600" fill="#4338CA" text-anchor="middle">더보기</text>
+  </g>
+  <g id="button-disabled">
+    <rect x="337" y="8" width="96" height="36" rx="8" fill="#E5E7EB"/>
+    <text x="385" y="31" font-size="14" font-weight="600" fill="#9CA3AF" text-anchor="middle">비활성</text>
+  </g>
+  <g id="button-icon">
+    <circle cx="468" cy="26" r="16" fill="#4B5563"/>
+    <circle cx="468" cy="26" r="5" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+  <g font-size="11" fill="#9CA3AF" text-anchor="middle">
+    <text x="49" y="66">primary</text>
+    <text x="161" y="66">secondary</text>
+    <text x="273" y="66">ghost</text>
+    <text x="385" y="66">disabled</text>
+    <text x="468" y="66">icon</text>
+  </g>
+</svg>

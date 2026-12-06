@@ -1,0 +1,23 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: var(--fs-body);
+  color: var(--text);
+  background: var(--canvas);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: var(--primary-text); text-decoration: none; }
+h1, h2, h3, p { margin: 0; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.panel-title { font-size: var(--fs-heading); font-weight: 600; color: var(--text-strong); }
+.muted { color: var(--muted); }
+.text-danger { color: var(--danger); }
+.link-btn { border: 0; background: none; padding: 0; color: var(--primary-text); font-size: 12px; font-weight: 600; }
+.link-btn:hover { text-decoration: underline; }

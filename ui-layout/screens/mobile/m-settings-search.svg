@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="812" viewBox="0 0 375 812" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- 모바일 설정 > 검색: Qdrant 연결 + 하이브리드 검색 + 색인 상태. 검색 테스트는 데스크톱 전용 -->
+  <rect width="375" height="812" fill="#F4F5F7"/>
+  <g id="status-bar">
+    <rect width="375" height="100" fill="#FFFFFF"/>
+    <text x="28" y="30" font-size="15" font-weight="600" fill="#111827">9:41</text>
+    <g fill="#111827"><rect x="296" y="22" width="3" height="6" rx="1"/><rect x="301" y="20" width="3" height="8" rx="1"/><rect x="306" y="18" width="3" height="10" rx="1"/><rect x="311" y="16" width="3" height="12" rx="1"/></g>
+    <rect x="322.5" y="16.5" width="24" height="12" rx="3" fill="none" stroke="#111827"/><rect x="325" y="19" width="17" height="7" rx="1.5" fill="#111827"/>
+  </g>
+  <g id="detail-bar">
+    <path d="M24 64 L16 72 L24 80" stroke="#374151" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="34" y="77" font-size="15" fill="#374151">설정</text>
+    <text x="187.5" y="77" font-size="16" font-weight="600" fill="#111827" text-anchor="middle">검색</text>
+    <line x1="0" y1="99.5" x2="375" y2="99.5" stroke="#E5E7EB"/>
+  </g>
+
+  <!-- Qdrant 연결 -->
+  <g id="qdrant-connection">
+    <rect x="12.5" y="112.5" width="350" height="231" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="28" y="140" font-size="15" font-weight="600" fill="#111827">Qdrant 연결</text>
+    <circle cx="272" cy="135" r="4" fill="#10B981"/>
+    <text x="282" y="139" font-size="12" font-weight="600" fill="#047857">연결됨</text>
+    <g font-size="12" font-weight="600" fill="#374151"><text x="28" y="168">URL</text><text x="28" y="230">API 키</text></g>
+    <g font-size="14" fill="#111827">
+      <rect x="28.5" y="176.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="201">http://localhost:6333</text>
+      <rect x="28.5" y="238.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="42" y="263" fill="#9CA3AF">키 없음 (선택 입력)</text>
+    </g>
+    <rect x="28.5" y="290.5" width="318" height="39" rx="8" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="187.5" y="315" font-size="14" font-weight="600" fill="#374151" text-anchor="middle">연결 테스트 · v1.15 · 12ms</text>
+  </g>
+
+  <!-- 하이브리드 검색 -->
+  <g id="hybrid-search">
+    <rect x="12.5" y="355.5" width="350" height="215" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="28" y="383" font-size="15" font-weight="600" fill="#111827">하이브리드 검색</text>
+    <g font-size="12" font-weight="600" fill="#374151"><text x="28" y="410">기본 검색 방식</text><text x="28" y="476">색인 대상</text><text x="28" y="526">키워드 검색 (BM25)</text></g>
+    <rect x="28" y="418" width="318" height="40" rx="8" fill="#F3F4F6"/>
+    <rect x="32" y="422" width="104" height="32" rx="6" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <g font-size="13" text-anchor="middle">
+      <text x="84" y="443" font-weight="600" fill="#4338CA">하이브리드</text>
+      <text x="187" y="443" fill="#6B7280">의미</text>
+      <text x="292" y="443" fill="#6B7280">키워드</text>
+    </g>
+    <g font-size="13" fill="#374151">
+      <rect x="28" y="486" width="16" height="16" rx="4" fill="#6366F1"/><path d="M31.5 494 L35 497.5 L40.5 490.5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="50" y="499">Task</text>
+      <rect x="104" y="486" width="16" height="16" rx="4" fill="#6366F1"/><path d="M107.5 494 L111 497.5 L116.5 490.5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="126" y="499">체크리스트</text>
+      <rect x="212" y="486" width="16" height="16" rx="4" fill="#6366F1"/><path d="M215.5 494 L219 497.5 L224.5 490.5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="234" y="499">댓글</text>
+    </g>
+    <rect x="28.5" y="534.5" width="318" height="27" rx="6" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="42" y="553" font-size="13" fill="#111827">한글 2글자 단위 토큰</text>
+    <path d="M324 545 L329 550 L334 545" stroke="#6B7280" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- 색인 상태 -->
+  <g id="index-status">
+    <rect x="12.5" y="582.5" width="350" height="145" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <text x="28" y="610" font-size="15" font-weight="600" fill="#111827">색인 상태</text>
+    <rect x="262" y="596" width="84" height="22" rx="11" fill="#D1FAE5"/>
+    <text x="304" y="611" font-size="12" font-weight="600" fill="#047857" text-anchor="middle">최신 · 대기 0</text>
+    <g text-anchor="middle">
+      <rect x="28" y="626" width="98" height="52" rx="8" fill="#F9FAFB"/>
+      <text x="77" y="650" font-size="18" font-weight="700" fill="#111827">127</text><text x="77" y="668" font-size="11" fill="#6B7280">Task</text>
+      <rect x="138" y="626" width="98" height="52" rx="8" fill="#F9FAFB"/>
+      <text x="187" y="650" font-size="18" font-weight="700" fill="#111827">342</text><text x="187" y="668" font-size="11" fill="#6B7280">댓글</text>
+      <rect x="248" y="626" width="98" height="52" rx="8" fill="#F9FAFB"/>
+      <text x="297" y="650" font-size="18" font-weight="700" fill="#111827">469</text><text x="297" y="668" font-size="11" fill="#6B7280">합계</text>
+    </g>
+    <text x="28" y="702" font-size="12" fill="#6B7280">마지막 색인 12.06 10:12</text>
+    <text x="346" y="702" font-size="13" font-weight="600" fill="#4338CA" text-anchor="end">전체 재색인</text>
+  </g>
+
+  <g id="save-bar">
+    <rect x="0" y="740" width="375" height="72" fill="#FFFFFF"/>
+    <line x1="0" y1="740.5" x2="375" y2="740.5" stroke="#E5E7EB"/>
+    <rect x="16" y="752" width="343" height="44" rx="10" fill="#6366F1"/>
+    <text x="187.5" y="779" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">변경사항 저장</text>
+  </g>
+</svg>

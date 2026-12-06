@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="836" viewBox="0 0 820 836" font-family="'Segoe UI', 'Malgun Gothic', sans-serif">
+  <!-- Task 상세 드로어: 칸반 카드를 누르면 오른쪽에서 열림 (build.ps1 이 칸반 화면 위에 겹쳐 그림)
+       속성 / 진행률(체크리스트로 자동 계산) / 체크리스트 / 활동·댓글 -->
+  <rect x="0" y="0" width="820" height="836" fill="#111827" fill-opacity="0.35"/>
+  <rect x="290" y="0" width="10" height="836" fill="#111827" fill-opacity="0.08"/>
+  <rect x="300" y="0" width="520" height="836" fill="#FFFFFF"/>
+
+  <g id="drawer-top">
+    <text x="324" y="34" font-size="12" fill="#6B7280">칸반 보드 › 진행중</text>
+    <g fill="#9CA3AF"><circle cx="740" cy="30" r="2"/><circle cx="748" cy="30" r="2"/><circle cx="756" cy="30" r="2"/></g>
+    <path d="M778 24 L790 36 M790 24 L778 36" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="300" y1="56" x2="820" y2="56" stroke="#E5E7EB"/>
+  </g>
+
+  <g id="task-heading">
+    <rect x="324" y="76" width="46" height="20" rx="4" fill="#E0F2FE"/>
+    <text x="347" y="90" font-size="11" fill="#0369A1" text-anchor="middle">프론트</text>
+    <text x="324" y="126" font-size="22" font-weight="700" fill="#111827">로그인 화면 개발</text>
+  </g>
+
+  <g id="task-props" font-size="13">
+    <g fill="#6B7280">
+      <text x="324" y="166">상태</text><text x="324" y="202">담당자</text><text x="324" y="238">기간</text>
+      <text x="324" y="274">우선순위</text><text x="324" y="310">참여자</text>
+    </g>
+    <rect x="420" y="150" width="70" height="22" rx="11" fill="#E0E7FF"/>
+    <text x="432" y="165" font-size="12" font-weight="600" fill="#4338CA">진행중 ▾</text>
+    <circle cx="430" cy="197" r="10" fill="#0EA5E9"/><text x="446" y="202" fill="#111827">정다온</text>
+    <text x="420" y="238" fill="#111827">12.04 (금) – 12.08 (화) · 5일</text>
+    <circle cx="426" cy="269" r="4" fill="#F97316"/><text x="436" y="274" fill="#111827">높음</text>
+    <g stroke="#FFFFFF" stroke-width="2"><circle cx="430" cy="305" r="10" fill="#F59E0B"/><circle cx="448" cy="305" r="10" fill="#EC4899"/></g>
+    <circle cx="472" cy="305" r="10" fill="#FFFFFF" stroke="#D1D5DB" stroke-dasharray="3 2"/>
+    <text x="472" y="309" font-size="13" fill="#9CA3AF" text-anchor="middle">+</text>
+    <line x1="324" y1="332" x2="796" y2="332" stroke="#F3F4F6"/>
+  </g>
+
+  <g id="task-progress">
+    <text x="324" y="364" font-size="15" font-weight="600" fill="#111827">진행률</text>
+    <text x="796" y="364" font-size="15" font-weight="700" fill="#4338CA" text-anchor="end">60%</text>
+    <rect x="324" y="378" width="472" height="8" rx="4" fill="#F3F4F6"/>
+    <rect x="324" y="378" width="283" height="8" rx="4" fill="#6366F1"/>
+    <text x="324" y="406" font-size="12" fill="#9CA3AF">체크리스트 5개 중 3개 완료 · 자동 계산</text>
+  </g>
+
+  <g id="checklist">
+    <text x="324" y="446" font-size="15" font-weight="600" fill="#111827">체크리스트</text>
+    <text x="406" y="446" font-size="13" fill="#6B7280">3/5</text>
+    <text x="796" y="446" font-size="12" font-weight="600" fill="#4338CA" text-anchor="end">+ 항목 추가</text>
+
+    <g font-size="13">
+      <!-- 완료 항목 -->
+      <rect x="328" y="469" width="18" height="18" rx="4" fill="#6366F1"/>
+      <path d="M332 478 L336 482 L342 474" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="358" y="483" fill="#9CA3AF" text-decoration="line-through">로그인 UI 마크업</text>
+      <text x="744" y="483" font-size="12" fill="#9CA3AF" text-anchor="end">12.04</text>
+      <circle cx="770" cy="478" r="9" fill="#0EA5E9"/>
+
+      <rect x="328" y="513" width="18" height="18" rx="4" fill="#6366F1"/>
+      <path d="M332 522 L336 526 L342 518" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="358" y="527" fill="#9CA3AF" text-decoration="line-through">이메일·비밀번호 유효성 검사</text>
+      <text x="744" y="527" font-size="12" fill="#9CA3AF" text-anchor="end">12.05</text>
+      <circle cx="770" cy="522" r="9" fill="#0EA5E9"/>
+
+      <rect x="328" y="557" width="18" height="18" rx="4" fill="#6366F1"/>
+      <path d="M332 566 L336 570 L342 562" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="358" y="571" fill="#9CA3AF" text-decoration="line-through">소셜 로그인 버튼 배치</text>
+      <text x="744" y="571" font-size="12" fill="#9CA3AF" text-anchor="end">12.05</text>
+      <circle cx="770" cy="566" r="9" fill="#0EA5E9"/>
+
+      <!-- 미완료 (마우스 올림: 배경 + 끌기 손잡이) -->
+      <rect x="312" y="590" width="492" height="40" rx="8" fill="#F9FAFB"/>
+      <g fill="#9CA3AF"><circle cx="318" cy="605" r="1.3"/><circle cx="318" cy="610" r="1.3"/><circle cx="318" cy="615" r="1.3"/>
+        <circle cx="322" cy="605" r="1.3"/><circle cx="322" cy="610" r="1.3"/><circle cx="322" cy="615" r="1.3"/></g>
+      <rect x="328.5" y="601.5" width="17" height="17" rx="4" fill="#FFFFFF" stroke="#9CA3AF"/>
+      <text x="358" y="615" fill="#111827">로그인 API 연결</text>
+      <text x="744" y="615" font-size="12" fill="#B45309" text-anchor="end">12.07</text>
+      <circle cx="770" cy="610" r="9" fill="#F59E0B"/>
+
+      <rect x="328.5" y="645.5" width="17" height="17" rx="4" fill="#FFFFFF" stroke="#D1D5DB"/>
+      <text x="358" y="659" fill="#111827">에러 메시지 처리</text>
+      <text x="744" y="659" font-size="12" fill="#6B7280" text-anchor="end">12.08</text>
+      <circle cx="770" cy="654" r="9" fill="#0EA5E9"/>
+    </g>
+
+    <rect x="324" y="680" width="472" height="36" rx="8" fill="#FFFFFF" stroke="#D1D5DB" stroke-dasharray="4 3"/>
+    <text x="340" y="703" font-size="13" fill="#9CA3AF">+ 새 항목을 입력하고 Enter</text>
+  </g>
+
+  <g id="activity">
+    <text x="324" y="750" font-size="15" font-weight="600" fill="#111827">활동</text>
+    <circle cx="333" cy="772" r="9" fill="#F59E0B"/>
+    <text x="350" y="776" font-size="12" fill="#374151">박민수 님이 '로그인 API 연결' 담당자로 지정됨</text>
+    <text x="796" y="776" font-size="11" fill="#9CA3AF" text-anchor="end">2시간 전</text>
+    <rect x="324" y="790" width="472" height="34" rx="8" fill="#F9FAFB" stroke="#E5E7EB"/>
+    <text x="340" y="812" font-size="13" fill="#9CA3AF">댓글 입력… (@로 팀원 언급)</text>
+  </g>
+</svg>

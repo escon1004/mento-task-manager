@@ -1,0 +1,23 @@
+{
+  "name": "mento-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mento MCP server: thin tool layer over the Mento backend REST API (Streamable HTTP)",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --import tsx src/index.ts",
+    "dev": "tsx watch --env-file-if-exists=.env src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx test/run.ts && tsx test/direct.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "tsx": "^4.23.15",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "~5.9.3"
+  }
+}
