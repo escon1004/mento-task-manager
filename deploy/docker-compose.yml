@@ -1,0 +1,63 @@
+# Mento on the shared Tencent Lighthouse box (task.bluestar.games), compose project "mento" in /opt/mento.
+# - The box's Caddy (crusader compose project) owns 80/443 and proxies task.bluestar.games -> mento-backend:4000
+#   over the external docker network crusader-web. No host ports are published here.
+# - agent (4100) and mcp (4200) are only on this project's own network.
+# - Secrets (JWT_SECRET, INTERNAL_TOKEN, LLM_SECRET_KEY, SEED_PASSWORD) live in /opt/mento/.env, generated once on the server by remote-deploy.sh.
+# - SQLite file: /opt/mento/data/mento.db (seeded on first start by scripts/demo.mjs).
+name: mento
+
+services:
+  mento-backend: # unique name: every service name is a DNS name on crusader-web, where Crusader already has "backend"
+    image: mento:latest
+    restart: unless-stopped
+    working_dir: /app/mento-backend
+    command: ["node", "scripts/demo.mjs"]
+    env_file: [.env]
+    environment:
+      ENV_FILE: .env.demo # demo defaults for anything not set here or in .env
+      PORT: "4000"
+      DATABASE_URL: file:../.data/mento.db
+      COOKIE_SECURE: "true"
+      CORS_ORIGIN: https://task.bluestar.games
+      FRONTEND_DIST: ../mento-frontend/dist
+      AGENT_URL: http://mento-agent:4100
+      BACKEND_PUBLIC_URL: http://mento-backend:4000/api/v1
+      AGENT_MODE: llm # chat needs an LLM set in 설정 > LLM (409 until then); agent down -> built-in mock
+      LOG_PRETTY: "false"
+    volumes:
+      - ./data:/app/mento-backend/.data
+    networks:
+      default: {}
+      web: {}
+
+  mento-agent:
+    image: mento:latest
+    restart: unless-stopped
+    working_dir: /app/mento-agent
+    command: ["node", "--import", "tsx", "src/index.ts"]
+    env_file: [.env]
+    environment:
+      PORT: "4100"
+      MCP_URL: http://mento-mcp:4200/mcp
+      BACKEND_URL: http://mento-backend:4000/api/v1
+      AGENT_MODE: llm
+    depends_on: [mento-backend, mento-mcp]
+
+  mento-mcp:
+    image: mento:latest
+    restart: unless-stopped
+    working_dir: /app/mento-mcp
+    command: ["node", "--import", "tsx", "src/index.ts"]
+    environment:
+      PORT: "4200"
+      BACKEND_URL: http://mento-backend:4000/api/v1
+      DEMO_TODAY: "2026-12-06"
+      MOCK_BACKEND: "0"
+      MCP_DIRECT_ENABLED: "0"
+      FRONTEND_URL: https://task.bluestar.games
+    depends_on: [mento-backend]
+
+networks:
+  web:
+    external: true
+    name: crusader-web

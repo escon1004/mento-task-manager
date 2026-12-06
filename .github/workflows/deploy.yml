@@ -1,0 +1,58 @@
+# Mento production deploy (task.bluestar.games, shared Tencent Lighthouse box with Crusader).
+# Run: Actions -> deploy -> Run workflow (or: gh workflow run deploy.yml)
+# 1) build the image here (deploy/Dockerfile) and ship it with docker save, so the server never builds
+# 2) upload image + compose to /tmp, run deploy/remote-deploy.sh (docker load, compose project "mento" in /opt/mento)
+# 3) check https://task.bluestar.games/api/v1/health through Caddy
+# Needs: secret DEPLOY_SSH_KEY (ed25519, Mento's own key), vars DEPLOY_HOST, DEPLOY_USER.
+name: deploy
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-mento
+  cancel-in-progress: false
+
+env:
+  PUBLIC_URL: https://task.bluestar.games
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build image
+        run: |
+          docker build -f deploy/Dockerfile -t mento:latest .
+          docker save mento:latest | gzip -1 > mento-image.tar.gz
+          ls -la mento-image.tar.gz
+
+      - name: SSH setup
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -t ed25519 -H "${{ vars.DEPLOY_HOST }}" >> ~/.ssh/known_hosts
+
+      - name: Upload and run
+        env:
+          TARGET: ${{ vars.DEPLOY_USER }}@${{ vars.DEPLOY_HOST }}
+        run: |
+          sed -i 's/\r$//' deploy/remote-deploy.sh deploy/docker-compose.yml
+          scp -o BatchMode=yes mento-image.tar.gz "$TARGET:/tmp/mento-image.tar.gz"
+          scp -o BatchMode=yes deploy/docker-compose.yml "$TARGET:/tmp/mento-compose.yml"
+          scp -o BatchMode=yes deploy/remote-deploy.sh "$TARGET:/tmp/mento-remote-deploy.sh"
+          ssh -o BatchMode=yes "$TARGET" 'sh /tmp/mento-remote-deploy.sh; rc=$?; rm -f /tmp/mento-remote-deploy.sh; exit $rc'
+
+      - name: Health check through Caddy
+        run: |
+          for i in $(seq 1 20); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 10 "$PUBLIC_URL/api/v1/health" || true)
+            if [ "$code" = "200" ]; then echo "OK $PUBLIC_URL/api/v1/health"; exit 0; fi
+            echo "health: $code (wait)"; sleep 6
+          done
+          echo "::error::$PUBLIC_URL/api/v1/health did not answer 200"; exit 1
