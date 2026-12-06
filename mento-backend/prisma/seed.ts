@@ -3,6 +3,7 @@
  * matching ui-layout/screens (today = 2026-12-06).
  *
  * Demo login: any seeded email (e.g. haneul@example.com = 김하늘, workspace admin) with password  mento1234
+ * (or SEED_PASSWORD from the env file, if set)
  *
  * WARNING: wipes every table first. Run with `npm run db:seed` (or `npm run demo:reset`).
  */
@@ -18,7 +19,9 @@ import { taskComments, taskDescriptions } from './seed-search';
 const root = resolve(__dirname, '..');
 dotenv.config({ path: resolve(root, process.env.ENV_FILE ?? (existsSync(resolve(root, '.env')) ? '.env' : '.env.demo')), quiet: true } as dotenv.DotenvConfigOptions);
 
-export const SEED_PASSWORD = 'mento1234';
+// Deployments set SEED_PASSWORD so the seeded accounts don't use the public demo password. Empty = default.
+const SEED_PASSWORD_FROM_ENV = !!process.env.SEED_PASSWORD;
+export const SEED_PASSWORD = process.env.SEED_PASSWORD || 'mento1234';
 const prisma = new PrismaClient();
 
 const ROLES = ['admin', 'manager', 'member', 'viewer'] as const;
@@ -328,7 +331,7 @@ async function main() {
     checklist: await prisma.checklistItem.count(),
   };
   console.log('seeded', counts);
-  console.log(`login: haneul@example.com / ${SEED_PASSWORD} (workspace admin). All seeded users share this password.`);
+  console.log(`login: haneul@example.com / ${SEED_PASSWORD_FROM_ENV ? '(from SEED_PASSWORD)' : SEED_PASSWORD} (workspace admin). All seeded users share this password.`);
 }
 
 main()

@@ -31,6 +31,7 @@ Configuration comes from `.env` (copied from `.env.demo`; see `.env.example` for
 | `LLM_ALLOWED_HOSTS` | localhost,127.0.0.1 | SSRF guard exceptions for LLM base URLs |
 | `QDRANT_URL` | http://localhost:6333 | hybrid search; unreachable → SQLite keyword fallback |
 | `SEARCH_BM25_AVG_LEN` | 40 | BM25 average document length |
+| `SEED_PASSWORD` | (empty) | password for every seeded account; empty = `mento1234`. Set it on deployed servers (the seed log then prints `(from SEED_PASSWORD)`) |
 | `OVERLOAD_THRESHOLD` / `SCHEDULE_HEAVY_THRESHOLD` | 6 / 4 | |
 
 ### Qdrant (optional)
@@ -39,7 +40,7 @@ Search works without Qdrant (SQLite fallback, `mode: "keyword"`). For hybrid/sem
 
 ## Seed accounts
 
-Password for every account: **mento1234**
+Password for every account: **mento1234** (or `SEED_PASSWORD`, if set)
 
 | Email | Who |
 |---|---|
