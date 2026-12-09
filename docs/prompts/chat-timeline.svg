@@ -1,0 +1,324 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="8155" viewBox="0 0 960 8155" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','WenQuanYi Zen Hei',sans-serif">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;display=swap');
+text{font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic','WenQuanYi Zen Hei',sans-serif}
+.h{font-size:17px;fill:#2B2A28}
+.c{font-size:17px;fill:#FFFFFF}
+.sec{font-size:15px;font-weight:700;fill:#6B5E50}
+.note{font-size:13px;fill:#9A8F82}
+.xs{font-size:13.5px;fill:#9A8F82;font-style:italic}
+.title{font-size:28px;font-weight:700;fill:#2B2A28}
+.sub{font-size:15px;fill:#7A7065}
+</style>
+<rect width="100%" height="100%" fill="#FAF7F2"/>
+<text x="40" y="62" class="title">mento-master 세션 대화 정리</text>
+<text x="40" y="92" class="sub">Mento: UI 시안 → 프론트·백엔드 → GitHub 공개 → Actions 배포 → FDE 특강 슬라이드</text>
+<rect x="670" y="104" width="14" height="14" rx="4" fill="#fff" stroke="#D6CFC4"/><text x="690" y="116" class="note">사용자 입력(원문)</text>
+<rect x="802" y="104" width="14" height="14" rx="4" fill="#D97757"/><text x="822" y="116" class="note">Claude 답 요약</text>
+<line x1="40" y1="174" x2="920" y2="174" stroke="#E6DED3" stroke-width="1.5"/>
+<rect x="401.55" y="157" width="156.9" height="34" rx="17" fill="#F0EBE3"/>
+<text x="480.0" y="179" text-anchor="middle" class="sec">1부 · 기획과 설계</text>
+<text x="480.0" y="210" text-anchor="middle" class="note">(원문이 남아 있지 않아, 사용자가 알려준 흐름대로 재구성했습니다)</text>
+<rect x="510.34000000000003" y="246" width="409.65999999999997" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="528.34" y="279" class="h">Mento 업무 관리 앱 UI 시안을 SVG로 디자인해줘</text>
+<circle cx="60" cy="333" r="18" fill="#D97757"/>
+<g transform="translate(60,333)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="313" width="523.22" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="346" class="c">대시보드, 칸반, 간트, Task 상세, 팀원·권한, Agent 채팅 같은</text>
+<text x="110" y="373" class="c">주요 화면 시안을 SVG로 그렸어요.</text>
+<rect x="608.6" y="427" width="311.4" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="626.6" y="460" class="h">시안 나왔으면 공용 컴포넌트로 빼줘</text>
+<circle cx="60" cy="514" r="18" fill="#D97757"/>
+<g transform="translate(60,514)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="494" width="549.0600000000001" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="527" class="c">버튼, 카드, 입력창처럼 화면마다 반복되는 요소를 공용 컴포넌트로</text>
+<text x="110" y="554" class="c">정리했어요.</text>
+<rect x="497.41999999999996" y="608" width="422.58000000000004" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="515.42" y="641" class="h">시안 수정사항 추가하고 UI 페이지별로 구체화해줘</text>
+<circle cx="60" cy="695" r="18" fill="#D97757"/>
+<g transform="translate(60,695)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="675" width="444.68000000000006" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="708" class="c">수정사항을 반영하고, 페이지마다 화면 구성과 동작을</text>
+<text x="110" y="735" class="c">구체화했어요.</text>
+<rect x="423.29999999999995" y="789" width="496.70000000000005" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="441.29999999999995" y="822" class="h">시안 픽스됐으니 프론트엔드 세션 만들어서 시안 보고 마크업</text>
+<text x="441.29999999999995" y="849" class="h">진행해. react나 다른 거 추천해줘</text>
+<circle cx="60" cy="903" r="18" fill="#D97757"/>
+<g transform="translate(60,903)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="883" width="509.2800000000001" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="916" class="c">React 18 + Vite를 추천했고, Mento frontend 세션을 만들어</text>
+<text x="110" y="943" class="c">확정된 시안대로 마크업을 맡겼어요.</text>
+<rect x="416.15999999999997" y="997" width="503.84000000000003" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="434.15999999999997" y="1030" class="h">프론트엔드에서 필요한 API 리스트업해서 API 요청서 작성해</text>
+<circle cx="60" cy="1084" r="18" fill="#D97757"/>
+<g transform="translate(60,1084)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="1064" width="462.02" height="57" rx="18" fill="#D97757"/>
+<text x="110" y="1097" class="c">화면별로 필요한 API를 뽑아 API 요청서로 정리했어요.</text>
+<rect x="437.2399999999999" y="1151" width="482.7600000000001" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="455.2399999999999" y="1184" class="h">backend 세션 만들어서 API 요청서 보면서 백엔드 만들어.</text>
+<text x="455.2399999999999" y="1211" class="h">node.js로</text>
+<circle cx="60" cy="1265" r="18" fill="#D97757"/>
+<g transform="translate(60,1265)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="1245" width="493.98" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="1278" class="c">Node.js 기반 NestJS + Prisma + SQLite로 정하고, Mento</text>
+<text x="110" y="1305" class="c">Backend 세션에 API 요청서 기준으로 개발을 맡겼어요.</text>
+<line x1="40" y1="1383" x2="920" y2="1383" stroke="#E6DED3" stroke-width="1.5"/>
+<rect x="401.55" y="1366" width="156.9" height="34" rx="17" fill="#F0EBE3"/>
+<text x="480.0" y="1388" text-anchor="middle" class="sec">2부 · 개발과 연동</text>
+<text x="480.0" y="1419" text-anchor="middle" class="note">(이 부분은 세션 요약본에 남은 입력으로 복원했고, Claude 답은 요약본 기준입니다)</text>
+<rect x="400.86" y="1455" width="519.14" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="418.86" y="1488" class="h">backend 진행 상황 확인해봐 왜 이리 오래걸리나? 개발해야하는</text>
+<text x="418.86" y="1515" class="h">api가 많나?</text>
+<circle cx="60" cy="1569" r="18" fill="#D97757"/>
+<g transform="translate(60,1569)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="1549" width="432.78" height="57" rx="18" fill="#D97757"/>
+<text x="110" y="1582" class="c">백엔드 세션의 진행 상황을 확인해서 알려 드렸어요.</text>
+<rect x="793.9" y="1636" width="126.1" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="811.9" y="1669" class="h">그냥 기다려</text>
+<circle cx="60" cy="1723" r="18" fill="#D97757"/>
+<g transform="translate(60,1723)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="1703" width="380.76" height="57" rx="18" fill="#D97757"/>
+<text x="110" y="1736" class="c">알겠어요. 백엔드가 끝날 때까지 기다릴게요.</text>
+<rect x="385.2199999999999" y="1790" width="534.7800000000001" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="403.2199999999999" y="1823" class="h">qdrant cloud 를 연동하려고 하는데 지금 내가 들어가서 입력하면</text>
+<text x="403.2199999999999" y="1850" class="h">저장이 되나?</text>
+<circle cx="60" cy="1904" r="18" fill="#D97757"/>
+<g transform="translate(60,1904)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="1884" width="329.76" height="57" rx="18" fill="#D97757"/>
+<text x="110" y="1917" class="c">네, 설정 화면에서 입력하면 저장돼요.</text>
+<rect x="669.8" y="1971" width="250.20000000000002" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="687.8" y="2004" class="h">테스트 admin id /pw 알려줘</text>
+<circle cx="60" cy="2058" r="18" fill="#D97757"/>
+<g transform="translate(60,2058)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="2038" width="498.06000000000006" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="2071" class="c">시드 관리자 계정을 알려 드렸어요. (비밀번호는 이 그림에서</text>
+<text x="110" y="2098" class="c">뺐어요)</text>
+<rect x="644.98" y="2152" width="275.02" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="662.98" y="2185" class="h">llm 하고 qdrant 연결이 끝났어</text>
+<circle cx="60" cy="2239" r="18" fill="#D97757"/>
+<g transform="translate(60,2239)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="2219" width="379.74" height="57" rx="18" fill="#D97757"/>
+<text x="110" y="2252" class="c">넣어 주신 LLM과 Qdrant 연결을 확인했어요.</text>
+<rect x="594.3199999999999" y="2306" width="325.68" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="612.3199999999999" y="2339" class="h">너 지금 키 암호화해서 저장하고 있나?</text>
+<circle cx="60" cy="2393" r="18" fill="#D97757"/>
+<g transform="translate(60,2393)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="2373" width="521.1800000000001" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="2406" class="c">네, 키는 AES-256-GCM으로 암호화해 저장해요. 암호화에 쓰는</text>
+<text x="110" y="2433" class="c">비밀값은 바꾸는 걸 권했어요.</text>
+<rect x="833.0" y="2487" width="87.0" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="851.0" y="2520" class="h">나중에</text>
+<circle cx="60" cy="2574" r="18" fill="#D97757"/>
+<g transform="translate(60,2574)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="2554" width="346.76" height="57" rx="18" fill="#D97757"/>
+<text x="110" y="2587" class="c">알겠어요. 비밀값 교체는 나중에 할게요.</text>
+<rect x="390.65999999999997" y="2641" width="529.34" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="408.65999999999997" y="2674" class="h">지금 그러면 기능은 다 연동이 된거가? backend 세션은 계속 돌고</text>
+<text x="408.65999999999997" y="2701" class="h">있는데?</text>
+<circle cx="60" cy="2755" r="18" fill="#D97757"/>
+<g transform="translate(60,2755)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="2735" width="359.67999999999995" height="57" rx="18" fill="#D97757"/>
+<text x="110" y="2768" class="c">전체 연동 상태를 점검해서 알려 드렸어요.</text>
+<rect x="370.93999999999994" y="2822" width="549.0600000000001" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="388.93999999999994" y="2855" class="h">(스크린샷) 연결이 되었는데 agent 는 동작 안하는거 같네 점검하고</text>
+<text x="388.93999999999994" y="2882" class="h">진행해줘</text>
+<circle cx="60" cy="2936" r="18" fill="#D97757"/>
+<g transform="translate(60,2936)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="2916" width="555.86" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="2949" class="c">Agent를 실제 LLM 모드로 점검하고 고쳐서, 실제 질문으로 동작하는</text>
+<text x="110" y="2976" class="c">걸 확인했어요. Qdrant 하이브리드 검색도 확인했어요.</text>
+<rect x="438.6" y="3030" width="481.4" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="456.6" y="3063" class="h">백엔드가 왜 꺼져있었지???? 개발중이라 꺼져있었던 건가?</text>
+<circle cx="60" cy="3117" r="18" fill="#D97757"/>
+<g transform="translate(60,3117)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="3097" width="427.67999999999995" height="57" rx="18" fill="#D97757"/>
+<text x="110" y="3130" class="c">백엔드가 꺼져 있던 이유를 확인해서 설명드렸어요.</text>
+<rect x="400.86" y="3184" width="519.14" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="418.86" y="3217" class="h">채팅에서 md 가 적용이 안되고 raw가 그대로 보이는데 markdown</text>
+<text x="418.86" y="3244" class="h">viewer 적용해줘</text>
+<circle cx="60" cy="3298" r="18" fill="#D97757"/>
+<g transform="translate(60,3298)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="3278" width="298.48" height="57" rx="18" fill="#D97757"/>
+<text x="110" y="3311" class="c">채팅에 마크다운 뷰어를 붙였어요.</text>
+<rect x="363.12" y="3365" width="556.88" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="381.12" y="3398" class="h">그리고 지금 local에 mcp 를 너하고 연결해서 너가 mcp로 프로젝트나</text>
+<text x="381.12" y="3425" class="h">task를 등록할 수 있나?</text>
+<circle cx="60" cy="3479" r="18" fill="#D97757"/>
+<g transform="translate(60,3479)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="3459" width="527.9800000000001" height="57" rx="18" fill="#D97757"/>
+<text x="110" y="3492" class="c">네, MCP에 로컬 전용 연결을 붙이면 제가 직접 등록할 수 있어요.</text>
+<rect x="446.76" y="3546" width="473.24" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="464.76" y="3579" class="h">필요한 도구 추가하고 우선 시연이니까 api 추가는 나중에</text>
+<circle cx="60" cy="3633" r="18" fill="#D97757"/>
+<g transform="translate(60,3633)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="3613" width="489.22" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="3646" class="c">MCP 세션에 필요한 도구 추가를 맡기고, 백엔드 API 추가는</text>
+<text x="110" y="3673" class="c">미뤘어요.</text>
+<rect x="626.96" y="3727" width="293.03999999999996" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="644.96" y="3760" class="h">mcp 연결 작업 진행 상황 확인해봐</text>
+<circle cx="60" cy="3814" r="18" fill="#D97757"/>
+<g transform="translate(60,3814)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="3794" width="413.4" height="57" rx="18" fill="#D97757"/>
+<text x="110" y="3827" class="c">MCP 세션의 진행 상황을 확인해서 알려 드렸어요.</text>
+<rect x="406.29999999999995" y="3881" width="513.7" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="424.29999999999995" y="3914" class="h">끝나면 바로 연결하고 테스트 진행해 너가 진행하는 프로젝트나</text>
+<text x="424.29999999999995" y="3941" class="h">task는 claude로 시작해서 내가 구분할 수 있게 해</text>
+<circle cx="60" cy="3995" r="18" fill="#D97757"/>
+<g transform="translate(60,3995)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="3975" width="500.7800000000001" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="4008" class="c">끝나는 대로 연결해서 테스트할게요. 제가 만드는 프로젝트와</text>
+<text x="110" y="4035" class="c">Task는 모두 &quot;claude&quot;로 시작하게 할게요.</text>
+<line x1="40" y1="4113" x2="920" y2="4113" stroke="#E6DED3" stroke-width="1.5"/>
+<rect x="373.8" y="4096" width="212.4" height="34" rx="17" fill="#F0EBE3"/>
+<text x="480.0" y="4118" text-anchor="middle" class="sec">3부 · GitHub 공개 저장소</text>
+<rect x="651.44" y="4159" width="268.55999999999995" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="669.44" y="4192" class="h">지금 github가 연결되어 있나?</text>
+<circle cx="60" cy="4246" r="18" fill="#D97757"/>
+<g transform="translate(60,4246)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="4226" width="539.8800000000001" height="111" rx="18" fill="#D97757"/>
+<text x="110" y="4259" class="c">아니요. git만 있고 GitHub CLI와 커넥터가 없어요. C:\mento</text>
+<text x="110" y="4286" class="c">폴더들도 git 저장소가 아니에요. 하나의 저장소로 묶고 gh 로그인</text>
+<text x="110" y="4313" class="c">후 올리는 순서를 제안했어요.</text>
+<text x="480.0" y="4383" text-anchor="middle" class="xs">↪ 다른 세션 메시지 · Mento MCP 에이전트 세션: /mcp/direct 준비 완료 알림</text>
+<rect x="717.74" y="4403" width="202.26" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="735.74" y="4436" class="h">4000으로 연결해야지</text>
+<circle cx="60" cy="4490" r="18" fill="#D97757"/>
+<g transform="translate(60,4490)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="4470" width="548.72" height="111" rx="18" fill="#D97757"/>
+<text x="110" y="4503" class="c">MCP는 4200이 맞고, MCP가 백엔드 4000을 부르는 구조예요. 연결</text>
+<text x="110" y="4530" class="c">후 도구 25개를 확인했고, &quot;claude 시연 프로젝트&quot;와 Task 생성</text>
+<text x="110" y="4557" class="c">테스트도 성공했어요.</text>
+<rect x="383.8599999999999" y="4611" width="536.1400000000001" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="401.8599999999999" y="4644" class="h">github 를 1회성으로 브라우저로 인증해서 repo 만들고 커밋 푸시</text>
+<text x="401.8599999999999" y="4671" class="h">가능?</text>
+<circle cx="60" cy="4725" r="18" fill="#D97757"/>
+<g transform="translate(60,4725)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="4705" width="512.34" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="4738" class="c">네, 브라우저 기기 인증 한 번이면 돼요. 끝나면 로그아웃하고,</text>
+<text x="110" y="4765" class="c">.env와 DB, node_modules는 커밋에서 빼요.</text>
+<text x="480.0" y="4835" text-anchor="middle" class="xs">↪ 다른 세션 메시지 · Mento frontend 세션: Agent 도구 상태 표시 수정 보고 (Claude가 결과를 정리해</text>
+<text x="480.0" y="4857" text-anchor="middle" class="xs">전달)</text>
+<rect x="444.37999999999994" y="4877" width="475.62000000000006" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="462.37999999999994" y="4910" class="h">github에 mento-task-manager repo public 으로 만들고</text>
+<text x="462.37999999999994" y="4937" class="h">readme.md 정성스럽게 작성해서 진행해</text>
+<circle cx="60" cy="4991" r="18" fill="#D97757"/>
+<g transform="translate(60,4991)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="4971" width="533.76" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="5004" class="c">README를 기능, 구성도, 실행 방법, 보안 메모까지 담아 썼어요.</text>
+<text x="110" y="5031" class="c">GitHub 기기 인증 코드를 띄워 승인을 요청했어요.</text>
+<rect x="377.4" y="5085" width="542.6" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="395.4" y="5118" class="h">claude 결제 API 점검을 작업 진행사항 진행된 걸로 업데이트 쳐줘</text>
+<text x="395.4" y="5145" class="h">다른 dummy task도 등록하고</text>
+<circle cx="60" cy="5199" r="18" fill="#D97757"/>
+<g transform="translate(60,5199)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="5179" width="549.4000000000001" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="5212" class="c">&quot;claude 결제 API 점검&quot;을 진행중 50%로 올리고, 상태가 섞인 더미</text>
+<text x="110" y="5239" class="c">Task 6개를 등록했어요.</text>
+<rect x="776.9" y="5293" width="143.1" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="794.9" y="5326" class="h">인증 완료했어</text>
+<circle cx="60" cy="5380" r="18" fill="#D97757"/>
+<g transform="translate(60,5380)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="5360" width="559.94" height="138" rx="18" fill="#D97757"/>
+<text x="110" y="5393" class="c">공개 저장소 escon1004/mento-task-manager를 만들고 첫</text>
+<text x="110" y="5420" class="c">커밋(파일 276개)을 올렸어요. 실제 .env와 DB가 빠진 걸 확인했고,</text>
+<text x="110" y="5447" class="c">인증은 로그아웃했어요. 공개된 .env.demo 때문에 비밀값 교체를</text>
+<text x="110" y="5474" class="c">권했어요.</text>
+<rect x="462.06" y="5528" width="457.94" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="480.06" y="5561" class="h">괜차나 LLM 키는 오늘 만료되고 qdrant 는 free tier야</text>
+<circle cx="60" cy="5615" r="18" fill="#D97757"/>
+<g transform="translate(60,5615)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="5595" width="368.86" height="57" rx="18" fill="#D97757"/>
+<text x="110" y="5628" class="c">알겠어요. 비밀값 교체 없이 그대로 둘게요.</text>
+<rect x="450.15999999999997" y="5682" width="469.84000000000003" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="468.15999999999997" y="5715" class="h">README에 스크린샷 떠서 설명과 함께 추가해서 올려다오</text>
+<circle cx="60" cy="5769" r="18" fill="#D97757"/>
+<g transform="translate(60,5769)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="5749" width="522.2" height="111" rx="18" fill="#D97757"/>
+<text x="110" y="5782" class="c">실제 앱 화면 12장을 캡처해 설명과 함께 README에 넣고</text>
+<text x="110" y="5809" class="c">커밋했어요. Qdrant 주소는 가렸어요. 푸시는 GitHub 재인증이</text>
+<text x="110" y="5836" class="c">필요해요.</text>
+<line x1="40" y1="5914" x2="920" y2="5914" stroke="#E6DED3" stroke-width="1.5"/>
+<rect x="350.1" y="5897" width="259.8" height="34" rx="17" fill="#F0EBE3"/>
+<text x="480.0" y="5919" text-anchor="middle" class="sec">4부 · GitHub Actions 배포 준비</text>
+<rect x="427.03999999999996" y="5960" width="492.96000000000004" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="445.03999999999996" y="5993" class="h">이거 지금 github action으로 서버에 배포되게 할 수도 있나</text>
+<circle cx="60" cy="6047" r="18" fill="#D97757"/>
+<g transform="translate(60,6047)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="6027" width="524.58" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="6060" class="c">네, 가능해요. GitHub 러너에서 빌드하고 SSH로 서버에 올린 뒤</text>
+<text x="110" y="6087" class="c">재시작과 상태 확인까지 하는 구조를 제안했어요.</text>
+<rect x="396.77999999999986" y="6141" width="523.2200000000001" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="414.77999999999986" y="6174" class="h">public repo의 github action 안전해? 실행은 나만 할 수 있지?</text>
+<circle cx="60" cy="6228" r="18" fill="#D97757"/>
+<g transform="translate(60,6228)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="6208" width="537.1600000000001" height="138" rx="18" fill="#D97757"/>
+<text x="110" y="6241" class="c">기본적으로 안전해요. 배포 실행은 쓰기 권한이 있는 본인만 할 수</text>
+<text x="110" y="6268" class="c">있고, fork PR에는 Secrets가 넘어가지 않아요.</text>
+<text x="110" y="6295" class="c">pull_request_target과 self-hosted runner는 쓰지 말고, 배포</text>
+<text x="110" y="6322" class="c">승인을 거는 걸 권했어요.</text>
+<rect x="748.6800000000001" y="6376" width="171.32" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="766.6800000000001" y="6409" class="h">43.165.xxx.xxx</text>
+<text x="920" y="6451" text-anchor="end" class="note">(서버 IP · 이 그림에서는 가림)</text>
+<circle cx="60" cy="6485" r="18" fill="#D97757"/>
+<g transform="translate(60,6485)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="6465" width="519.14" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="6498" class="c">주소만으로는 배포를 걸 수 없어요. OS와 SSH 사용자, 키 방식,</text>
+<text x="110" y="6525" class="c">도메인, 방화벽 정보를 요청했어요.</text>
+<rect x="401.8799999999999" y="6579" width="518.1200000000001" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="419.8799999999999" y="6612" class="h">웹게임 PC/모바일 지원에 물어봐 거기 지금 github action으로</text>
+<text x="419.8799999999999" y="6639" class="h">연결했어</text>
+<circle cx="60" cy="6693" r="18" fill="#D97757"/>
+<g transform="translate(60,6693)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="6673" width="557.22" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="6706" class="c">그 세션이 이 PC에서 보이지 않아요. Remote Control을 켜 주시거나</text>
+<text x="110" y="6733" class="c">정보를 붙여 달라고 부탁했어요.</text>
+<rect x="850.0" y="6787" width="70.0" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="868.0" y="6820" class="h">켰어</text>
+<circle cx="60" cy="6874" r="18" fill="#D97757"/>
+<g transform="translate(60,6874)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="6854" width="522.88" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="6887" class="c">웹게임 세션을 찾아서 서버 구성을 물어봤어요. 비밀값은 보내지</text>
+<text x="110" y="6914" class="c">말라고 했어요.</text>
+<rect x="776.9" y="6968" width="143.1" height="57" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="794.9" y="7001" class="h">인증도 되었고</text>
+<circle cx="60" cy="7055" r="18" fill="#D97757"/>
+<g transform="translate(60,7055)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="7035" width="536.82" height="84" rx="18" fill="#D97757"/>
+<text x="110" y="7068" class="c">README 스크린샷 업데이트를 GitHub에 푸시했어요. 배포가 끝날</text>
+<text x="110" y="7095" class="c">때까지 로그인은 유지해요.</text>
+<text x="480.0" y="7165" text-anchor="middle" class="xs">↪ 다른 세션 메시지 · 웹게임 PC/모바일 지원 세션: 서버 구성 정보 회신</text>
+<text x="480.0" y="7201" text-anchor="middle" class="xs">↪ 다른 세션 메시지 · 웹게임 PC/모바일 지원 세션: Mento 배포는 자기가 직접 맡겠다는 알림</text>
+<rect x="370.94000000000005" y="7221" width="549.06" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="388.94000000000005" y="7254" class="h">(선택지 답변) 도메인: 다른 세션이 세팅한데 · Caddy: 다른 세션이</text>
+<text x="388.94000000000005" y="7281" class="h">세팅한데 · 시드 비밀번호: 서버만 다른 비밀번호</text>
+<circle cx="60" cy="7335" r="18" fill="#D97757"/>
+<g transform="translate(60,7335)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="7315" width="481.06000000000006" height="111" rx="18" fill="#D97757"/>
+<text x="110" y="7348" class="c">배포는 웹게임 세션에 맡기고, 시작 명령과 환경변수, 시드</text>
+<text x="110" y="7375" class="c">비밀번호를 서버에서만 따로 쓰는 방식 같은 실행 정보를</text>
+<text x="110" y="7402" class="c">전달했어요.</text>
+<text x="480.0" y="7472" text-anchor="middle" class="xs">⏹ 사용자가 진행 중이던 응답을 중단</text>
+<line x1="40" y1="7516" x2="920" y2="7516" stroke="#E6DED3" stroke-width="1.5"/>
+<rect x="359.55" y="7499" width="240.9" height="34" rx="17" fill="#F0EBE3"/>
+<text x="480.0" y="7521" text-anchor="middle" class="sec">5부 · 배포 슬라이드와 첫 배포</text>
+<text x="480.0" y="7578" text-anchor="middle" class="xs">↪ 다른 세션 메시지 · 웹게임 PC/모바일 지원 세션: &quot;숙제&quot; 앞에 배포 슬라이드 넣어 달라는 사용자 요청</text>
+<text x="480.0" y="7600" text-anchor="middle" class="xs">전달</text>
+<text x="480.0" y="7636" text-anchor="middle" class="xs">↪ 다른 세션 메시지 · 웹게임 PC/모바일 지원 세션: 실행 정보 반영 회신</text>
+<rect x="408.0" y="7656" width="512.0" height="84" rx="18" fill="#FFFFFF" stroke="#D6CFC4" stroke-width="1.5"/>
+<text x="426.0" y="7689" class="h">https://github.com/escon1004/mento-task-manager 이거</text>
+<text x="426.0" y="7716" class="h">기준으로 적어라</text>
+<circle cx="60" cy="7770" r="18" fill="#D97757"/>
+<g transform="translate(60,7770)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="7750" width="545.32" height="138" rx="18" fill="#D97757"/>
+<text x="110" y="7783" class="c">레포의 실제 배포 파일 기준으로 &quot;배포 과정&quot; 슬라이드 3장(흐름</text>
+<text x="110" y="7810" class="c">9단계, 서버 구성, 문제·원인·해결)을 만들어 숙제 앞에 넣었어요.</text>
+<text x="110" y="7837" class="c">도메인은 가리고 Secret은 이름만 적었어요. 흐름도 SVG·PNG도</text>
+<text x="110" y="7864" class="c">보냈어요.</text>
+<text x="480.0" y="7934" text-anchor="middle" class="xs">↪ 다른 세션 메시지 · 웹게임 PC/모바일 지원 세션: 첫 배포 성공 보고</text>
+<circle cx="60" cy="7974" r="18" fill="#D97757"/>
+<g transform="translate(60,7974)" fill="#fff"><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(0)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(45)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(90)"/><rect x="-2" y="-11" width="4" height="22" rx="2" transform="rotate(135)"/></g>
+<rect x="92" y="7954" width="555.5200000000001" height="111" rx="18" fill="#D97757"/>
+<text x="110" y="7987" class="c">Mento 첫 배포 성공을 직접 확인했어요. 모든 단계 성공, 약 3분, PR</text>
+<text x="110" y="8014" class="c">#1 머지, health 정상이에요. GitHub는 로그아웃하고 토큰도</text>
+<text x="110" y="8041" class="c">폐기했어요. &quot;첫 배포 결과&quot; 슬라이드를 하나 더 넣을지 물었어요.</text>
+</svg>
