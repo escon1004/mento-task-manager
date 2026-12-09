@@ -27,6 +27,7 @@
 - [폴더 구조](#폴더-구조)
 - [보안 메모](#보안-메모)
 - [로드맵](#로드맵)
+- [만든 과정: 단계별 프롬프트](#만든-과정-단계별-프롬프트)
 
 ---
 
@@ -371,3 +372,22 @@ mento/
 ---
 
 이 저장소의 코드와 문서는 Claude(Anthropic) 기반 에이전트 여러 개가 역할을 나눠 함께 만들었습니다. 역할은 아키텍트, 프론트엔드, 백엔드, MCP·Agent입니다.
+
+## 만든 과정: 단계별 프롬프트
+
+Mento는 사람이 Claude Code에 프롬프트를 입력하고, Claude Code가 화면·백엔드·MCP 세션을 나눠 맡기는 방식으로 만들었습니다.
+실제로 입력한 프롬프트와 Claude 답 요약을 단계별로 [`docs/prompts/`](docs/prompts/README.md)에 정리했습니다.
+
+![Mento를 만든 다섯 단계](docs/prompts/flow.svg)
+
+| 단계 | 하는 일 | 프롬프트 기록 |
+|---|---|---|
+| 1. 기획과 설계 | SVG로 UI 시안을 그리고, 공용 컴포넌트로 뺀 뒤 페이지별로 구체화했습니다. 시안이 확정되면 프론트엔드 세션이 React로 마크업하고, 필요한 API를 요청서로 정리해 백엔드 세션(NestJS)에 넘겼습니다. | [01-ui-design-and-planning.md](docs/prompts/01-ui-design-and-planning.md) |
+| 2. 개발과 연동 | LLM과 Qdrant를 연결하고, Agent를 실제 LLM 모드로 점검했습니다. 채팅에 마크다운 뷰어를 붙이고, MCP 도구로 Claude Code가 프로젝트와 Task를 직접 만들 수 있게 했습니다. | [02-dev-and-integration.md](docs/prompts/02-dev-and-integration.md) |
+| 3. GitHub 공개 | 1회성 브라우저 인증으로 이 공개 저장소를 만들고, README와 실제 화면 스크린샷을 올렸습니다. 비밀값이 든 `.env`와 DB는 올리지 않았습니다. | [03-github-public-repo.md](docs/prompts/03-github-public-repo.md) |
+| 4. 배포 준비 | GitHub Actions로 배포할 수 있는지, 공개 저장소에서 안전한지 확인했습니다. 서버를 이미 운영하던 세션에 Mento 배포를 맡겼습니다. | [04-actions-deploy-prep.md](docs/prompts/04-actions-deploy-prep.md) |
+| 5. 첫 배포 | 저장소의 실제 배포 파일을 기준으로 FDE 특강용 배포 슬라이드 3장을 만들었고, 수동 실행(workflow_dispatch)으로 첫 배포에 성공했습니다(약 3분). | [05-deploy-slides-and-first-deploy.md](docs/prompts/05-deploy-slides-and-first-deploy.md) |
+
+- 1단계는 원문이 남아 있지 않아, 작성자가 기억하는 흐름대로 재구성했습니다.
+- 같은 흐름을 채팅 화면처럼 한 장으로 볼 수도 있습니다: [chat-timeline.svg](docs/prompts/chat-timeline.svg)
+- 서버 IP 같은 민감한 값은 가렸습니다.

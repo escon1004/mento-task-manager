@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" font-family="'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D97757"/></marker>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#8A6A50" flood-opacity="0.15"/></filter></defs>
+<rect width="1400" height="600" rx="24" fill="#FAF7F2"/>
+<text x="60" y="78" font-size="34" font-weight="700" fill="#2B2A28">Mento를 만든 다섯 단계</text>
+<text x="60" y="114" font-size="20" fill="#7A7065">사람이 프롬프트를 입력하고, Claude Code가 세션을 나눠 시안부터 배포까지 진행했습니다</text>
+<rect x="60" y="160" width="228" height="360" rx="20" fill="#FFFFFF" stroke="#E6DED3" stroke-width="1.5" filter="url(#sh)"/>
+<rect x="84" y="157" width="180" height="6" rx="3" fill="#D97757"/>
+<circle cx="104" cy="216" r="24" fill="#D97757"/><text x="104" y="225" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">1</text>
+<text x="140" y="224" font-size="23" font-weight="700" fill="#2B2A28">기획과 설계</text>
+<circle cx="90" cy="275" r="4" fill="#D97757"/><text x="106" y="282" font-size="19" fill="#4A4540">SVG로 UI 시안</text>
+<circle cx="90" cy="315" r="4" fill="#D97757"/><text x="106" y="322" font-size="19" fill="#4A4540">공용 컴포넌트 추출</text>
+<circle cx="90" cy="355" r="4" fill="#D97757"/><text x="106" y="362" font-size="19" fill="#4A4540">페이지별 구체화</text>
+<circle cx="90" cy="395" r="4" fill="#D97757"/><text x="106" y="402" font-size="19" fill="#4A4540">React·API 요청서</text>
+<circle cx="90" cy="435" r="4" fill="#D97757"/><text x="106" y="442" font-size="19" fill="#4A4540">NestJS 백엔드</text>
+<rect x="82" y="462" width="184" height="38" rx="19" fill="#FBEDE6"/>
+<text x="174.0" y="488" text-anchor="middle" font-size="18" font-weight="700" fill="#B5583A">프롬프트 6개</text>
+<line x1="294" y1="340.0" x2="320" y2="340.0" stroke="#D97757" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="328" y="160" width="228" height="360" rx="20" fill="#FFFFFF" stroke="#E6DED3" stroke-width="1.5" filter="url(#sh)"/>
+<rect x="352" y="157" width="180" height="6" rx="3" fill="#D97757"/>
+<circle cx="372" cy="216" r="24" fill="#D97757"/><text x="372" y="225" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">2</text>
+<text x="408" y="224" font-size="23" font-weight="700" fill="#2B2A28">개발과 연동</text>
+<circle cx="358" cy="275" r="4" fill="#D97757"/><text x="374" y="282" font-size="19" fill="#4A4540">LLM·Qdrant 연결</text>
+<circle cx="358" cy="315" r="4" fill="#D97757"/><text x="374" y="322" font-size="19" fill="#4A4540">키 암호화 저장</text>
+<circle cx="358" cy="355" r="4" fill="#D97757"/><text x="374" y="362" font-size="19" fill="#4A4540">Agent 점검</text>
+<circle cx="358" cy="395" r="4" fill="#D97757"/><text x="374" y="402" font-size="19" fill="#4A4540">마크다운 뷰어</text>
+<circle cx="358" cy="435" r="4" fill="#D97757"/><text x="374" y="442" font-size="19" fill="#4A4540">MCP 도구 연결</text>
+<rect x="350" y="462" width="184" height="38" rx="19" fill="#FBEDE6"/>
+<text x="442.0" y="488" text-anchor="middle" font-size="18" font-weight="700" fill="#B5583A">프롬프트 15개</text>
+<line x1="562" y1="340.0" x2="588" y2="340.0" stroke="#D97757" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="596" y="160" width="228" height="360" rx="20" fill="#FFFFFF" stroke="#E6DED3" stroke-width="1.5" filter="url(#sh)"/>
+<rect x="620" y="157" width="180" height="6" rx="3" fill="#D97757"/>
+<circle cx="640" cy="216" r="24" fill="#D97757"/><text x="640" y="225" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">3</text>
+<text x="676" y="224" font-size="23" font-weight="700" fill="#2B2A28">GitHub 공개</text>
+<circle cx="626" cy="275" r="4" fill="#D97757"/><text x="642" y="282" font-size="19" fill="#4A4540">공개 저장소 생성</text>
+<circle cx="626" cy="315" r="4" fill="#D97757"/><text x="642" y="322" font-size="19" fill="#4A4540">README 작성</text>
+<circle cx="626" cy="355" r="4" fill="#D97757"/><text x="642" y="362" font-size="19" fill="#4A4540">더미 Task 등록</text>
+<circle cx="626" cy="395" r="4" fill="#D97757"/><text x="642" y="402" font-size="19" fill="#4A4540">실제 화면 12장</text>
+<circle cx="626" cy="435" r="4" fill="#D97757"/><text x="642" y="442" font-size="19" fill="#4A4540">1회성 인증</text>
+<rect x="618" y="462" width="184" height="38" rx="19" fill="#FBEDE6"/>
+<text x="710.0" y="488" text-anchor="middle" font-size="18" font-weight="700" fill="#B5583A">프롬프트 8개</text>
+<line x1="830" y1="340.0" x2="856" y2="340.0" stroke="#D97757" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="864" y="160" width="228" height="360" rx="20" fill="#FFFFFF" stroke="#E6DED3" stroke-width="1.5" filter="url(#sh)"/>
+<rect x="888" y="157" width="180" height="6" rx="3" fill="#D97757"/>
+<circle cx="908" cy="216" r="24" fill="#D97757"/><text x="908" y="225" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">4</text>
+<text x="944" y="224" font-size="23" font-weight="700" fill="#2B2A28">배포 준비</text>
+<circle cx="894" cy="275" r="4" fill="#D97757"/><text x="910" y="282" font-size="19" fill="#4A4540">Actions 가능 여부</text>
+<circle cx="894" cy="315" r="4" fill="#D97757"/><text x="910" y="322" font-size="19" fill="#4A4540">공개 저장소 안전성</text>
+<circle cx="894" cy="355" r="4" fill="#D97757"/><text x="910" y="362" font-size="19" fill="#4A4540">서버 정보 확인</text>
+<circle cx="894" cy="395" r="4" fill="#D97757"/><text x="910" y="402" font-size="19" fill="#4A4540">Remote Control</text>
+<circle cx="894" cy="435" r="4" fill="#D97757"/><text x="910" y="442" font-size="19" fill="#4A4540">배포 세션에 위임</text>
+<rect x="886" y="462" width="184" height="38" rx="19" fill="#FBEDE6"/>
+<text x="978.0" y="488" text-anchor="middle" font-size="18" font-weight="700" fill="#B5583A">프롬프트 7개</text>
+<line x1="1098" y1="340.0" x2="1124" y2="340.0" stroke="#D97757" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="1132" y="160" width="228" height="360" rx="20" fill="#FFFFFF" stroke="#E6DED3" stroke-width="1.5" filter="url(#sh)"/>
+<rect x="1156" y="157" width="180" height="6" rx="3" fill="#D97757"/>
+<circle cx="1176" cy="216" r="24" fill="#D97757"/><text x="1176" y="225" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">5</text>
+<text x="1212" y="224" font-size="23" font-weight="700" fill="#2B2A28">첫 배포</text>
+<circle cx="1162" cy="275" r="4" fill="#D97757"/><text x="1178" y="282" font-size="19" fill="#4A4540">배포 슬라이드 3장</text>
+<circle cx="1162" cy="315" r="4" fill="#D97757"/><text x="1178" y="322" font-size="19" fill="#4A4540">특강 덱에 반영</text>
+<circle cx="1162" cy="355" r="4" fill="#D97757"/><text x="1178" y="362" font-size="19" fill="#4A4540">배포 흐름도 SVG</text>
+<circle cx="1162" cy="395" r="4" fill="#D97757"/><text x="1178" y="402" font-size="19" fill="#4A4540">첫 배포 성공</text>
+<circle cx="1162" cy="435" r="4" fill="#D97757"/><text x="1178" y="442" font-size="19" fill="#4A4540">약 3분, health 정상</text>
+<rect x="1154" y="462" width="184" height="38" rx="19" fill="#FBEDE6"/>
+<text x="1246.0" y="488" text-anchor="middle" font-size="18" font-weight="700" fill="#B5583A">프롬프트 1개</text>
+<text x="60" y="564" font-size="18" fill="#9A8F82">단계별 프롬프트 원문: docs/prompts/ · 1단계는 사용자가 알려준 흐름으로 재구성</text>
+</svg>
